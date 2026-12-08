@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-04T20:27:27.565Z",
-  "startedAt": "2026-12-04T20:27:17.935Z",
+  "generatedAt": "2026-12-08T01:29:44.977Z",
+  "startedAt": "2026-12-08T01:29:38.160Z",
   "engine": "Free Feed Radar + Groq Managed",
   "stats": {
     "rawSignals": 250,
-    "candidates": 233,
+    "candidates": 247,
     "groqUsed": 12,
-    "usableLeads": 39,
-    "rejected": 194,
+    "usableLeads": 28,
+    "rejected": 219,
     "collectionErrors": 0
   },
   "errors": []
