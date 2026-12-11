@@ -1,14 +1,20 @@
 {
-  "generatedAt": "2026-12-10T02:34:25.868Z",
-  "startedAt": "2026-12-10T02:34:18.406Z",
+  "generatedAt": "2026-12-11T05:28:34.095Z",
+  "startedAt": "2026-12-11T05:28:26.967Z",
   "engine": "Free Feed Radar + Groq Managed",
   "stats": {
     "rawSignals": 250,
-    "candidates": 248,
+    "candidates": 247,
     "groqUsed": 12,
-    "usableLeads": 27,
-    "rejected": 221,
-    "collectionErrors": 0
+    "usableLeads": 38,
+    "rejected": 209,
+    "collectionErrors": 1
   },
-  "errors": []
+  "errors": [
+    {
+      "kind": "googleNewsQueries",
+      "name": "Texas law firm partners",
+      "error": "https://news.google.com/rss/search?q=(%22named%20partner%22%20OR%20%22managing%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20Texas&hl=en-US&gl=US&ceid=US:en HTTP 429"
+    }
+  ]
 }
