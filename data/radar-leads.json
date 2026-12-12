@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:28:34.095Z",
+  "generatedAt": "2026-12-12T05:22:37.406Z",
   "engine": "Free Feed Radar + Groq Managed",
   "geoMode": "texas_first_nationwide",
   "tavilyUsed": false,
@@ -13,15 +13,15 @@
   },
   "stats": {
     "rawSignals": 250,
-    "candidates": 247,
+    "candidates": 246,
     "groqUsed": 12,
-    "usableLeads": 38,
-    "rejected": 209,
-    "collectionErrors": 1
+    "usableLeads": 30,
+    "rejected": 216,
+    "collectionErrors": 0
   },
   "leads": [
     {
-      "id": "rad-free-1796966911103-47abd0be2332c8",
+      "id": "rad-free-1797052953989-22bc7c4830cfb",
       "name": "Arizona Practice Owner",
       "title": "physician",
       "company": "",
@@ -58,7 +58,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.103Z",
+      "foundAt": "2026-12-12T05:22:33.989Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -98,84 +98,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911102-46f647f8ef37e8",
-      "name": "Aspen Dental",
-      "title": "physician",
-      "company": "Aspen Dental",
-      "location": "Texas-first",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWlRyMlRpanRqaTJ1VUFtSTYyNmQzWGh4b3JkQndJckZOd2hpWXBKdFdGWXZ0YjhYamRoSUtIZXJweml3WW9mWXJVUkc4VzlIYUhVclNMdHJYcE5TaURPdU5CZk5wMmVQUGNZckVJR2R1UUVTQ3AtZzVKNzd2bGFPNEJDSExoOFBjX2xhcklEc2tQQ3J5T0ZTYTR0UHZZb2Fvb3FzRXZLT3NnRVc1YTZwdUprQ1hUMkQwckpLcXNHQ2pSWXZMRExKdkFNVm9BVEFkYUxhaGlublZPWVM0Q3gzZzlLQmNvZXNOcW5iQQ?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWlRyMlRpanRqaTJ1VUFtSTYyNmQzWGh4b3JkQndJckZOd2hpWXBKdFdGWXZ0YjhYamRoSUtIZXJweml3WW9mWXJVUkc4VzlIYUhVclNMdHJYcE5TaURPdU5CZk5wMmVQUGNZckVJR2R1UUVTQ3AtZzVKNzd2bGFPNEJDSExoOFBjX2xhcklEc2tQQ3J5T0ZTYTR0UHZZb2Fvb3FzRXZLT3NnRVc1YTZwdUprQ1hUMkQwckpLcXNHQ2pSWXZMRExKdkFNVm9BVEFkYUxhaGlublZPWVM0Q3gzZzlLQmNvZXNOcW5iQQ?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Texas physician practice owners",
-      "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
-      "sourceDate": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "sourceType": "physician",
-      "priority": "texas",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWlRyMlRpanRqaTJ1VUFtSTYyNmQzWGh4b3JkQndJckZOd2hpWXBKdFdGWXZ0YjhYamRoSUtIZXJweml3WW9mWXJVUkc4VzlIYUhVclNMdHJYcE5TaURPdU5CZk5wMmVQUGNZckVJR2R1UUVTQ3AtZzVKNzd2bGFPNEJDSExoOFBjX2xhcklEc2tQQ3J5T0ZTYTR0UHZZb2Fvb3FzRXZLT3NnRVc1YTZwdUprQ1hUMkQwckpLcXNHQ2pSWXZMRExKdkFNVm9BVEFkYUxhaGlublZPWVM0Q3gzZzlLQmNvZXNOcW5iQQ?oc=5\" target=\"_blank\"&gt;Aspen Dental Opens in Willis With Comprehensive Care, Emergency Appointments and App-Based Scheduling&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;PR Newswire&lt;/font&gt;",
-      "signal": "Aspen Dental Opens in Willis With Comprehensive Care, Emergency Appointments and App-Based Scheduling - PR Newswire",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Texas physician practice owners",
-        "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
-        "sourceType": "physician",
-        "priority": "texas",
-        "title": "Aspen Dental Opens in Willis With Comprehensive Care, Emergency Appointments and App-Based Scheduling - PR Newswire",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWlRyMlRpanRqaTJ1VUFtSTYyNmQzWGh4b3JkQndJckZOd2hpWXBKdFdGWXZ0YjhYamRoSUtIZXJweml3WW9mWXJVUkc4VzlIYUhVclNMdHJYcE5TaURPdU5CZk5wMmVQUGNZckVJR2R1UUVTQ3AtZzVKNzd2bGFPNEJDSExoOFBjX2xhcklEc2tQQ3J5T0ZTYTR0UHZZb2Fvb3FzRXZLT3NnRVc1YTZwdUprQ1hUMkQwckpLcXNHQ2pSWXZMRExKdkFNVm9BVEFkYUxhaGlublZPWVM0Q3gzZzlLQmNvZXNOcW5iQQ?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWlRyMlRpanRqaTJ1VUFtSTYyNmQzWGh4b3JkQndJckZOd2hpWXBKdFdGWXZ0YjhYamRoSUtIZXJweml3WW9mWXJVUkc4VzlIYUhVclNMdHJYcE5TaURPdU5CZk5wMmVQUGNZckVJR2R1UUVTQ3AtZzVKNzd2bGFPNEJDSExoOFBjX2xhcklEc2tQQ3J5T0ZTYTR0UHZZb2Fvb3FzRXZLT3NnRVc1YTZwdUprQ1hUMkQwckpLcXNHQ2pSWXZMRExKdkFNVm9BVEFkYUxhaGlublZPWVM0Q3gzZzlLQmNvZXNOcW5iQQ?oc=5\" target=\"_blank\"&gt;Aspen Dental Opens in Willis With Comprehensive Care, Emergency Appointments and App-Based Scheduling&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;PR Newswire&lt;/font&gt;",
-        "sourceDate": "Fri, 13 Nov 2026 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Texas physician practice owners",
-            "query": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
-            "type": "physician",
-            "priority": "texas",
-            "url": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20Texas&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.102Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Aspen%20Dental%20Aspen%20Dental",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Aspen%20Dental%20Aspen%20Dental+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Aspen Dental and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Aspen, I came across a public signal related to Aspen Dental Opens in Willis With Comprehensive Care, Emergency Appointments and App-Based Scheduling - PR Newswire. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Texas-first priority",
-        "Basin ICP signal"
-      ],
-      "aiError": "Groq HTTP 404",
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911116-d2c53c144038c8",
+      "id": "rad-free-1797052954003-2bbff5a43f7ac",
       "name": "Bob Frenzel",
       "title": "energy",
       "company": "",
@@ -212,7 +135,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.116Z",
+      "foundAt": "2026-12-12T05:22:34.004Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -252,7 +175,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911116-0bd52823011e1",
+      "id": "rad-free-1797052954003-37e578352747b8",
       "name": "Crystal Heter",
       "title": "energy",
       "company": "Hart Energy",
@@ -289,7 +212,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.116Z",
+      "foundAt": "2026-12-12T05:22:34.003Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -329,7 +252,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911105-e487645aab8468",
+      "id": "rad-free-1797052953995-261606827ac168",
       "name": "Doeren Mayhew",
       "title": "cpa",
       "company": "TBK CPA",
@@ -366,7 +289,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.105Z",
+      "foundAt": "2026-12-12T05:22:33.995Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -406,84 +329,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911105-930f59b4f2993",
-      "name": "Doeren Mayhew Acquires",
-      "title": "cpa",
-      "company": "Doeren Mayhew Acquires CPA",
-      "location": "Texas-first",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXNpeEJFYjFkRnpsaHpUbGdDLXI5cTNfcEduMDl2MU5wbm5VUEpUdWFsR1BnYzZsOXVzdzRmMGZJOW5BX2VQUlowdTE4Z05ueDl1WVM2SHY3SmdxV2hvQUdEUWpjQWFSSnMtUmp3WklUXzdEOVZPeW5KRnZvYXpRWDJwYmJKemNPd2FRQVU1ckJYMGgzanEtaDF1ODNDWHdRVDJtd2xPQm43c2s?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXNpeEJFYjFkRnpsaHpUbGdDLXI5cTNfcEduMDl2MU5wbm5VUEpUdWFsR1BnYzZsOXVzdzRmMGZJOW5BX2VQUlowdTE4Z05ueDl1WVM2SHY3SmdxV2hvQUdEUWpjQWFSSnMtUmp3WklUXzdEOVZPeW5KRnZvYXpRWDJwYmJKemNPd2FRQVU1ckJYMGgzanEtaDF1ODNDWHdRVDJtd2xPQm43c2s?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Texas CPA tax advisors",
-      "sourceQuery": "(\"CPA\" OR \"tax advisor\" OR \"tax partner\") (\"oil and gas\" OR \"IDC deduction\" OR \"depletion allowance\" OR \"high net worth\") Texas",
-      "sourceDate": "Wed, 22 Jul 2026 07:00:00 GMT",
-      "sourceType": "cpa",
-      "priority": "texas",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXNpeEJFYjFkRnpsaHpUbGdDLXI5cTNfcEduMDl2MU5wbm5VUEpUdWFsR1BnYzZsOXVzdzRmMGZJOW5BX2VQUlowdTE4Z05ueDl1WVM2SHY3SmdxV2hvQUdEUWpjQWFSSnMtUmp3WklUXzdEOVZPeW5KRnZvYXpRWDJwYmJKemNPd2FRQVU1ckJYMGgzanEtaDF1ODNDWHdRVDJtd2xPQm43c2s?oc=5\" target=\"_blank\"&gt;Doeren Mayhew Acquires CPA Firms in Florida and Texas&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;CPA Practice Advisor&lt;/font&gt;",
-      "signal": "Doeren Mayhew Acquires CPA Firms in Florida and Texas - CPA Practice Advisor",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Texas CPA tax advisors",
-        "sourceQuery": "(\"CPA\" OR \"tax advisor\" OR \"tax partner\") (\"oil and gas\" OR \"IDC deduction\" OR \"depletion allowance\" OR \"high net worth\") Texas",
-        "sourceType": "cpa",
-        "priority": "texas",
-        "title": "Doeren Mayhew Acquires CPA Firms in Florida and Texas - CPA Practice Advisor",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXNpeEJFYjFkRnpsaHpUbGdDLXI5cTNfcEduMDl2MU5wbm5VUEpUdWFsR1BnYzZsOXVzdzRmMGZJOW5BX2VQUlowdTE4Z05ueDl1WVM2SHY3SmdxV2hvQUdEUWpjQWFSSnMtUmp3WklUXzdEOVZPeW5KRnZvYXpRWDJwYmJKemNPd2FRQVU1ckJYMGgzanEtaDF1ODNDWHdRVDJtd2xPQm43c2s?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXNpeEJFYjFkRnpsaHpUbGdDLXI5cTNfcEduMDl2MU5wbm5VUEpUdWFsR1BnYzZsOXVzdzRmMGZJOW5BX2VQUlowdTE4Z05ueDl1WVM2SHY3SmdxV2hvQUdEUWpjQWFSSnMtUmp3WklUXzdEOVZPeW5KRnZvYXpRWDJwYmJKemNPd2FRQVU1ckJYMGgzanEtaDF1ODNDWHdRVDJtd2xPQm43c2s?oc=5\" target=\"_blank\"&gt;Doeren Mayhew Acquires CPA Firms in Florida and Texas&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;CPA Practice Advisor&lt;/font&gt;",
-        "sourceDate": "Wed, 22 Jul 2026 07:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Texas CPA tax advisors",
-            "query": "(\"CPA\" OR \"tax advisor\" OR \"tax partner\") (\"oil and gas\" OR \"IDC deduction\" OR \"depletion allowance\" OR \"high net worth\") Texas",
-            "type": "cpa",
-            "priority": "texas",
-            "url": "https://news.google.com/rss/search?q=(%22CPA%22%20OR%20%22tax%20advisor%22%20OR%20%22tax%20partner%22)%20(%22oil%20and%20gas%22%20OR%20%22IDC%20deduction%22%20OR%20%22depletion%20allowance%22%20OR%20%22high%20net%20worth%22)%20Texas&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.105Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Doeren%20Mayhew%20Acquires%20Doeren%20Mayhew%20Acquires%20CPA",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Doeren%20Mayhew%20Acquires%20Doeren%20Mayhew%20Acquires%20CPA+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Doeren Mayhew Acquires and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Doeren, I came across a public signal related to Doeren Mayhew Acquires CPA Firms in Florida and Texas - CPA Practice Advisor. Basin Ventures may be relevant if tax planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Texas-first priority",
-        "Basin ICP signal"
-      ],
-      "aiError": "Groq HTTP 404",
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911105-0617cbc224f9e",
+      "id": "rad-free-1797052953995-d9e913f3aa669",
       "name": "Energy Tax Expert",
       "title": "cpa",
       "company": "",
@@ -520,7 +366,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.105Z",
+      "foundAt": "2026-12-12T05:22:33.995Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -560,7 +406,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911108-eb93b3a464215",
+      "id": "rad-free-1797052953996-ec4c3d6c2ab17",
       "name": "Firm Wheeler Fairman",
       "title": "cpa",
       "company": "ATKG Adds Austin CPA Firm",
@@ -597,7 +443,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.108Z",
+      "foundAt": "2026-12-12T05:22:33.996Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -628,6 +474,7 @@
         "Texas-first priority",
         "Basin ICP signal"
       ],
+      "aiError": "Groq HTTP 404",
       "contactable": true,
       "usaBased": true,
       "workflowEligible": true,
@@ -636,7 +483,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911114-53afd22d53e858",
+      "id": "rad-free-1797052954001-37a787422ed4b",
       "name": "Frontier Tubular Solutions",
       "title": "liquidity_event",
       "company": "Hart Energy",
@@ -673,7 +520,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.114Z",
+      "foundAt": "2026-12-12T05:22:34.001Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -705,6 +552,7 @@
         "Basin ICP signal",
         "timely public trigger"
       ],
+      "aiError": "Groq HTTP 404",
       "contactable": true,
       "usaBased": true,
       "workflowEligible": true,
@@ -713,7 +561,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911102-bdae9a8025bc9",
+      "id": "rad-free-1797052953989-de9445c28efc78",
       "name": "Glenn Davis",
       "title": "physician",
       "company": "",
@@ -750,7 +598,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.102Z",
+      "foundAt": "2026-12-12T05:22:33.989Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -789,7 +637,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911111-eb28b43cb74408",
+      "id": "rad-free-1797052954000-5cbe3ba9ff2e8",
       "name": "HomeCentris Healthcare",
       "title": "liquidity_event",
       "company": "Scan Group",
@@ -826,7 +674,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.111Z",
+      "foundAt": "2026-12-12T05:22:34.000Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -866,7 +714,84 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911104-38a53c83229948",
+      "id": "rad-free-1797052953989-e215de7c79f61",
+      "name": "Incubator Internship",
+      "title": "physician",
+      "company": "",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1RqcV9CWDV4UGhUd0tHU180aVZNVDlwWENjQ25pUUtzTEN2dmI0NkNGbjEyMVlCNDhMZTA0TnFCaHdzVktwbU5BdVM1YVZmaC1mZDdiSDFReTNiN2drVDUtbmFNZkQxNWwySjN3WTQ4cjJSOWo4eUhXcWRab0hXX28zNVNoY0RoTEJLNkdn?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1RqcV9CWDV4UGhUd0tHU180aVZNVDlwWENjQ25pUUtzTEN2dmI0NkNGbjEyMVlCNDhMZTA0TnFCaHdzVktwbU5BdVM1YVZmaC1mZDdiSDFReTNiN2drVDUtbmFNZkQxNWwySjN3WTQ4cjJSOWo4eUhXcWRab0hXX28zNVNoY0RoTEJLNkdn?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas physician practice owners",
+      "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+      "sourceDate": "Tue, 27 Dec 2016 08:00:00 GMT",
+      "sourceType": "physician",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1RqcV9CWDV4UGhUd0tHU180aVZNVDlwWENjQ25pUUtzTEN2dmI0NkNGbjEyMVlCNDhMZTA0TnFCaHdzVktwbU5BdVM1YVZmaC1mZDdiSDFReTNiN2drVDUtbmFNZkQxNWwySjN3WTQ4cjJSOWo4eUhXcWRab0hXX28zNVNoY0RoTEJLNkdn?oc=5\" target=\"_blank\"&gt;Veterinarian launches 'Practice Owner Incubator Internship'&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;DVM360&lt;/font&gt;",
+      "signal": "Veterinarian launches 'Practice Owner Incubator Internship' - DVM360",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas physician practice owners",
+        "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+        "sourceType": "physician",
+        "priority": "texas",
+        "title": "Veterinarian launches 'Practice Owner Incubator Internship' - DVM360",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1RqcV9CWDV4UGhUd0tHU180aVZNVDlwWENjQ25pUUtzTEN2dmI0NkNGbjEyMVlCNDhMZTA0TnFCaHdzVktwbU5BdVM1YVZmaC1mZDdiSDFReTNiN2drVDUtbmFNZkQxNWwySjN3WTQ4cjJSOWo4eUhXcWRab0hXX28zNVNoY0RoTEJLNkdn?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1RqcV9CWDV4UGhUd0tHU180aVZNVDlwWENjQ25pUUtzTEN2dmI0NkNGbjEyMVlCNDhMZTA0TnFCaHdzVktwbU5BdVM1YVZmaC1mZDdiSDFReTNiN2drVDUtbmFNZkQxNWwySjN3WTQ4cjJSOWo4eUhXcWRab0hXX28zNVNoY0RoTEJLNkdn?oc=5\" target=\"_blank\"&gt;Veterinarian launches 'Practice Owner Incubator Internship'&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;DVM360&lt;/font&gt;",
+        "sourceDate": "Tue, 27 Dec 2016 08:00:00 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas physician practice owners",
+            "query": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+            "type": "physician",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20Texas&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-12T05:22:33.989Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Incubator%20Internship",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Incubator%20Internship+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Incubator Internship and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Incubator, I came across a public signal related to Veterinarian launches 'Practice Owner Incubator Internship' - DVM360. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal",
+        "timely public trigger"
+      ],
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1797052953990-b43d7f51c310c8",
       "name": "J. Richard Steadman",
       "title": "physician",
       "company": "The Steadman Clinic",
@@ -903,7 +828,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.104Z",
+      "foundAt": "2026-12-12T05:22:33.990Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -942,7 +867,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911113-597341307687b8",
+      "id": "rad-free-1797052954001-9d2a394c80ad98",
       "name": "Jason Felts",
       "title": "liquidity_event",
       "company": "",
@@ -979,7 +904,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.113Z",
+      "foundAt": "2026-12-12T05:22:34.001Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1019,7 +944,83 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911112-2e83b5f5339768",
+      "id": "rad-free-1797052953987-9cde0071c11a",
+      "name": "Katie Larson Receives AAEP",
+      "title": "physician",
+      "company": "",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEhsUGdCTG5uZk5WZjFFV29hQXBhcW1kZnJNSjhXWTFvc0pRLXRaVENrUTAxeUUyLVpiTXQ4OHlfQ2hlMExDX0VwQkdnVmdvVGcxQ0NqV25tQ2J6aWtsRGJGUWt5aFUwZzByR241b1JZR2h4Nm10ZWRiandSSkFxQWxLNk5VNWV5cmxCalI2Q256TnZlUk5wM2xoMUEwbFdwWHU2elBqdk52NDZacXc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEhsUGdCTG5uZk5WZjFFV29hQXBhcW1kZnJNSjhXWTFvc0pRLXRaVENrUTAxeUUyLVpiTXQ4OHlfQ2hlMExDX0VwQkdnVmdvVGcxQ0NqV25tQ2J6aWtsRGJGUWt5aFUwZzByR241b1JZR2h4Nm10ZWRiandSSkFxQWxLNk5VNWV5cmxCalI2Q256TnZlUk5wM2xoMUEwbFdwWHU2elBqdk52NDZacXc?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas physician practice owners",
+      "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+      "sourceDate": "Fri, 11 Dec 2026 12:57:29 GMT",
+      "sourceType": "physician",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEhsUGdCTG5uZk5WZjFFV29hQXBhcW1kZnJNSjhXWTFvc0pRLXRaVENrUTAxeUUyLVpiTXQ4OHlfQ2hlMExDX0VwQkdnVmdvVGcxQ0NqV25tQ2J6aWtsRGJGUWt5aFUwZzByR241b1JZR2h4Nm10ZWRiandSSkFxQWxLNk5VNWV5cmxCalI2Q256TnZlUk5wM2xoMUEwbFdwWHU2elBqdk52NDZacXc?oc=5\" target=\"_blank\"&gt;Emergency Practice Owner Dr. Katie Larson Receives AAEP’s Solo Practitioner Award&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;The Horse – Your Guide to Equine Health Care&lt;/font&gt;",
+      "signal": "Emergency Practice Owner Dr. Katie Larson Receives AAEP’s Solo Practitioner Award - The Horse – Your Guide to Equine Health Care",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas physician practice owners",
+        "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+        "sourceType": "physician",
+        "priority": "texas",
+        "title": "Emergency Practice Owner Dr. Katie Larson Receives AAEP’s Solo Practitioner Award - The Horse – Your Guide to Equine Health Care",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEhsUGdCTG5uZk5WZjFFV29hQXBhcW1kZnJNSjhXWTFvc0pRLXRaVENrUTAxeUUyLVpiTXQ4OHlfQ2hlMExDX0VwQkdnVmdvVGcxQ0NqV25tQ2J6aWtsRGJGUWt5aFUwZzByR241b1JZR2h4Nm10ZWRiandSSkFxQWxLNk5VNWV5cmxCalI2Q256TnZlUk5wM2xoMUEwbFdwWHU2elBqdk52NDZacXc?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEhsUGdCTG5uZk5WZjFFV29hQXBhcW1kZnJNSjhXWTFvc0pRLXRaVENrUTAxeUUyLVpiTXQ4OHlfQ2hlMExDX0VwQkdnVmdvVGcxQ0NqV25tQ2J6aWtsRGJGUWt5aFUwZzByR241b1JZR2h4Nm10ZWRiandSSkFxQWxLNk5VNWV5cmxCalI2Q256TnZlUk5wM2xoMUEwbFdwWHU2elBqdk52NDZacXc?oc=5\" target=\"_blank\"&gt;Emergency Practice Owner Dr. Katie Larson Receives AAEP’s Solo Practitioner Award&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;The Horse – Your Guide to Equine Health Care&lt;/font&gt;",
+        "sourceDate": "Fri, 11 Dec 2026 12:57:29 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas physician practice owners",
+            "query": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+            "type": "physician",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20Texas&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-12T05:22:33.987Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Katie%20Larson%20Receives%20AAEP",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Katie%20Larson%20Receives%20AAEP+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Katie Larson Receives AAEP and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Katie, I came across a public signal related to Emergency Practice Owner Dr. Katie Larson Receives AAEP’s Solo Practitioner Award - The Horse – Your Guide to Equine Hea. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal"
+      ],
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1797052953999-bcb256c8ac58",
       "name": "Keith Conlon Brings Local",
       "title": "liquidity_event",
       "company": "",
@@ -1056,7 +1057,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.112Z",
+      "foundAt": "2026-12-12T05:22:33.999Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1096,7 +1097,161 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911104-29a87b6fbc45d",
+      "id": "rad-free-1797052953994-084bbabb9f58b",
+      "name": "Law Graduate Debany Davila",
+      "title": "attorney",
+      "company": "Texas A&M Law",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHowNl80RUU5Z2lTR2xiVWllSnZhU3VtMW1NNGYzQjJKc0xNR0R3WFFxRGpMQ29Mc3N6WVVya0FCeEhPa1RPXzNfSjQyZWRFcDJMdmZZRXNOaUkweGkzWWc5ZmpSSGlsajFNckNibTFWSGhBNjFxNWZKNlh6cmNNblRJcW9zRklsZnp0RG9PVjVMU00zZHc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHowNl80RUU5Z2lTR2xiVWllSnZhU3VtMW1NNGYzQjJKc0xNR0R3WFFxRGpMQ29Mc3N6WVVya0FCeEhPa1RPXzNfSjQyZWRFcDJMdmZZRXNOaUkweGkzWWc5ZmpSSGlsajFNckNibTFWSGhBNjFxNWZKNlh6cmNNblRJcW9zRklsZnp0RG9PVjVMU00zZHc?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas law firm partners",
+      "sourceQuery": "(\"named partner\" OR \"managing partner\" OR \"promoted to partner\") \"law firm\" Texas",
+      "sourceDate": "Wed, 07 Sep 2022 07:00:00 GMT",
+      "sourceType": "attorney",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHowNl80RUU5Z2lTR2xiVWllSnZhU3VtMW1NNGYzQjJKc0xNR0R3WFFxRGpMQ29Mc3N6WVVya0FCeEhPa1RPXzNfSjQyZWRFcDJMdmZZRXNOaUkweGkzWWc5ZmpSSGlsajFNckNibTFWSGhBNjFxNWZKNlh6cmNNblRJcW9zRklsZnp0RG9PVjVMU00zZHc?oc=5\" target=\"_blank\"&gt;Texas A&M Law Graduate Debany Davila Joins Fort Worth-Based Pham Harrison&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Fort Worth Inc.&lt;/font&gt;",
+      "signal": "Texas A&M Law Graduate Debany Davila Joins Fort Worth-Based Pham Harrison - Fort Worth Inc.",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas law firm partners",
+        "sourceQuery": "(\"named partner\" OR \"managing partner\" OR \"promoted to partner\") \"law firm\" Texas",
+        "sourceType": "attorney",
+        "priority": "texas",
+        "title": "Texas A&M Law Graduate Debany Davila Joins Fort Worth-Based Pham Harrison - Fort Worth Inc.",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHowNl80RUU5Z2lTR2xiVWllSnZhU3VtMW1NNGYzQjJKc0xNR0R3WFFxRGpMQ29Mc3N6WVVya0FCeEhPa1RPXzNfSjQyZWRFcDJMdmZZRXNOaUkweGkzWWc5ZmpSSGlsajFNckNibTFWSGhBNjFxNWZKNlh6cmNNblRJcW9zRklsZnp0RG9PVjVMU00zZHc?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHowNl80RUU5Z2lTR2xiVWllSnZhU3VtMW1NNGYzQjJKc0xNR0R3WFFxRGpMQ29Mc3N6WVVya0FCeEhPa1RPXzNfSjQyZWRFcDJMdmZZRXNOaUkweGkzWWc5ZmpSSGlsajFNckNibTFWSGhBNjFxNWZKNlh6cmNNblRJcW9zRklsZnp0RG9PVjVMU00zZHc?oc=5\" target=\"_blank\"&gt;Texas A&M Law Graduate Debany Davila Joins Fort Worth-Based Pham Harrison&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Fort Worth Inc.&lt;/font&gt;",
+        "sourceDate": "Wed, 07 Sep 2022 07:00:00 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas law firm partners",
+            "query": "(\"named partner\" OR \"managing partner\" OR \"promoted to partner\") \"law firm\" Texas",
+            "type": "attorney",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22named%20partner%22%20OR%20%22managing%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20Texas&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-12T05:22:33.994Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Law%20Graduate%20Debany%20Davila%20Texas%20A%26M%20Law",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Law%20Graduate%20Debany%20Davila%20Texas%20A%26M%20Law+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Law Graduate Debany Davila and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Law, I came across a public signal related to Texas A&M Law Graduate Debany Davila Joins Fort Worth-Based Pham Harrison - Fort Worth Inc.. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal",
+        "timely public trigger"
+      ],
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1797052953994-60c2953e04a788",
+      "name": "Law School Graduate",
+      "title": "attorney",
+      "company": "New Texas A&M Law",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGZ4c0pPdS15eXctZGIzMzZDQ2dwMkhQcFZKXzZ5WlRQSEtCVVBSeTJEb29FeU81cnpVREtTTnZ3NFV4dzRWVDdTTGh5YzhGTy0tcXhPQ0hlSEg1UGZjUUxsWElpQ2J1dXJ5RmlDWkVqZTVYZ0tYbVNxUHJ3WTM2XzdXT0JVaEdzMG5MZVRGcEpKd3VEQWc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGZ4c0pPdS15eXctZGIzMzZDQ2dwMkhQcFZKXzZ5WlRQSEtCVVBSeTJEb29FeU81cnpVREtTTnZ3NFV4dzRWVDdTTGh5YzhGTy0tcXhPQ0hlSEg1UGZjUUxsWElpQ2J1dXJ5RmlDWkVqZTVYZ0tYbVNxUHJ3WTM2XzdXT0JVaEdzMG5MZVRGcEpKd3VEQWc?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas law firm partners",
+      "sourceQuery": "(\"named partner\" OR \"managing partner\" OR \"promoted to partner\") \"law firm\" Texas",
+      "sourceDate": "Mon, 14 Aug 2023 07:00:00 GMT",
+      "sourceType": "attorney",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGZ4c0pPdS15eXctZGIzMzZDQ2dwMkhQcFZKXzZ5WlRQSEtCVVBSeTJEb29FeU81cnpVREtTTnZ3NFV4dzRWVDdTTGh5YzhGTy0tcXhPQ0hlSEg1UGZjUUxsWElpQ2J1dXJ5RmlDWkVqZTVYZ0tYbVNxUHJ3WTM2XzdXT0JVaEdzMG5MZVRGcEpKd3VEQWc?oc=5\" target=\"_blank\"&gt;New Texas A&M Law School Graduate Joins Fort Worth-Based Pham Harrison&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Fort Worth Inc.&lt;/font&gt;",
+      "signal": "New Texas A&M Law School Graduate Joins Fort Worth-Based Pham Harrison - Fort Worth Inc.",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas law firm partners",
+        "sourceQuery": "(\"named partner\" OR \"managing partner\" OR \"promoted to partner\") \"law firm\" Texas",
+        "sourceType": "attorney",
+        "priority": "texas",
+        "title": "New Texas A&M Law School Graduate Joins Fort Worth-Based Pham Harrison - Fort Worth Inc.",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGZ4c0pPdS15eXctZGIzMzZDQ2dwMkhQcFZKXzZ5WlRQSEtCVVBSeTJEb29FeU81cnpVREtTTnZ3NFV4dzRWVDdTTGh5YzhGTy0tcXhPQ0hlSEg1UGZjUUxsWElpQ2J1dXJ5RmlDWkVqZTVYZ0tYbVNxUHJ3WTM2XzdXT0JVaEdzMG5MZVRGcEpKd3VEQWc?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGZ4c0pPdS15eXctZGIzMzZDQ2dwMkhQcFZKXzZ5WlRQSEtCVVBSeTJEb29FeU81cnpVREtTTnZ3NFV4dzRWVDdTTGh5YzhGTy0tcXhPQ0hlSEg1UGZjUUxsWElpQ2J1dXJ5RmlDWkVqZTVYZ0tYbVNxUHJ3WTM2XzdXT0JVaEdzMG5MZVRGcEpKd3VEQWc?oc=5\" target=\"_blank\"&gt;New Texas A&M Law School Graduate Joins Fort Worth-Based Pham Harrison&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Fort Worth Inc.&lt;/font&gt;",
+        "sourceDate": "Mon, 14 Aug 2023 07:00:00 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas law firm partners",
+            "query": "(\"named partner\" OR \"managing partner\" OR \"promoted to partner\") \"law firm\" Texas",
+            "type": "attorney",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22named%20partner%22%20OR%20%22managing%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20Texas&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-12T05:22:33.994Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Law%20School%20Graduate%20New%20Texas%20A%26M%20Law",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Law%20School%20Graduate%20New%20Texas%20A%26M%20Law+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Law School Graduate and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Law, I came across a public signal related to New Texas A&M Law School Graduate Joins Fort Worth-Based Pham Harrison - Fort Worth Inc.. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal",
+        "timely public trigger"
+      ],
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1797052953990-d7a86dea29cf7",
       "name": "Mehmet Oz Shows Houston",
       "title": "physician",
       "company": "",
@@ -1133,7 +1288,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.104Z",
+      "foundAt": "2026-12-12T05:22:33.990Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1172,7 +1327,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911110-18b9e1e036dfe",
+      "id": "rad-free-1797052953998-6e0a6084500a08",
       "name": "New CEO",
       "title": "liquidity_event",
       "company": "",
@@ -1209,7 +1364,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.110Z",
+      "foundAt": "2026-12-12T05:22:33.998Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1249,7 +1404,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911104-306dab5abe49b8",
+      "id": "rad-free-1797052953994-27b1b437d0f408",
       "name": "Practice Advisor",
       "title": "cpa",
       "company": "",
@@ -1286,7 +1441,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.104Z",
+      "foundAt": "2026-12-12T05:22:33.994Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1325,7 +1480,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911106-81427623331e68",
+      "id": "rad-free-1797052953995-fa2344e5b77688",
       "name": "Practice Advisor",
       "title": "cpa",
       "company": "",
@@ -1362,7 +1517,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.106Z",
+      "foundAt": "2026-12-12T05:22:33.995Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1401,7 +1556,161 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911120-da47b862bf9b58",
+      "id": "rad-free-1797052954001-3892e83ba730c8",
+      "name": "Retires After",
+      "title": "liquidity_event",
+      "company": "",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUplUVZuX0c0Qjl0U3hEU2xwS3ZUOGNOdE5YSUhYSHZzeGE3UmJoYkZ3ZHNhQzhQenJKMWRVQURpNkd0dTRxODB3SFViaWR2WEtHRFdPV1BCOTVaa3JWNlFzU3E4SnFqSW1uaGZpY3puMi1XQ0dLTnRxbUg2a1ZjVnNaclRBcWRUcHhnXzl3U2w0TWw2Rl9nLTNhYTBwYVhqMmZiVlllTDJEZzVpVzNTdEpTS3M?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUplUVZuX0c0Qjl0U3hEU2xwS3ZUOGNOdE5YSUhYSHZzeGE3UmJoYkZ3ZHNhQzhQenJKMWRVQURpNkd0dTRxODB3SFViaWR2WEtHRFdPV1BCOTVaa3JWNlFzU3E4SnFqSW1uaGZpY3puMi1XQ0dLTnRxbUg2a1ZjVnNaclRBcWRUcHhnXzl3U2w0TWw2Rl9nLTNhYTBwYVhqMmZiVlllTDJEZzVpVzNTdEpTS3M?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas business owners liquidity events",
+      "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+      "sourceDate": "Fri, 11 Dec 2026 17:03:23 GMT",
+      "sourceType": "liquidity_event",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUplUVZuX0c0Qjl0U3hEU2xwS3ZUOGNOdE5YSUhYSHZzeGE3UmJoYkZ3ZHNhQzhQenJKMWRVQURpNkd0dTRxODB3SFViaWR2WEtHRFdPV1BCOTVaa3JWNlFzU3E4SnFqSW1uaGZpY3puMi1XQ0dLTnRxbUg2a1ZjVnNaclRBcWRUcHhnXzl3U2w0TWw2Rl9nLTNhYTBwYVhqMmZiVlllTDJEZzVpVzNTdEpTS3M?oc=5\" target=\"_blank\"&gt;Scarborough Company Acquired By Jeremy Hans Through ETL Fund As Founder Retires After 48 Years&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Pulse 2.0&lt;/font&gt;",
+      "signal": "Scarborough Company Acquired By Jeremy Hans Through ETL Fund As Founder Retires After 48 Years - Pulse 2.0",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas business owners liquidity events",
+        "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+        "sourceType": "liquidity_event",
+        "priority": "texas",
+        "title": "Scarborough Company Acquired By Jeremy Hans Through ETL Fund As Founder Retires After 48 Years - Pulse 2.0",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUplUVZuX0c0Qjl0U3hEU2xwS3ZUOGNOdE5YSUhYSHZzeGE3UmJoYkZ3ZHNhQzhQenJKMWRVQURpNkd0dTRxODB3SFViaWR2WEtHRFdPV1BCOTVaa3JWNlFzU3E4SnFqSW1uaGZpY3puMi1XQ0dLTnRxbUg2a1ZjVnNaclRBcWRUcHhnXzl3U2w0TWw2Rl9nLTNhYTBwYVhqMmZiVlllTDJEZzVpVzNTdEpTS3M?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQbUplUVZuX0c0Qjl0U3hEU2xwS3ZUOGNOdE5YSUhYSHZzeGE3UmJoYkZ3ZHNhQzhQenJKMWRVQURpNkd0dTRxODB3SFViaWR2WEtHRFdPV1BCOTVaa3JWNlFzU3E4SnFqSW1uaGZpY3puMi1XQ0dLTnRxbUg2a1ZjVnNaclRBcWRUcHhnXzl3U2w0TWw2Rl9nLTNhYTBwYVhqMmZiVlllTDJEZzVpVzNTdEpTS3M?oc=5\" target=\"_blank\"&gt;Scarborough Company Acquired By Jeremy Hans Through ETL Fund As Founder Retires After 48 Years&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Pulse 2.0&lt;/font&gt;",
+        "sourceDate": "Fri, 11 Dec 2026 17:03:23 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas business owners liquidity events",
+            "query": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+            "type": "liquidity_event",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22acquired%22%20OR%20%22sold%20his%20company%22%20OR%20%22sold%20her%20company%22%20OR%20%22founder%20exits%22%20OR%20%22liquidity%20event%22)%20Texas%20founder%20owner%20CEO&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-12T05:22:34.001Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Retires%20After",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Retires%20After+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Retires After and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Retires, I came across a public signal related to Scarborough Company Acquired By Jeremy Hans Through ETL Fund As Founder Retires After 48 Years - Pulse 2.0. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal",
+        "timely public trigger"
+      ],
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1797052953990-4cb31d3dae8088",
+      "name": "Stewart Law Group",
+      "title": "attorney",
+      "company": "Stewart Law Group",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHBrekVXV3F0d3VNX1ZKR1cxWnh4d0pWYmtmYmhSbGJzc2J1MzVueVR1TlIzNWpIYUJYeDZvejJ0YWV2MnBpaDJWeGJRTlB2bVlTb1BiWXdSMjU4cmhEbDA4ZmJjamJTU1prRFpZTXZhS012cldvQnI3N0tQRmIwSjl1M3prT29NVEgwLV81S19jOFVYZ09JTTNiZEdvaVp1WUVKZnk5bkw4Nl96LXc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHBrekVXV3F0d3VNX1ZKR1cxWnh4d0pWYmtmYmhSbGJzc2J1MzVueVR1TlIzNWpIYUJYeDZvejJ0YWV2MnBpaDJWeGJRTlB2bVlTb1BiWXdSMjU4cmhEbDA4ZmJjamJTU1prRFpZTXZhS012cldvQnI3N0tQRmIwSjl1M3prT29NVEgwLV81S19jOFVYZ09JTTNiZEdvaVp1WUVKZnk5bkw4Nl96LXc?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas law firm partners",
+      "sourceQuery": "(\"named partner\" OR \"managing partner\" OR \"promoted to partner\") \"law firm\" Texas",
+      "sourceDate": "Mon, 20 Jul 2026 07:00:00 GMT",
+      "sourceType": "attorney",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHBrekVXV3F0d3VNX1ZKR1cxWnh4d0pWYmtmYmhSbGJzc2J1MzVueVR1TlIzNWpIYUJYeDZvejJ0YWV2MnBpaDJWeGJRTlB2bVlTb1BiWXdSMjU4cmhEbDA4ZmJjamJTU1prRFpZTXZhS012cldvQnI3N0tQRmIwSjl1M3prT29NVEgwLV81S19jOFVYZ09JTTNiZEdvaVp1WUVKZnk5bkw4Nl96LXc?oc=5\" target=\"_blank\"&gt;Stewart Law Group Joins Forces with Fisher Phillips in Dallas&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Fisher Phillips LLP&lt;/font&gt;",
+      "signal": "Stewart Law Group Joins Forces with Fisher Phillips in Dallas - Fisher Phillips LLP",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas law firm partners",
+        "sourceQuery": "(\"named partner\" OR \"managing partner\" OR \"promoted to partner\") \"law firm\" Texas",
+        "sourceType": "attorney",
+        "priority": "texas",
+        "title": "Stewart Law Group Joins Forces with Fisher Phillips in Dallas - Fisher Phillips LLP",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHBrekVXV3F0d3VNX1ZKR1cxWnh4d0pWYmtmYmhSbGJzc2J1MzVueVR1TlIzNWpIYUJYeDZvejJ0YWV2MnBpaDJWeGJRTlB2bVlTb1BiWXdSMjU4cmhEbDA4ZmJjamJTU1prRFpZTXZhS012cldvQnI3N0tQRmIwSjl1M3prT29NVEgwLV81S19jOFVYZ09JTTNiZEdvaVp1WUVKZnk5bkw4Nl96LXc?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHBrekVXV3F0d3VNX1ZKR1cxWnh4d0pWYmtmYmhSbGJzc2J1MzVueVR1TlIzNWpIYUJYeDZvejJ0YWV2MnBpaDJWeGJRTlB2bVlTb1BiWXdSMjU4cmhEbDA4ZmJjamJTU1prRFpZTXZhS012cldvQnI3N0tQRmIwSjl1M3prT29NVEgwLV81S19jOFVYZ09JTTNiZEdvaVp1WUVKZnk5bkw4Nl96LXc?oc=5\" target=\"_blank\"&gt;Stewart Law Group Joins Forces with Fisher Phillips in Dallas&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Fisher Phillips LLP&lt;/font&gt;",
+        "sourceDate": "Mon, 20 Jul 2026 07:00:00 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas law firm partners",
+            "query": "(\"named partner\" OR \"managing partner\" OR \"promoted to partner\") \"law firm\" Texas",
+            "type": "attorney",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22named%20partner%22%20OR%20%22managing%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20Texas&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-12T05:22:33.990Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Stewart%20Law%20Group%20Stewart%20Law%20Group",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Stewart%20Law%20Group%20Stewart%20Law%20Group+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Stewart Law Group and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Stewart, I came across a public signal related to Stewart Law Group Joins Forces with Fisher Phillips in Dallas - Fisher Phillips LLP. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal",
+        "timely public trigger"
+      ],
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1797052954005-2e77d526fa926",
       "name": "Timothy J. Cutt",
       "title": "energy",
       "company": "QEP Resources",
@@ -1438,7 +1747,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.120Z",
+      "foundAt": "2026-12-12T05:22:34.005Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1477,7 +1786,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911109-77ab3c79b4b688",
+      "id": "rad-free-1797052953997-c0b167a9ce613",
       "name": "Trevor Roe Becomes Ownership",
       "title": "liquidity_event",
       "company": "Roe Strategic Capital",
@@ -1514,7 +1823,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.109Z",
+      "foundAt": "2026-12-12T05:22:33.997Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1554,7 +1863,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911118-d1de24557bf5f8",
+      "id": "rad-free-1797052954004-9211e9012df3e",
       "name": "Trump Called CEO For",
       "title": "energy",
       "company": "",
@@ -1591,7 +1900,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.118Z",
+      "foundAt": "2026-12-12T05:22:34.004Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1630,7 +1939,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911105-5add9b167afcb8",
+      "id": "rad-free-1797052953995-717aa0fa76a7a",
       "name": "Who Honors Kaleen Reyna",
       "title": "cpa",
       "company": "",
@@ -1667,7 +1976,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.105Z",
+      "foundAt": "2026-12-12T05:22:33.995Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1706,311 +2015,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911126-fefb13c0441c8",
-      "name": "ALBANY LAW FIRM ADDS",
-      "title": "attorney",
-      "company": "",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbFFOV2otZ1dmX0V3cEQwS1ByU0gzQW9lYjdsdEs3RDBhOURyd0lwYW5PSGpheENHaEFJanBlUTRrY2RPeW5OclN4T2t4NTlrR0Fta1lrVXphbDd0YzJQcG50Mlp0V0N1cW5Td2tNZGJyTWZ1NXBfN01ObFVGX3RraQ?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbFFOV2otZ1dmX0V3cEQwS1ByU0gzQW9lYjdsdEs3RDBhOURyd0lwYW5PSGpheENHaEFJanBlUTRrY2RPeW5OclN4T2t4NTlrR0Fta1lrVXphbDd0YzJQcG50Mlp0V0N1cW5Td2tNZGJyTWZ1NXBfN01ObFVGX3RraQ?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Mon, 26 Feb 2024 08:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNbFFOV2otZ1dmX0V3cEQwS1ByU0gzQW9lYjdsdEs3RDBhOURyd0lwYW5PSGpheENHaEFJanBlUTRrY2RPeW5OclN4T2t4NTlrR0Fta1lrVXphbDd0YzJQcG50Mlp0V0N1cW5Td2tNZGJyTWZ1NXBfN01ObFVGX3RraQ?oc=5\" target=\"_blank\"&gt;LEADING ALBANY LAW FIRM ADDS NAMED PARTNER&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Empire Report&lt;/font&gt;",
-      "signal": "LEADING ALBANY LAW FIRM ADDS NAMED PARTNER - Empire Report",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "LEADING ALBANY LAW FIRM ADDS NAMED PARTNER - Empire Report",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbFFOV2otZ1dmX0V3cEQwS1ByU0gzQW9lYjdsdEs3RDBhOURyd0lwYW5PSGpheENHaEFJanBlUTRrY2RPeW5OclN4T2t4NTlrR0Fta1lrVXphbDd0YzJQcG50Mlp0V0N1cW5Td2tNZGJyTWZ1NXBfN01ObFVGX3RraQ?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNbFFOV2otZ1dmX0V3cEQwS1ByU0gzQW9lYjdsdEs3RDBhOURyd0lwYW5PSGpheENHaEFJanBlUTRrY2RPeW5OclN4T2t4NTlrR0Fta1lrVXphbDd0YzJQcG50Mlp0V0N1cW5Td2tNZGJyTWZ1NXBfN01ObFVGX3RraQ?oc=5\" target=\"_blank\"&gt;LEADING ALBANY LAW FIRM ADDS NAMED PARTNER&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Empire Report&lt;/font&gt;",
-        "sourceDate": "Mon, 26 Feb 2024 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.126Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=ALBANY%20LAW%20FIRM%20ADDS",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=ALBANY%20LAW%20FIRM%20ADDS+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify ALBANY LAW FIRM ADDS and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi ALBANY, I came across a public signal related to LEADING ALBANY LAW FIRM ADDS NAMED PARTNER - Empire Report. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911126-3d9c53e9a647b",
-      "name": "At Reicker",
-      "title": "attorney",
-      "company": "McRoy Law Firm",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY3RVYi1nTE1KWFExUFMwNTdhNG9MSzhFdVRoTlVscGZpejBVSVFXNEhnd2xEQU5Vc2dPRU1hTFByUlhLTGVEMjlzRHU3blZkZXRmQm9zTzd1N25lUHo1WDBzVXpDS2IwdE5oYXRQTGNxUlpxWXM1SEFqNmFMTzMtNFJGQ1B6eXM2WmdMa09NMk1IMDRrNHh2b0JsVkNNQVZKMEktVkRQV3lYRk53YUtoSnNxOFNQZGVEdnpuWl9B?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY3RVYi1nTE1KWFExUFMwNTdhNG9MSzhFdVRoTlVscGZpejBVSVFXNEhnd2xEQU5Vc2dPRU1hTFByUlhLTGVEMjlzRHU3blZkZXRmQm9zTzd1N25lUHo1WDBzVXpDS2IwdE5oYXRQTGNxUlpxWXM1SEFqNmFMTzMtNFJGQ1B6eXM2WmdMa09NMk1IMDRrNHh2b0JsVkNNQVZKMEktVkRQV3lYRk53YUtoSnNxOFNQZGVEdnpuWl9B?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Mon, 10 Mar 2025 07:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNY3RVYi1nTE1KWFExUFMwNTdhNG9MSzhFdVRoTlVscGZpejBVSVFXNEhnd2xEQU5Vc2dPRU1hTFByUlhLTGVEMjlzRHU3blZkZXRmQm9zTzd1N25lUHo1WDBzVXpDS2IwdE5oYXRQTGNxUlpxWXM1SEFqNmFMTzMtNFJGQ1B6eXM2WmdMa09NMk1IMDRrNHh2b0JsVkNNQVZKMEktVkRQV3lYRk53YUtoSnNxOFNQZGVEdnpuWl9B?oc=5\" target=\"_blank\"&gt;Meghan Woodsome Promoted To Managing Partner At Reicker, Pfau, Pyle and McRoy Law Firm&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;edhat&lt;/font&gt;",
-      "signal": "Meghan Woodsome Promoted To Managing Partner At Reicker, Pfau, Pyle and McRoy Law Firm - edhat",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Meghan Woodsome Promoted To Managing Partner At Reicker, Pfau, Pyle and McRoy Law Firm - edhat",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY3RVYi1nTE1KWFExUFMwNTdhNG9MSzhFdVRoTlVscGZpejBVSVFXNEhnd2xEQU5Vc2dPRU1hTFByUlhLTGVEMjlzRHU3blZkZXRmQm9zTzd1N25lUHo1WDBzVXpDS2IwdE5oYXRQTGNxUlpxWXM1SEFqNmFMTzMtNFJGQ1B6eXM2WmdMa09NMk1IMDRrNHh2b0JsVkNNQVZKMEktVkRQV3lYRk53YUtoSnNxOFNQZGVEdnpuWl9B?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNY3RVYi1nTE1KWFExUFMwNTdhNG9MSzhFdVRoTlVscGZpejBVSVFXNEhnd2xEQU5Vc2dPRU1hTFByUlhLTGVEMjlzRHU3blZkZXRmQm9zTzd1N25lUHo1WDBzVXpDS2IwdE5oYXRQTGNxUlpxWXM1SEFqNmFMTzMtNFJGQ1B6eXM2WmdMa09NMk1IMDRrNHh2b0JsVkNNQVZKMEktVkRQV3lYRk53YUtoSnNxOFNQZGVEdnpuWl9B?oc=5\" target=\"_blank\"&gt;Meghan Woodsome Promoted To Managing Partner At Reicker, Pfau, Pyle and McRoy Law Firm&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;edhat&lt;/font&gt;",
-        "sourceDate": "Mon, 10 Mar 2025 07:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.126Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=At%20Reicker%20McRoy%20Law%20Firm",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=At%20Reicker%20McRoy%20Law%20Firm+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify At Reicker and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi At, I came across a public signal related to Meghan Woodsome Promoted To Managing Partner At Reicker, Pfau, Pyle and McRoy Law Firm - edhat. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911127-075a24c06fccd",
-      "name": "Brigitte Alanis",
-      "title": "attorney",
-      "company": "",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUVfTzRDdXpkSzIxb29oQVd4ZVRLVTdraGlDZlhjckwyX1pXcE9SSGstSF9RVnZGdDVuY2lmbk1YYUFGVUVLN0JUazJKZUxGSFRYSlpJVkh0RmIzZVVmYjV0S0gtUnpoWnQ2ZmoyN1ZsR1pTMkJmTm9lZWhkWXF0UmVBOF9mUkVKcElfdEQxVmN3bEFQYVhvOU5hYm44LWlzbWZ2UkdGY1B2RTVfcTRuNXRQX0JyVGtfc21keWZmTERSc2lHRGh0Nkl6NFRaUFJVem51RHY0elY?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUVfTzRDdXpkSzIxb29oQVd4ZVRLVTdraGlDZlhjckwyX1pXcE9SSGstSF9RVnZGdDVuY2lmbk1YYUFGVUVLN0JUazJKZUxGSFRYSlpJVkh0RmIzZVVmYjV0S0gtUnpoWnQ2ZmoyN1ZsR1pTMkJmTm9lZWhkWXF0UmVBOF9mUkVKcElfdEQxVmN3bEFQYVhvOU5hYm44LWlzbWZ2UkdGY1B2RTVfcTRuNXRQX0JyVGtfc21keWZmTERSc2lHRGh0Nkl6NFRaUFJVem51RHY0elY?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Tue, 28 Jan 2025 08:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUVfTzRDdXpkSzIxb29oQVd4ZVRLVTdraGlDZlhjckwyX1pXcE9SSGstSF9RVnZGdDVuY2lmbk1YYUFGVUVLN0JUazJKZUxGSFRYSlpJVkh0RmIzZVVmYjV0S0gtUnpoWnQ2ZmoyN1ZsR1pTMkJmTm9lZWhkWXF0UmVBOF9mUkVKcElfdEQxVmN3bEFQYVhvOU5hYm44LWlzbWZ2UkdGY1B2RTVfcTRuNXRQX0JyVGtfc21keWZmTERSc2lHRGh0Nkl6NFRaUFJVem51RHY0elY?oc=5\" target=\"_blank\"&gt;Brigitte Alanis promoted to Partner at music law firm King, Holmes, Paterno & Soriano, LLP&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Music Business Worldwide&lt;/font&gt;",
-      "signal": "Brigitte Alanis promoted to Partner at music law firm King, Holmes, Paterno & Soriano, LLP - Music Business Worldwide",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Brigitte Alanis promoted to Partner at music law firm King, Holmes, Paterno & Soriano, LLP - Music Business Worldwide",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUVfTzRDdXpkSzIxb29oQVd4ZVRLVTdraGlDZlhjckwyX1pXcE9SSGstSF9RVnZGdDVuY2lmbk1YYUFGVUVLN0JUazJKZUxGSFRYSlpJVkh0RmIzZVVmYjV0S0gtUnpoWnQ2ZmoyN1ZsR1pTMkJmTm9lZWhkWXF0UmVBOF9mUkVKcElfdEQxVmN3bEFQYVhvOU5hYm44LWlzbWZ2UkdGY1B2RTVfcTRuNXRQX0JyVGtfc21keWZmTERSc2lHRGh0Nkl6NFRaUFJVem51RHY0elY?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLUVfTzRDdXpkSzIxb29oQVd4ZVRLVTdraGlDZlhjckwyX1pXcE9SSGstSF9RVnZGdDVuY2lmbk1YYUFGVUVLN0JUazJKZUxGSFRYSlpJVkh0RmIzZVVmYjV0S0gtUnpoWnQ2ZmoyN1ZsR1pTMkJmTm9lZWhkWXF0UmVBOF9mUkVKcElfdEQxVmN3bEFQYVhvOU5hYm44LWlzbWZ2UkdGY1B2RTVfcTRuNXRQX0JyVGtfc21keWZmTERSc2lHRGh0Nkl6NFRaUFJVem51RHY0elY?oc=5\" target=\"_blank\"&gt;Brigitte Alanis promoted to Partner at music law firm King, Holmes, Paterno & Soriano, LLP&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Music Business Worldwide&lt;/font&gt;",
-        "sourceDate": "Tue, 28 Jan 2025 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.127Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Brigitte%20Alanis",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Brigitte%20Alanis+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Brigitte Alanis and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Brigitte, I came across a public signal related to Brigitte Alanis promoted to Partner at music law firm King, Holmes, Paterno & Soriano, LLP - Music Business Worldwide. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911126-4795b5bc4d5aa",
-      "name": "Cosmina Morariu",
-      "title": "attorney",
-      "company": "",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVW13RlMtU3RzdnZZNml6T05USm0tZ2VLZEUtLV9telE4WDJiN0RfNjJfUnd5WlFhalhPb0dPazUtcTJJVm1vYUFoU3NvYlpfTjNSQnMwbHJGdTlXeG4xa1JIc3lRakhJb1BybHBvMmQ0TUNNQTczVUlQT3B1SzdFck01bXp3UXJlLVBiXzJFNkMxTTNaT2RKdUhzeHBkWGxBU1dRNzAxNVUycVQ5?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVW13RlMtU3RzdnZZNml6T05USm0tZ2VLZEUtLV9telE4WDJiN0RfNjJfUnd5WlFhalhPb0dPazUtcTJJVm1vYUFoU3NvYlpfTjNSQnMwbHJGdTlXeG4xa1JIc3lRakhJb1BybHBvMmQ0TUNNQTczVUlQT3B1SzdFck01bXp3UXJlLVBiXzJFNkMxTTNaT2RKdUhzeHBkWGxBU1dRNzAxNVUycVQ5?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Tue, 06 Jan 2026 08:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOVW13RlMtU3RzdnZZNml6T05USm0tZ2VLZEUtLV9telE4WDJiN0RfNjJfUnd5WlFhalhPb0dPazUtcTJJVm1vYUFoU3NvYlpfTjNSQnMwbHJGdTlXeG4xa1JIc3lRakhJb1BybHBvMmQ0TUNNQTczVUlQT3B1SzdFck01bXp3UXJlLVBiXzJFNkMxTTNaT2RKdUhzeHBkWGxBU1dRNzAxNVUycVQ5?oc=5\" target=\"_blank\"&gt;Cosmina Morariu Named Managing Partner of Fragomen’s Canadian Practice&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Fragomen&lt;/font&gt;",
-      "signal": "Cosmina Morariu Named Managing Partner of Fragomen’s Canadian Practice - Fragomen",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Cosmina Morariu Named Managing Partner of Fragomen’s Canadian Practice - Fragomen",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVW13RlMtU3RzdnZZNml6T05USm0tZ2VLZEUtLV9telE4WDJiN0RfNjJfUnd5WlFhalhPb0dPazUtcTJJVm1vYUFoU3NvYlpfTjNSQnMwbHJGdTlXeG4xa1JIc3lRakhJb1BybHBvMmQ0TUNNQTczVUlQT3B1SzdFck01bXp3UXJlLVBiXzJFNkMxTTNaT2RKdUhzeHBkWGxBU1dRNzAxNVUycVQ5?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOVW13RlMtU3RzdnZZNml6T05USm0tZ2VLZEUtLV9telE4WDJiN0RfNjJfUnd5WlFhalhPb0dPazUtcTJJVm1vYUFoU3NvYlpfTjNSQnMwbHJGdTlXeG4xa1JIc3lRakhJb1BybHBvMmQ0TUNNQTczVUlQT3B1SzdFck01bXp3UXJlLVBiXzJFNkMxTTNaT2RKdUhzeHBkWGxBU1dRNzAxNVUycVQ5?oc=5\" target=\"_blank\"&gt;Cosmina Morariu Named Managing Partner of Fragomen’s Canadian Practice&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Fragomen&lt;/font&gt;",
-        "sourceDate": "Tue, 06 Jan 2026 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.126Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Cosmina%20Morariu",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Cosmina%20Morariu+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Cosmina Morariu and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Cosmina, I came across a public signal related to Cosmina Morariu Named Managing Partner of Fragomen’s Canadian Practice - Fragomen. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911124-675cc97530d278",
+      "id": "rad-free-1797052954007-fc2e57533e1bf",
       "name": "Glen McGorty",
       "title": "attorney",
       "company": "New York Law",
@@ -2047,7 +2052,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.124Z",
+      "foundAt": "2026-12-12T05:22:34.007Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2086,159 +2091,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911124-40cb3c0c81ea7",
-      "name": "GW Alumna",
-      "title": "attorney",
-      "company": "New York Law Firm",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ISVdtclgtSEVaeWJhemphWnRiT0hUUTdtVTZRNm0zZXE0cjM4WkxabmEwcVYyLWJCcENwYUhYM2tHT0U5Z1FRaVc5NzdRd2IyMXgyM0tWR3BJclZwMWJBdDFReTFzNmszSktwLUE1b2w0THc?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ISVdtclgtSEVaeWJhemphWnRiT0hUUTdtVTZRNm0zZXE0cjM4WkxabmEwcVYyLWJCcENwYUhYM2tHT0U5Z1FRaVc5NzdRd2IyMXgyM0tWR3BJclZwMWJBdDFReTFzNmszSktwLUE1b2w0THc?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Fri, 12 Jan 2024 08:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9ISVdtclgtSEVaeWJhemphWnRiT0hUUTdtVTZRNm0zZXE0cjM4WkxabmEwcVYyLWJCcENwYUhYM2tHT0U5Z1FRaVc5NzdRd2IyMXgyM0tWR3BJclZwMWJBdDFReTFzNmszSktwLUE1b2w0THc?oc=5\" target=\"_blank\"&gt;GW Alumna Named Partner at New York Law Firm&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;GW Today&lt;/font&gt;",
-      "signal": "GW Alumna Named Partner at New York Law Firm - GW Today",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "GW Alumna Named Partner at New York Law Firm - GW Today",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ISVdtclgtSEVaeWJhemphWnRiT0hUUTdtVTZRNm0zZXE0cjM4WkxabmEwcVYyLWJCcENwYUhYM2tHT0U5Z1FRaVc5NzdRd2IyMXgyM0tWR3BJclZwMWJBdDFReTFzNmszSktwLUE1b2w0THc?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9ISVdtclgtSEVaeWJhemphWnRiT0hUUTdtVTZRNm0zZXE0cjM4WkxabmEwcVYyLWJCcENwYUhYM2tHT0U5Z1FRaVc5NzdRd2IyMXgyM0tWR3BJclZwMWJBdDFReTFzNmszSktwLUE1b2w0THc?oc=5\" target=\"_blank\"&gt;GW Alumna Named Partner at New York Law Firm&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;GW Today&lt;/font&gt;",
-        "sourceDate": "Fri, 12 Jan 2024 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.124Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=GW%20Alumna%20New%20York%20Law%20Firm",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=GW%20Alumna%20New%20York%20Law%20Firm+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify GW Alumna and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi GW, I came across a public signal related to GW Alumna Named Partner at New York Law Firm - GW Today. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911124-af2a00e6b1a83",
-      "name": "Jason E. Rosen Joins",
-      "title": "attorney",
-      "company": "",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbjlhYVYtZHVyLThLajA5T2ROclhyMXBES1p1N1RDal9IQmhDekp3TXZFd294eU5pQUh3WmQ0UDQyOXI1eFJQUktncW1CZ0VBc0tMQlV6cWVmUHhrcFV3Mm5BRGl0X05rNzRGbDhDUl95U3VBVDJMaG93M3hjbGNOYXE2Vnp3LWo0VU5tVzRjUHk1M2RzWkVoQV85NGJWRG1fQzAtVUpKb0g1Q0FsdVhVYmM2aTFJNHNrQlRsYktPMW1jQndXMUZXM2xWSHdwbzFESFE?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbjlhYVYtZHVyLThLajA5T2ROclhyMXBES1p1N1RDal9IQmhDekp3TXZFd294eU5pQUh3WmQ0UDQyOXI1eFJQUktncW1CZ0VBc0tMQlV6cWVmUHhrcFV3Mm5BRGl0X05rNzRGbDhDUl95U3VBVDJMaG93M3hjbGNOYXE2Vnp3LWo0VU5tVzRjUHk1M2RzWkVoQV85NGJWRG1fQzAtVUpKb0g1Q0FsdVhVYmM2aTFJNHNrQlRsYktPMW1jQndXMUZXM2xWSHdwbzFESFE?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Fri, 08 Aug 2025 07:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbjlhYVYtZHVyLThLajA5T2ROclhyMXBES1p1N1RDal9IQmhDekp3TXZFd294eU5pQUh3WmQ0UDQyOXI1eFJQUktncW1CZ0VBc0tMQlV6cWVmUHhrcFV3Mm5BRGl0X05rNzRGbDhDUl95U3VBVDJMaG93M3hjbGNOYXE2Vnp3LWo0VU5tVzRjUHk1M2RzWkVoQV85NGJWRG1fQzAtVUpKb0g1Q0FsdVhVYmM2aTFJNHNrQlRsYktPMW1jQndXMUZXM2xWSHdwbzFESFE?oc=5\" target=\"_blank\"&gt;Business Litigator and Commercial Transactions Attorney Jason E. Rosen Joins Hinshaw’s Miami Office as a Partner&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Hinshaw & Culbertson LLP&lt;/font&gt;",
-      "signal": "Business Litigator and Commercial Transactions Attorney Jason E. Rosen Joins Hinshaw’s Miami Office as a Partner - Hinshaw & Culbertson LLP",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Business Litigator and Commercial Transactions Attorney Jason E. Rosen Joins Hinshaw’s Miami Office as a Partner - Hinshaw & Culbertson LLP",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbjlhYVYtZHVyLThLajA5T2ROclhyMXBES1p1N1RDal9IQmhDekp3TXZFd294eU5pQUh3WmQ0UDQyOXI1eFJQUktncW1CZ0VBc0tMQlV6cWVmUHhrcFV3Mm5BRGl0X05rNzRGbDhDUl95U3VBVDJMaG93M3hjbGNOYXE2Vnp3LWo0VU5tVzRjUHk1M2RzWkVoQV85NGJWRG1fQzAtVUpKb0g1Q0FsdVhVYmM2aTFJNHNrQlRsYktPMW1jQndXMUZXM2xWSHdwbzFESFE?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbjlhYVYtZHVyLThLajA5T2ROclhyMXBES1p1N1RDal9IQmhDekp3TXZFd294eU5pQUh3WmQ0UDQyOXI1eFJQUktncW1CZ0VBc0tMQlV6cWVmUHhrcFV3Mm5BRGl0X05rNzRGbDhDUl95U3VBVDJMaG93M3hjbGNOYXE2Vnp3LWo0VU5tVzRjUHk1M2RzWkVoQV85NGJWRG1fQzAtVUpKb0g1Q0FsdVhVYmM2aTFJNHNrQlRsYktPMW1jQndXMUZXM2xWSHdwbzFESFE?oc=5\" target=\"_blank\"&gt;Business Litigator and Commercial Transactions Attorney Jason E. Rosen Joins Hinshaw’s Miami Office as a Partner&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Hinshaw & Culbertson LLP&lt;/font&gt;",
-        "sourceDate": "Fri, 08 Aug 2025 07:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.124Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Jason%20E.%20Rosen%20Joins",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Jason%20E.%20Rosen%20Joins+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Jason E. Rosen Joins and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Jason, I came across a public signal related to Business Litigator and Commercial Transactions Attorney Jason E. Rosen Joins Hinshaw’s Miami Office as a Partner - Hinsh. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911123-f052b6c3e4c4e8",
+      "id": "rad-free-1797052954006-a2b42abdae49a",
       "name": "Lieu Balu Is Building",
       "title": "physician",
       "company": "",
@@ -2275,7 +2128,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.123Z",
+      "foundAt": "2026-12-12T05:22:34.006Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2313,7 +2166,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911123-ea46ae118f4408",
+      "id": "rad-free-1797052954007-7e7c0df8cf3258",
       "name": "Michael Brelje Named Partner",
       "title": "attorney",
       "company": "Santa Barbara Law Firm",
@@ -2350,7 +2203,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.123Z",
+      "foundAt": "2026-12-12T05:22:34.007Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2389,387 +2242,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1796966911127-59a74ae995b85",
-      "name": "Mullins Law Group",
-      "title": "attorney",
-      "company": "Mullins Law Group",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV01YcDR4a0xMQW54cXZtaGl5elRGektlV0RGNWlWLVlxN01kRkI5WEVVREYwQ2FrZ190TW9qSHJ3bHNzOXY2Vm9ZS0dtZWl6d1JaYzR5dV9mTnNacDJlUUJCV0R4WFltVnJueGQ4YU5lZm5Kd29OUUYtNEZ0cl8yRXFxM3JRa2JlRmJSS1VaMWRmcDVycnV6bnNiQUNZSDNuQi1jakpIQ0lDZnZMOE9HbVRnTXRLaFNTWGtldWg0SkJ6bi0wQkotNDRiU1lsRVlEb0JnYm96dVI1eUxT?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV01YcDR4a0xMQW54cXZtaGl5elRGektlV0RGNWlWLVlxN01kRkI5WEVVREYwQ2FrZ190TW9qSHJ3bHNzOXY2Vm9ZS0dtZWl6d1JaYzR5dV9mTnNacDJlUUJCV0R4WFltVnJueGQ4YU5lZm5Kd29OUUYtNEZ0cl8yRXFxM3JRa2JlRmJSS1VaMWRmcDVycnV6bnNiQUNZSDNuQi1jakpIQ0lDZnZMOE9HbVRnTXRLaFNTWGtldWg0SkJ6bi0wQkotNDRiU1lsRVlEb0JnYm96dVI1eUxT?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV01YcDR4a0xMQW54cXZtaGl5elRGektlV0RGNWlWLVlxN01kRkI5WEVVREYwQ2FrZ190TW9qSHJ3bHNzOXY2Vm9ZS0dtZWl6d1JaYzR5dV9mTnNacDJlUUJCV0R4WFltVnJueGQ4YU5lZm5Kd29OUUYtNEZ0cl8yRXFxM3JRa2JlRmJSS1VaMWRmcDVycnV6bnNiQUNZSDNuQi1jakpIQ0lDZnZMOE9HbVRnTXRLaFNTWGtldWg0SkJ6bi0wQkotNDRiU1lsRVlEb0JnYm96dVI1eUxT?oc=5\" target=\"_blank\"&gt;Mullins Law Group Named to Best Law Firms® for Third Consecutive Year in Transportation Law&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Canton Repository&lt;/font&gt;",
-      "signal": "Mullins Law Group Named to Best Law Firms® for Third Consecutive Year in Transportation Law - Canton Repository",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Mullins Law Group Named to Best Law Firms® for Third Consecutive Year in Transportation Law - Canton Repository",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV01YcDR4a0xMQW54cXZtaGl5elRGektlV0RGNWlWLVlxN01kRkI5WEVVREYwQ2FrZ190TW9qSHJ3bHNzOXY2Vm9ZS0dtZWl6d1JaYzR5dV9mTnNacDJlUUJCV0R4WFltVnJueGQ4YU5lZm5Kd29OUUYtNEZ0cl8yRXFxM3JRa2JlRmJSS1VaMWRmcDVycnV6bnNiQUNZSDNuQi1jakpIQ0lDZnZMOE9HbVRnTXRLaFNTWGtldWg0SkJ6bi0wQkotNDRiU1lsRVlEb0JnYm96dVI1eUxT?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV01YcDR4a0xMQW54cXZtaGl5elRGektlV0RGNWlWLVlxN01kRkI5WEVVREYwQ2FrZ190TW9qSHJ3bHNzOXY2Vm9ZS0dtZWl6d1JaYzR5dV9mTnNacDJlUUJCV0R4WFltVnJueGQ4YU5lZm5Kd29OUUYtNEZ0cl8yRXFxM3JRa2JlRmJSS1VaMWRmcDVycnV6bnNiQUNZSDNuQi1jakpIQ0lDZnZMOE9HbVRnTXRLaFNTWGtldWg0SkJ6bi0wQkotNDRiU1lsRVlEb0JnYm96dVI1eUxT?oc=5\" target=\"_blank\"&gt;Mullins Law Group Named to Best Law Firms® for Third Consecutive Year in Transportation Law&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Canton Repository&lt;/font&gt;",
-        "sourceDate": "Fri, 06 Nov 2026 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.127Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Mullins%20Law%20Group%20Mullins%20Law%20Group",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Mullins%20Law%20Group%20Mullins%20Law%20Group+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Mullins Law Group and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Mullins, I came across a public signal related to Mullins Law Group Named to Best Law Firms® for Third Consecutive Year in Transportation Law - Canton Repository. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911125-25c47b5f4c3588",
-      "name": "Nicholas Behrman",
-      "title": "attorney",
-      "company": "Law Firm",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWpSQm84c0Z5TWNQZ2pPZTlpMHZfajdmdHByNXlDS2ZoUlV6Zm9UVEZpN2FSUDN5ck1YdWxkMmpYUE9VZ3NyWUlYSmdNdU9wMGV2dDlQaUFLYUZiR1BUMjA0QURiRV9BaU9EUDgwWjJ1XzNlcHlpbHV5WkpYVmNDZGU2X01zU0pCdWNXamR3b2dzTkl6a2hDNm94dlczTEI4T0lKa3hYdw?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWpSQm84c0Z5TWNQZ2pPZTlpMHZfajdmdHByNXlDS2ZoUlV6Zm9UVEZpN2FSUDN5ck1YdWxkMmpYUE9VZ3NyWUlYSmdNdU9wMGV2dDlQaUFLYUZiR1BUMjA0QURiRV9BaU9EUDgwWjJ1XzNlcHlpbHV5WkpYVmNDZGU2X01zU0pCdWNXamR3b2dzTkl6a2hDNm94dlczTEI4T0lKa3hYdw?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Fri, 21 Feb 2025 08:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWpSQm84c0Z5TWNQZ2pPZTlpMHZfajdmdHByNXlDS2ZoUlV6Zm9UVEZpN2FSUDN5ck1YdWxkMmpYUE9VZ3NyWUlYSmdNdU9wMGV2dDlQaUFLYUZiR1BUMjA0QURiRV9BaU9EUDgwWjJ1XzNlcHlpbHV5WkpYVmNDZGU2X01zU0pCdWNXamR3b2dzTkl6a2hDNm94dlczTEI4T0lKa3hYdw?oc=5\" target=\"_blank\"&gt;Nicholas Behrman Named Partner at Law Firm Reicker, Pfau, Pyle and McRoy&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Santa Barbara Independent&lt;/font&gt;",
-      "signal": "Nicholas Behrman Named Partner at Law Firm Reicker, Pfau, Pyle and McRoy - Santa Barbara Independent",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Nicholas Behrman Named Partner at Law Firm Reicker, Pfau, Pyle and McRoy - Santa Barbara Independent",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWpSQm84c0Z5TWNQZ2pPZTlpMHZfajdmdHByNXlDS2ZoUlV6Zm9UVEZpN2FSUDN5ck1YdWxkMmpYUE9VZ3NyWUlYSmdNdU9wMGV2dDlQaUFLYUZiR1BUMjA0QURiRV9BaU9EUDgwWjJ1XzNlcHlpbHV5WkpYVmNDZGU2X01zU0pCdWNXamR3b2dzTkl6a2hDNm94dlczTEI4T0lKa3hYdw?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWpSQm84c0Z5TWNQZ2pPZTlpMHZfajdmdHByNXlDS2ZoUlV6Zm9UVEZpN2FSUDN5ck1YdWxkMmpYUE9VZ3NyWUlYSmdNdU9wMGV2dDlQaUFLYUZiR1BUMjA0QURiRV9BaU9EUDgwWjJ1XzNlcHlpbHV5WkpYVmNDZGU2X01zU0pCdWNXamR3b2dzTkl6a2hDNm94dlczTEI4T0lKa3hYdw?oc=5\" target=\"_blank\"&gt;Nicholas Behrman Named Partner at Law Firm Reicker, Pfau, Pyle and McRoy&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Santa Barbara Independent&lt;/font&gt;",
-        "sourceDate": "Fri, 21 Feb 2025 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.125Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Nicholas%20Behrman%20Law%20Firm",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Nicholas%20Behrman%20Law%20Firm+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Nicholas Behrman and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Nicholas, I came across a public signal related to Nicholas Behrman Named Partner at Law Firm Reicker, Pfau, Pyle and McRoy - Santa Barbara Independent. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911124-2d8189d3431128",
-      "name": "Rich Rabin",
-      "title": "attorney",
-      "company": "",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlNXeW13b1VmeGNRS013cThzdGI1Ym4xanBVVWhaeWhONkN4VkNETGM0cGs5dVJLMDVjNWlXWnVfOG5aUng2Rmc4Y2dfV1d5VUVvMmZJclRKbW5hZmZoaWtiQkNIQ3dicmNUY1U3QkYyaEhoV19IVlZGaWFMd1U5OFpVR2VTd1UxdUE0YzdsanlTMUFfbGU5VURBQjN0QURRWlV1aEJEMjQxN2l3VjFieA?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlNXeW13b1VmeGNRS013cThzdGI1Ym4xanBVVWhaeWhONkN4VkNETGM0cGs5dVJLMDVjNWlXWnVfOG5aUng2Rmc4Y2dfV1d5VUVvMmZJclRKbW5hZmZoaWtiQkNIQ3dicmNUY1U3QkYyaEhoV19IVlZGaWFMd1U5OFpVR2VTd1UxdUE0YzdsanlTMUFfbGU5VURBQjN0QURRWlV1aEJEMjQxN2l3VjFieA?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Tue, 18 Feb 2025 08:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlNXeW13b1VmeGNRS013cThzdGI1Ym4xanBVVWhaeWhONkN4VkNETGM0cGs5dVJLMDVjNWlXWnVfOG5aUng2Rmc4Y2dfV1d5VUVvMmZJclRKbW5hZmZoaWtiQkNIQ3dicmNUY1U3QkYyaEhoV19IVlZGaWFMd1U5OFpVR2VTd1UxdUE0YzdsanlTMUFfbGU5VURBQjN0QURRWlV1aEJEMjQxN2l3VjFieA?oc=5\" target=\"_blank\"&gt;Rich Rabin Named Partner in Charge of Akin’s New York Office&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Akin Gump Strauss Hauer & Feld LLP&lt;/font&gt;",
-      "signal": "Rich Rabin Named Partner in Charge of Akin’s New York Office - Akin Gump Strauss Hauer & Feld LLP",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Rich Rabin Named Partner in Charge of Akin’s New York Office - Akin Gump Strauss Hauer & Feld LLP",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlNXeW13b1VmeGNRS013cThzdGI1Ym4xanBVVWhaeWhONkN4VkNETGM0cGs5dVJLMDVjNWlXWnVfOG5aUng2Rmc4Y2dfV1d5VUVvMmZJclRKbW5hZmZoaWtiQkNIQ3dicmNUY1U3QkYyaEhoV19IVlZGaWFMd1U5OFpVR2VTd1UxdUE0YzdsanlTMUFfbGU5VURBQjN0QURRWlV1aEJEMjQxN2l3VjFieA?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlNXeW13b1VmeGNRS013cThzdGI1Ym4xanBVVWhaeWhONkN4VkNETGM0cGs5dVJLMDVjNWlXWnVfOG5aUng2Rmc4Y2dfV1d5VUVvMmZJclRKbW5hZmZoaWtiQkNIQ3dicmNUY1U3QkYyaEhoV19IVlZGaWFMd1U5OFpVR2VTd1UxdUE0YzdsanlTMUFfbGU5VURBQjN0QURRWlV1aEJEMjQxN2l3VjFieA?oc=5\" target=\"_blank\"&gt;Rich Rabin Named Partner in Charge of Akin’s New York Office&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Akin Gump Strauss Hauer & Feld LLP&lt;/font&gt;",
-        "sourceDate": "Tue, 18 Feb 2025 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.124Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Rich%20Rabin",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Rich%20Rabin+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Rich Rabin and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Rich, I came across a public signal related to Rich Rabin Named Partner in Charge of Akin’s New York Office - Akin Gump Strauss Hauer & Feld LLP. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911127-3ecabbe094f2f8",
-      "name": "Sarah Scott",
-      "title": "attorney",
-      "company": "LaPolt Law",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYmFIUW5Hc3NtX0hXT093TUxZQ3VJOXd4d3J3VEpXOFdWcnJSWFBPSUJPZ3djdk4yRGNObkdWdmhtV3l0aEtiWVhnM1U1TUJNZEhvRUkwelNXMHJfUlpEU2hwYzZYakVnRmFjZ0hJWjhIUkpZUlVKbUtZWGUtZ29lYXZTS1UyenoxZEh2NWw3SDk4Zw?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYmFIUW5Hc3NtX0hXT093TUxZQ3VJOXd4d3J3VEpXOFdWcnJSWFBPSUJPZ3djdk4yRGNObkdWdmhtV3l0aEtiWVhnM1U1TUJNZEhvRUkwelNXMHJfUlpEU2hwYzZYakVnRmFjZ0hJWjhIUkpZUlVKbUtZWGUtZ29lYXZTS1UyenoxZEh2NWw3SDk4Zw?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Mon, 21 Jun 2021 07:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOYmFIUW5Hc3NtX0hXT093TUxZQ3VJOXd4d3J3VEpXOFdWcnJSWFBPSUJPZ3djdk4yRGNObkdWdmhtV3l0aEtiWVhnM1U1TUJNZEhvRUkwelNXMHJfUlpEU2hwYzZYakVnRmFjZ0hJWjhIUkpZUlVKbUtZWGUtZ29lYXZTS1UyenoxZEh2NWw3SDk4Zw?oc=5\" target=\"_blank\"&gt;Sarah Scott named Managing Partner at LaPolt Law&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Music Business Worldwide&lt;/font&gt;",
-      "signal": "Sarah Scott named Managing Partner at LaPolt Law - Music Business Worldwide",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Sarah Scott named Managing Partner at LaPolt Law - Music Business Worldwide",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYmFIUW5Hc3NtX0hXT093TUxZQ3VJOXd4d3J3VEpXOFdWcnJSWFBPSUJPZ3djdk4yRGNObkdWdmhtV3l0aEtiWVhnM1U1TUJNZEhvRUkwelNXMHJfUlpEU2hwYzZYakVnRmFjZ0hJWjhIUkpZUlVKbUtZWGUtZ29lYXZTS1UyenoxZEh2NWw3SDk4Zw?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOYmFIUW5Hc3NtX0hXT093TUxZQ3VJOXd4d3J3VEpXOFdWcnJSWFBPSUJPZ3djdk4yRGNObkdWdmhtV3l0aEtiWVhnM1U1TUJNZEhvRUkwelNXMHJfUlpEU2hwYzZYakVnRmFjZ0hJWjhIUkpZUlVKbUtZWGUtZ29lYXZTS1UyenoxZEh2NWw3SDk4Zw?oc=5\" target=\"_blank\"&gt;Sarah Scott named Managing Partner at LaPolt Law&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Music Business Worldwide&lt;/font&gt;",
-        "sourceDate": "Mon, 21 Jun 2021 07:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.127Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Sarah%20Scott%20LaPolt%20Law",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Sarah%20Scott%20LaPolt%20Law+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Sarah Scott and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Sarah, I came across a public signal related to Sarah Scott named Managing Partner at LaPolt Law - Music Business Worldwide. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911125-d4548a275233c",
-      "name": "Seema Bhatt",
-      "title": "attorney",
-      "company": "Minami Tamaki LLP Law Firm",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUNsb1I0U1cteTFmSFZjdmFCcjFXZG13YUJFbk1uMEk3WW1ETHQzOXctS2d1QnE5dkM5REJxWjFZX2p4dmE0d011TGpVZjVTV29pb1N3VWF2V3BHOUx1Z25KQ1lTZ3JHTFF2REU4ZzBOQVBsT2VCN29Id0doRUQ4OGpjWTRsdGpBdGc?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUNsb1I0U1cteTFmSFZjdmFCcjFXZG13YUJFbk1uMEk3WW1ETHQzOXctS2d1QnE5dkM5REJxWjFZX2p4dmE0d011TGpVZjVTV29pb1N3VWF2V3BHOUx1Z25KQ1lTZ3JHTFF2REU4ZzBOQVBsT2VCN29Id0doRUQ4OGpjWTRsdGpBdGc?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Wed, 15 Jan 2025 08:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUNsb1I0U1cteTFmSFZjdmFCcjFXZG13YUJFbk1uMEk3WW1ETHQzOXctS2d1QnE5dkM5REJxWjFZX2p4dmE0d011TGpVZjVTV29pb1N3VWF2V3BHOUx1Z25KQ1lTZ3JHTFF2REU4ZzBOQVBsT2VCN29Id0doRUQ4OGpjWTRsdGpBdGc?oc=5\" target=\"_blank\"&gt;Seema Bhatt Named Partner at Minami Tamaki LLP Law Firm&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;India Currents&lt;/font&gt;",
-      "signal": "Seema Bhatt Named Partner at Minami Tamaki LLP Law Firm - India Currents",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Seema Bhatt Named Partner at Minami Tamaki LLP Law Firm - India Currents",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUNsb1I0U1cteTFmSFZjdmFCcjFXZG13YUJFbk1uMEk3WW1ETHQzOXctS2d1QnE5dkM5REJxWjFZX2p4dmE0d011TGpVZjVTV29pb1N3VWF2V3BHOUx1Z25KQ1lTZ3JHTFF2REU4ZzBOQVBsT2VCN29Id0doRUQ4OGpjWTRsdGpBdGc?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUNsb1I0U1cteTFmSFZjdmFCcjFXZG13YUJFbk1uMEk3WW1ETHQzOXctS2d1QnE5dkM5REJxWjFZX2p4dmE0d011TGpVZjVTV29pb1N3VWF2V3BHOUx1Z25KQ1lTZ3JHTFF2REU4ZzBOQVBsT2VCN29Id0doRUQ4OGpjWTRsdGpBdGc?oc=5\" target=\"_blank\"&gt;Seema Bhatt Named Partner at Minami Tamaki LLP Law Firm&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;India Currents&lt;/font&gt;",
-        "sourceDate": "Wed, 15 Jan 2025 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.125Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Seema%20Bhatt%20Minami%20Tamaki%20LLP%20Law%20Firm",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Seema%20Bhatt%20Minami%20Tamaki%20LLP%20Law%20Firm+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Seema Bhatt and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Seema, I came across a public signal related to Seema Bhatt Named Partner at Minami Tamaki LLP Law Firm - India Currents. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911123-ad6fdd59682008",
+      "id": "rad-free-1797052954007-0d5a17579ba6f",
       "name": "SS Badrinath",
       "title": "physician",
       "company": "",
@@ -2806,7 +2279,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-11T05:28:31.123Z",
+      "foundAt": "2026-12-12T05:22:34.007Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2835,82 +2308,6 @@
         "named human contact found",
         "manual contact path available",
         "Basin ICP signal"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1796966911129-f6fb50655b8578",
-      "name": "Todd Steggerda Sworn In",
-      "title": "attorney",
-      "company": "",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZE95YUlLejZuSDNqWTd1NWFsaHBnZUlHRGVtbFBwbHF6b1k5dVNTMEE2dG1KTm9seDBsWkpHb3lWQmJ2Y3U2bGJUQW9XdEZpTkJtY19CUXU4NGFXS0xjZ1g2TXpFdWRZdnpQbnRjNFE1Ykx3elQ0dk92azQ2TVRGbE9aTlpRU21Rd3B4RG93T1loTGpLQ0RhRnFETzJUQ2JJNThJVm8zS2RCc1pQRDJ4c1hBSFdBcXd0bHY0bUpjQ2c5YUM4bkpnUEV1LV9GelZSUUN6NG5ReFJ0Zw?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZE95YUlLejZuSDNqWTd1NWFsaHBnZUlHRGVtbFBwbHF6b1k5dVNTMEE2dG1KTm9seDBsWkpHb3lWQmJ2Y3U2bGJUQW9XdEZpTkJtY19CUXU4NGFXS0xjZ1g2TXpFdWRZdnpQbnRjNFE1Ykx3elQ0dk92azQ2TVRGbE9aTlpRU21Rd3B4RG93T1loTGpLQ0RhRnFETzJUQ2JJNThJVm8zS2RCc1pQRDJ4c1hBSFdBcXd0bHY0bUpjQ2c5YUM4bkpnUEV1LV9GelZSUUN6NG5ReFJ0Zw?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZE95YUlLejZuSDNqWTd1NWFsaHBnZUlHRGVtbFBwbHF6b1k5dVNTMEE2dG1KTm9seDBsWkpHb3lWQmJ2Y3U2bGJUQW9XdEZpTkJtY19CUXU4NGFXS0xjZ1g2TXpFdWRZdnpQbnRjNFE1Ykx3elQ0dk92azQ2TVRGbE9aTlpRU21Rd3B4RG93T1loTGpLQ0RhRnFETzJUQ2JJNThJVm8zS2RCc1pQRDJ4c1hBSFdBcXd0bHY0bUpjQ2c5YUM4bkpnUEV1LV9GelZSUUN6NG5ReFJ0Zw?oc=5\" target=\"_blank\"&gt;Former McGuireWoods Deputy Managing Partner Todd Steggerda Sworn In as U.S. Ambassador to the United Nations in Geneva&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;LawFuel.com&lt;/font&gt;",
-      "signal": "Former McGuireWoods Deputy Managing Partner Todd Steggerda Sworn In as U.S. Ambassador to the United Nations in Geneva - LawFuel.com",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Former McGuireWoods Deputy Managing Partner Todd Steggerda Sworn In as U.S. Ambassador to the United Nations in Geneva - LawFuel.com",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZE95YUlLejZuSDNqWTd1NWFsaHBnZUlHRGVtbFBwbHF6b1k5dVNTMEE2dG1KTm9seDBsWkpHb3lWQmJ2Y3U2bGJUQW9XdEZpTkJtY19CUXU4NGFXS0xjZ1g2TXpFdWRZdnpQbnRjNFE1Ykx3elQ0dk92azQ2TVRGbE9aTlpRU21Rd3B4RG93T1loTGpLQ0RhRnFETzJUQ2JJNThJVm8zS2RCc1pQRDJ4c1hBSFdBcXd0bHY0bUpjQ2c5YUM4bkpnUEV1LV9GelZSUUN6NG5ReFJ0Zw?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZE95YUlLejZuSDNqWTd1NWFsaHBnZUlHRGVtbFBwbHF6b1k5dVNTMEE2dG1KTm9seDBsWkpHb3lWQmJ2Y3U2bGJUQW9XdEZpTkJtY19CUXU4NGFXS0xjZ1g2TXpFdWRZdnpQbnRjNFE1Ykx3elQ0dk92azQ2TVRGbE9aTlpRU21Rd3B4RG93T1loTGpLQ0RhRnFETzJUQ2JJNThJVm8zS2RCc1pQRDJ4c1hBSFdBcXd0bHY0bUpjQ2c5YUM4bkpnUEV1LV9GelZSUUN6NG5ReFJ0Zw?oc=5\" target=\"_blank\"&gt;Former McGuireWoods Deputy Managing Partner Todd Steggerda Sworn In as U.S. Ambassador to the United Nations in Geneva&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;LawFuel.com&lt;/font&gt;",
-        "sourceDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-11T05:28:31.129Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Todd%20Steggerda%20Sworn%20In",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Todd%20Steggerda%20Sworn%20In+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Todd Steggerda Sworn In and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Todd, I came across a public signal related to Former McGuireWoods Deputy Managing Partner Todd Steggerda Sworn In as U.S. Ambassador to the United Nations in Geneva -. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
       ],
       "contactable": true,
       "usaBased": true,
