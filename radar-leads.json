@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:45:14.593Z",
+  "generatedAt": "2026-12-18T17:28:58.401Z",
   "engine": "Free Feed Radar + Groq Managed",
   "geoMode": "texas_first_nationwide",
   "tavilyUsed": false,
@@ -13,15 +13,15 @@
   },
   "stats": {
     "rawSignals": 250,
-    "candidates": 248,
+    "candidates": 247,
     "groqUsed": 12,
-    "usableLeads": 33,
-    "rejected": 215,
+    "usableLeads": 35,
+    "rejected": 212,
     "collectionErrors": 0
   },
   "leads": [
     {
-      "id": "rad-free-1797529511605-a5d268493d5c3",
+      "id": "rad-free-1797614935452-7ff9b70cb4498",
       "name": "Amanda Roark",
       "title": "attorney",
       "company": "Amanda Roark Joins Pham Harrison Law Firm",
@@ -58,7 +58,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.605Z",
+      "foundAt": "2026-12-18T17:28:55.452Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -99,7 +99,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511600-7b46897a9fd228",
+      "id": "rad-free-1797614935446-20bcf22eeb0e78",
       "name": "Aspen Dental",
       "title": "physician",
       "company": "Aspen Dental",
@@ -136,7 +136,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.600Z",
+      "foundAt": "2026-12-18T17:28:55.446Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -176,7 +176,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511618-a2ef1b79212818",
+      "id": "rad-free-1797614935472-bce587dcb605c",
       "name": "Bob Frenzel",
       "title": "energy",
       "company": "",
@@ -213,7 +213,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.618Z",
+      "foundAt": "2026-12-18T17:28:55.472Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -253,56 +253,56 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511602-4d8d1d4462ffa",
-      "name": "Charged With",
-      "title": "physician",
-      "company": "Colorado Dental",
+      "id": "rad-free-1797614935464-7272c5533d998",
+      "name": "Century Communities",
+      "title": "liquidity_event",
+      "company": "",
       "location": "Texas-first",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dPVXVXYlVheXZkMjRZMDV1UjBvYmloX2s2SEpLa2g2UzM3dXZjOVhZS0MwQUJpdzFicVhSZlJhb2VILWhKVG1xbkVqWFhtb1p1Y2xWZ25ieG04YXhFd2ZSTkZaVHk1UFlBZzNpXzc2LXY5M3BpSE10MGNMVm92NnFUY25jR0tTc1cyVUFDTkxTVEI0YTdqQy0yVDBrOXc4WHU0?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dPVXVXYlVheXZkMjRZMDV1UjBvYmloX2s2SEpLa2g2UzM3dXZjOVhZS0MwQUJpdzFicVhSZlJhb2VILWhKVG1xbkVqWFhtb1p1Y2xWZ25ieG04YXhFd2ZSTkZaVHk1UFlBZzNpXzc2LXY5M3BpSE10MGNMVm92NnFUY25jR0tTc1cyVUFDTkxTVEI0YTdqQy0yVDBrOXc4WHU0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5",
       "source": "Free Feed Radar",
-      "sourceFeed": "Texas physician practice owners",
-      "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
-      "sourceDate": "Fri, 05 Apr 2019 07:00:00 GMT",
-      "sourceType": "physician",
+      "sourceFeed": "Texas business owners liquidity events",
+      "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+      "sourceDate": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "sourceType": "liquidity_event",
       "priority": "texas",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dPVXVXYlVheXZkMjRZMDV1UjBvYmloX2s2SEpLa2g2UzM3dXZjOVhZS0MwQUJpdzFicVhSZlJhb2VILWhKVG1xbkVqWFhtb1p1Y2xWZ25ieG04YXhFd2ZSTkZaVHk1UFlBZzNpXzc2LXY5M3BpSE10MGNMVm92NnFUY25jR0tTc1cyVUFDTkxTVEI0YTdqQy0yVDBrOXc4WHU0?oc=5\" target=\"_blank\"&gt;Colorado Dental Practice Owner Charged With $400,000 in Medicaid Fraud&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Dentistry Today&lt;/font&gt;",
-      "signal": "Colorado Dental Practice Owner Charged With $400,000 in Medicaid Fraud - Dentistry Today",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5\" target=\"_blank\"&gt;Century Communities Acquires HistoryMaker Homes&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Builder Magazine&lt;/font&gt;",
+      "signal": "Century Communities Acquires HistoryMaker Homes - Builder Magazine",
       "raw": {
         "sourceKind": "rss",
-        "sourceFeed": "Texas physician practice owners",
-        "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
-        "sourceType": "physician",
+        "sourceFeed": "Texas business owners liquidity events",
+        "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+        "sourceType": "liquidity_event",
         "priority": "texas",
-        "title": "Colorado Dental Practice Owner Charged With $400,000 in Medicaid Fraud - Dentistry Today",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dPVXVXYlVheXZkMjRZMDV1UjBvYmloX2s2SEpLa2g2UzM3dXZjOVhZS0MwQUJpdzFicVhSZlJhb2VILWhKVG1xbkVqWFhtb1p1Y2xWZ25ieG04YXhFd2ZSTkZaVHk1UFlBZzNpXzc2LXY5M3BpSE10MGNMVm92NnFUY25jR0tTc1cyVUFDTkxTVEI0YTdqQy0yVDBrOXc4WHU0?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dPVXVXYlVheXZkMjRZMDV1UjBvYmloX2s2SEpLa2g2UzM3dXZjOVhZS0MwQUJpdzFicVhSZlJhb2VILWhKVG1xbkVqWFhtb1p1Y2xWZ25ieG04YXhFd2ZSTkZaVHk1UFlBZzNpXzc2LXY5M3BpSE10MGNMVm92NnFUY25jR0tTc1cyVUFDTkxTVEI0YTdqQy0yVDBrOXc4WHU0?oc=5\" target=\"_blank\"&gt;Colorado Dental Practice Owner Charged With $400,000 in Medicaid Fraud&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Dentistry Today&lt;/font&gt;",
-        "sourceDate": "Fri, 05 Apr 2019 07:00:00 GMT",
+        "title": "Century Communities Acquires HistoryMaker Homes - Builder Magazine",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5\" target=\"_blank\"&gt;Century Communities Acquires HistoryMaker Homes&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Builder Magazine&lt;/font&gt;",
+        "sourceDate": "Thu, 08 Oct 2026 07:00:00 GMT",
         "raw": {
           "meta": {
-            "name": "Texas physician practice owners",
-            "query": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
-            "type": "physician",
+            "name": "Texas business owners liquidity events",
+            "query": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+            "type": "liquidity_event",
             "priority": "texas",
-            "url": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20Texas&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/search?q=(%22acquired%22%20OR%20%22sold%20his%20company%22%20OR%20%22sold%20her%20company%22%20OR%20%22founder%20exits%22%20OR%20%22liquidity%20event%22)%20Texas%20founder%20owner%20CEO&hl=en-US&gl=US&ceid=US:en",
             "sourceKind": "google_news_rss"
           }
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.602Z",
+      "foundAt": "2026-12-18T17:28:55.464Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
         {
           "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Charged%20With%20Colorado%20Dental",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Century%20Communities",
           "confidence": "Medium",
           "source": "free search path"
         },
         {
           "type": "Google Search",
-          "value": "https://www.google.com/search?q=Charged%20With%20Colorado%20Dental+contact+LinkedIn+email",
+          "value": "https://www.google.com/search?q=Century%20Communities+contact+LinkedIn+email",
           "confidence": "Medium",
           "source": "free search path"
         }
@@ -310,16 +310,17 @@
       "score": 98,
       "grade": "A",
       "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Charged With and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nextAction": "Day 1: verify Century Communities and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
       "nurture": {
         "subject": "Reason for reaching out",
-        "body": "Hi Charged, I came across a public signal related to Colorado Dental Practice Owner Charged With $400,000 in Medicaid Fraud - Dentistry Today. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+        "body": "Hi Century, I came across a public signal related to Century Communities Acquires HistoryMaker Homes - Builder Magazine. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
       },
       "scoreSignals": [
         "named human contact found",
         "manual contact path available",
         "Texas-first priority",
-        "Basin ICP signal"
+        "Basin ICP signal",
+        "timely public trigger"
       ],
       "aiError": "Groq HTTP 404",
       "contactable": true,
@@ -330,7 +331,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511618-f2ae6bf95dea4",
+      "id": "rad-free-1797614935472-62b55c59754118",
       "name": "Crystal Heter",
       "title": "energy",
       "company": "Hart Energy",
@@ -367,7 +368,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.618Z",
+      "foundAt": "2026-12-18T17:28:55.472Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -407,7 +408,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511608-816571930ccc38",
+      "id": "rad-free-1797614935456-7000c3011ce94",
       "name": "Doeren Mayhew",
       "title": "cpa",
       "company": "TBK CPA",
@@ -444,7 +445,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.608Z",
+      "foundAt": "2026-12-18T17:28:55.456Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -484,7 +485,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511607-6c5f9b59b3b5d8",
+      "id": "rad-free-1797614935456-ce907c23d45be8",
       "name": "Doeren Mayhew Acquires",
       "title": "cpa",
       "company": "Doeren Mayhew Acquires CPA",
@@ -521,7 +522,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.607Z",
+      "foundAt": "2026-12-18T17:28:55.456Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -552,6 +553,7 @@
         "Texas-first priority",
         "Basin ICP signal"
       ],
+      "aiError": "Groq HTTP 404",
       "contactable": true,
       "usaBased": true,
       "workflowEligible": true,
@@ -560,7 +562,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511608-731e9ab2f7b488",
+      "id": "rad-free-1797614935457-d71136487a54b",
       "name": "Energy Tax Expert",
       "title": "cpa",
       "company": "",
@@ -597,7 +599,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.608Z",
+      "foundAt": "2026-12-18T17:28:55.457Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -636,7 +638,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511608-d2b1519de134e",
+      "id": "rad-free-1797614935457-e5c14229a3339",
       "name": "Firm Gummer Group Acquired",
       "title": "cpa",
       "company": "Dallas CPA Firm Gummer Group",
@@ -673,7 +675,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.608Z",
+      "foundAt": "2026-12-18T17:28:55.457Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -713,7 +715,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511611-a0d1b3a2cf4298",
+      "id": "rad-free-1797614935460-12bbbfa56439b",
       "name": "Founders Table Restaurant Group",
       "title": "liquidity_event",
       "company": "Founders Table Restaurant Group",
@@ -750,7 +752,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.611Z",
+      "foundAt": "2026-12-18T17:28:55.460Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -790,7 +792,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511616-9845263593ef58",
+      "id": "rad-free-1797614935470-ebaf189ebcaa1",
       "name": "Frontier Tubular Solutions",
       "title": "liquidity_event",
       "company": "Hart Energy",
@@ -827,7 +829,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.616Z",
+      "foundAt": "2026-12-18T17:28:55.470Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -867,7 +869,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511600-46214e86b2e01",
+      "id": "rad-free-1797614935446-ca0ade899425e",
       "name": "Glenn Davis",
       "title": "physician",
       "company": "",
@@ -904,7 +906,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.600Z",
+      "foundAt": "2026-12-18T17:28:55.446Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -943,7 +945,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511615-9a572d95251f08",
+      "id": "rad-free-1797614935468-7349f6ded663b8",
       "name": "HomeCentris Healthcare",
       "title": "liquidity_event",
       "company": "Scan Group",
@@ -980,7 +982,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.615Z",
+      "foundAt": "2026-12-18T17:28:55.468Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1020,7 +1022,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511601-3d78be003eceb8",
+      "id": "rad-free-1797614935447-791b3aaece984",
       "name": "Incubator Internship",
       "title": "physician",
       "company": "",
@@ -1057,7 +1059,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.601Z",
+      "foundAt": "2026-12-18T17:28:55.447Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1097,7 +1099,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511613-544599dd4104b8",
+      "id": "rad-free-1797614935465-cd6c751d0047e",
       "name": "Invitation Homes",
       "title": "liquidity_event",
       "company": "",
@@ -1134,7 +1136,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.613Z",
+      "foundAt": "2026-12-18T17:28:55.465Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1174,7 +1176,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511601-d5c4c4d8d1bba8",
+      "id": "rad-free-1797614935447-82c594625f4f8",
       "name": "J. Richard Steadman",
       "title": "physician",
       "company": "The Steadman Clinic",
@@ -1211,7 +1213,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.601Z",
+      "foundAt": "2026-12-18T17:28:55.447Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1250,7 +1252,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511602-981540bfa18298",
+      "id": "rad-free-1797614935446-ae7c791d2d89c",
       "name": "Jaime Haidenberg Leads Plano",
       "title": "physician",
       "company": "",
@@ -1287,7 +1289,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.602Z",
+      "foundAt": "2026-12-18T17:28:55.446Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1326,7 +1328,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511600-b837b623911f6",
+      "id": "rad-free-1797614935445-379f31591455b",
       "name": "Katie Larson Receives AAEP",
       "title": "physician",
       "company": "",
@@ -1363,7 +1365,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.600Z",
+      "foundAt": "2026-12-18T17:28:55.445Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1402,7 +1404,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511613-9221558b3a8c38",
+      "id": "rad-free-1797614935466-c4cfba88f317e",
       "name": "Keith Conlon Brings Local",
       "title": "liquidity_event",
       "company": "",
@@ -1439,7 +1441,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.613Z",
+      "foundAt": "2026-12-18T17:28:55.466Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1479,7 +1481,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511606-30b93ec142171",
+      "id": "rad-free-1797614935454-1f89ac420ec068",
       "name": "Law Graduate Debany Davila",
       "title": "attorney",
       "company": "Texas A&M Law",
@@ -1516,7 +1518,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.606Z",
+      "foundAt": "2026-12-18T17:28:55.454Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1556,7 +1558,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511606-4c797b80ff279",
+      "id": "rad-free-1797614935453-eddabc73412298",
       "name": "Law School Graduate",
       "title": "attorney",
       "company": "New Texas A&M Law",
@@ -1593,7 +1595,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.606Z",
+      "foundAt": "2026-12-18T17:28:55.453Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1633,7 +1635,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511601-31aeb647a9fc7",
+      "id": "rad-free-1797614935448-b05e1396229cd",
       "name": "Mehmet Oz Shows Houston",
       "title": "physician",
       "company": "",
@@ -1670,7 +1672,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.601Z",
+      "foundAt": "2026-12-18T17:28:55.448Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1709,7 +1711,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511611-9afadfed6677d8",
+      "id": "rad-free-1797614935461-4c2aa51f30d658",
       "name": "Mike Kortas",
       "title": "liquidity_event",
       "company": "",
@@ -1746,7 +1748,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.611Z",
+      "foundAt": "2026-12-18T17:28:55.461Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1786,7 +1788,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511613-f041f229bf9808",
+      "id": "rad-free-1797614935464-093d82633d5c1",
       "name": "New CEO",
       "title": "liquidity_event",
       "company": "",
@@ -1823,7 +1825,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.613Z",
+      "foundAt": "2026-12-18T17:28:55.464Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1863,7 +1865,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511608-b0a16351d6f818",
+      "id": "rad-free-1797614935457-7f755495a588f8",
       "name": "Practice Advisor",
       "title": "cpa",
       "company": "",
@@ -1900,7 +1902,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.608Z",
+      "foundAt": "2026-12-18T17:28:55.457Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1939,7 +1941,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511608-9a5212b51c4d4",
+      "id": "rad-free-1797614935456-97c9e69a801738",
       "name": "Recognizes Deen A. Cadi",
       "title": "cpa",
       "company": "",
@@ -1976,7 +1978,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.608Z",
+      "foundAt": "2026-12-18T17:28:55.456Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2015,7 +2017,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511617-2fadc38c2a8b28",
+      "id": "rad-free-1797614935471-00889fe5e0b18",
       "name": "Retires After",
       "title": "liquidity_event",
       "company": "",
@@ -2052,7 +2054,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.617Z",
+      "foundAt": "2026-12-18T17:28:55.471Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2092,7 +2094,84 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511602-4404ef25db3048",
+      "id": "rad-free-1797614935469-99074e9a1b17b8",
+      "name": "Steven Rales",
+      "title": "liquidity_event",
+      "company": "",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEExXzl4VmIwOVBiYzNGTVRnYS1BX3dNQXNoWmxBNlhfQjBJR2YzSC1hb1Z4eng1bTFOak9xbk9IckNZUzgxblk0bS15WUdMQzVOOElsMkZ0ZFo1YkJlZUFwZWN0WW5yeWd4QlA0MGpPMHMzZ0pMQmc4eXR4WmExTS1vdHBwNUs4T0ZfdlNYeTUwZFRsY25mTzBaSm9mel8wallUZW5mMWZKVE04WGJHSEJYV0dJbk96QmtuTy1VSGZRR2NC?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEExXzl4VmIwOVBiYzNGTVRnYS1BX3dNQXNoWmxBNlhfQjBJR2YzSC1hb1Z4eng1bTFOak9xbk9IckNZUzgxblk0bS15WUdMQzVOOElsMkZ0ZFo1YkJlZUFwZWN0WW5yeWd4QlA0MGpPMHMzZ0pMQmc4eXR4WmExTS1vdHBwNUs4T0ZfdlNYeTUwZFRsY25mTzBaSm9mel8wallUZW5mMWZKVE04WGJHSEJYV0dJbk96QmtuTy1VSGZRR2NC?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas business owners liquidity events",
+      "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+      "sourceDate": "Mon, 20 May 2024 07:00:00 GMT",
+      "sourceType": "liquidity_event",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEExXzl4VmIwOVBiYzNGTVRnYS1BX3dNQXNoWmxBNlhfQjBJR2YzSC1hb1Z4eng1bTFOak9xbk9IckNZUzgxblk0bS15WUdMQzVOOElsMkZ0ZFo1YkJlZUFwZWN0WW5yeWd4QlA0MGpPMHMzZ0pMQmc4eXR4WmExTS1vdHBwNUs4T0ZfdlNYeTUwZFRsY25mTzBaSm9mel8wallUZW5mMWZKVE04WGJHSEJYV0dJbk96QmtuTy1VSGZRR2NC?oc=5\" target=\"_blank\"&gt;Criterion and Janus Films Have a New Owner: Indian Paintbrush Founder Steven Rales&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;IndieWire&lt;/font&gt;",
+      "signal": "Criterion and Janus Films Have a New Owner: Indian Paintbrush Founder Steven Rales - IndieWire",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas business owners liquidity events",
+        "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+        "sourceType": "liquidity_event",
+        "priority": "texas",
+        "title": "Criterion and Janus Films Have a New Owner: Indian Paintbrush Founder Steven Rales - IndieWire",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEExXzl4VmIwOVBiYzNGTVRnYS1BX3dNQXNoWmxBNlhfQjBJR2YzSC1hb1Z4eng1bTFOak9xbk9IckNZUzgxblk0bS15WUdMQzVOOElsMkZ0ZFo1YkJlZUFwZWN0WW5yeWd4QlA0MGpPMHMzZ0pMQmc4eXR4WmExTS1vdHBwNUs4T0ZfdlNYeTUwZFRsY25mTzBaSm9mel8wallUZW5mMWZKVE04WGJHSEJYV0dJbk96QmtuTy1VSGZRR2NC?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEExXzl4VmIwOVBiYzNGTVRnYS1BX3dNQXNoWmxBNlhfQjBJR2YzSC1hb1Z4eng1bTFOak9xbk9IckNZUzgxblk0bS15WUdMQzVOOElsMkZ0ZFo1YkJlZUFwZWN0WW5yeWd4QlA0MGpPMHMzZ0pMQmc4eXR4WmExTS1vdHBwNUs4T0ZfdlNYeTUwZFRsY25mTzBaSm9mel8wallUZW5mMWZKVE04WGJHSEJYV0dJbk96QmtuTy1VSGZRR2NC?oc=5\" target=\"_blank\"&gt;Criterion and Janus Films Have a New Owner: Indian Paintbrush Founder Steven Rales&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;IndieWire&lt;/font&gt;",
+        "sourceDate": "Mon, 20 May 2024 07:00:00 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas business owners liquidity events",
+            "query": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+            "type": "liquidity_event",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22acquired%22%20OR%20%22sold%20his%20company%22%20OR%20%22sold%20her%20company%22%20OR%20%22founder%20exits%22%20OR%20%22liquidity%20event%22)%20Texas%20founder%20owner%20CEO&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-18T17:28:55.469Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Steven%20Rales",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Steven%20Rales+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Steven Rales and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Steven, I came across a public signal related to Criterion and Janus Films Have a New Owner: Indian Paintbrush Founder Steven Rales - IndieWire. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal",
+        "timely public trigger"
+      ],
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1797614935448-320a522c5015e",
       "name": "Stewart Law Group",
       "title": "attorney",
       "company": "Stewart Law Group",
@@ -2129,7 +2208,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.602Z",
+      "foundAt": "2026-12-18T17:28:55.448Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2169,7 +2248,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511621-6e4ea88c355c8",
+      "id": "rad-free-1797614935476-73bc22799213f",
       "name": "Timothy J. Cutt",
       "title": "energy",
       "company": "QEP Resources",
@@ -2206,7 +2285,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.621Z",
+      "foundAt": "2026-12-18T17:28:55.476Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2245,7 +2324,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511611-f2a29b8d31dc18",
+      "id": "rad-free-1797614935468-1db316c30d2fe",
       "name": "Trevor Roe Becomes Ownership",
       "title": "liquidity_event",
       "company": "Roe Strategic Capital",
@@ -2282,7 +2361,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.611Z",
+      "foundAt": "2026-12-18T17:28:55.468Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2322,7 +2401,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511620-4a2b184cbd8998",
+      "id": "rad-free-1797614935475-7a2f2bf42f711",
       "name": "Trump Called CEO For",
       "title": "energy",
       "company": "",
@@ -2359,7 +2438,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.620Z",
+      "foundAt": "2026-12-18T17:28:55.475Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2398,7 +2477,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511607-aceb0aede94fb",
+      "id": "rad-free-1797614935456-5f00abb806d548",
       "name": "Who Honors Kaleen Reyna",
       "title": "cpa",
       "company": "",
@@ -2435,7 +2514,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.607Z",
+      "foundAt": "2026-12-18T17:28:55.456Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2474,7 +2553,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797529511622-f6b83f468041c",
+      "id": "rad-free-1797614935478-f13027551869c8",
       "name": "Lieu Balu Is Building",
       "title": "physician",
       "company": "",
@@ -2511,7 +2590,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-17T17:45:11.622Z",
+      "foundAt": "2026-12-18T17:28:55.478Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2535,6 +2614,81 @@
       "nurture": {
         "subject": "Reason for reaching out",
         "body": "Hi Lieu, I came across a public signal related to From Navy Veteran to Veterinary Practice Owner: Dr. Lieu Balu Is Building a Clinic Where Relationships Come First - Vet . Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Basin ICP signal"
+      ],
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1797614935479-57728366726ef8",
+      "name": "SS Badrinath",
+      "title": "physician",
+      "company": "",
+      "location": "Nationwide USA",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm1KSjJQNVlOaGFXRjc5LUdKcEExcEdIR3lMNmp6a01XMGt3b3FBOXd1bTNCX1R3RXNzU1BKVVVxYXFTMVBYR2xUSkhBTjRTQ1AyMG5aanNEQ1gwd3l2aXNSaFpKek5kZk5UWm9PcUZEUFVwWUlneHNxNXdQZ2tWdkVscVBCbmk1UEF6T0lMUWlaQk9VN3hsN2tqcG9Da2djR2djN2JGRjB5LWNaOGdNamdfTGNqdUVja185eXF5RlFaOWVEcTl5dnI5eFNVNUNlVzFPdNIB2gFBVV95cUxOSS15MnZFQ1d0Y3RKay0tLXBsbnRxa0NOUVFWNnp5UVdDdlVqcXdWMjVSc3pMSERlWVJrMDhPSzBhRnlrWnJ2U3JRS2NKU0I3UjU4M3hJQ2dlcnJfcDZ0S0N2R0FCRVBNd0EycWtPaWl0MHlOUnR6NHU5WU1NMTJ1dTNBMmFQbTNDOXRqdzI1Wk56RkpDT2NhT01vbjJiVGc5ZS1vR2YtSEdFT2V4MEJXT2U0bHBmdXZCZld0dHBReWE1ejFYRkUwTGo0SWpJd3l2eHhDcjFqQXRvUQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm1KSjJQNVlOaGFXRjc5LUdKcEExcEdIR3lMNmp6a01XMGt3b3FBOXd1bTNCX1R3RXNzU1BKVVVxYXFTMVBYR2xUSkhBTjRTQ1AyMG5aanNEQ1gwd3l2aXNSaFpKek5kZk5UWm9PcUZEUFVwWUlneHNxNXdQZ2tWdkVscVBCbmk1UEF6T0lMUWlaQk9VN3hsN2tqcG9Da2djR2djN2JGRjB5LWNaOGdNamdfTGNqdUVja185eXF5RlFaOWVEcTl5dnI5eFNVNUNlVzFPdNIB2gFBVV95cUxOSS15MnZFQ1d0Y3RKay0tLXBsbnRxa0NOUVFWNnp5UVdDdlVqcXdWMjVSc3pMSERlWVJrMDhPSzBhRnlrWnJ2U3JRS2NKU0I3UjU4M3hJQ2dlcnJfcDZ0S0N2R0FCRVBNd0EycWtPaWl0MHlOUnR6NHU5WU1NMTJ1dTNBMmFQbTNDOXRqdzI1Wk56RkpDT2NhT01vbjJiVGc5ZS1vR2YtSEdFT2V4MEJXT2U0bHBmdXZCZld0dHBReWE1ejFYRkUwTGo0SWpJd3l2eHhDcjFqQXRvUQ?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Nationwide physician practice owners",
+      "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") \"United States\"",
+      "sourceDate": "Tue, 21 Nov 2023 08:00:00 GMT",
+      "sourceType": "physician",
+      "priority": "nationwide",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm1KSjJQNVlOaGFXRjc5LUdKcEExcEdIR3lMNmp6a01XMGt3b3FBOXd1bTNCX1R3RXNzU1BKVVVxYXFTMVBYR2xUSkhBTjRTQ1AyMG5aanNEQ1gwd3l2aXNSaFpKek5kZk5UWm9PcUZEUFVwWUlneHNxNXdQZ2tWdkVscVBCbmk1UEF6T0lMUWlaQk9VN3hsN2tqcG9Da2djR2djN2JGRjB5LWNaOGdNamdfTGNqdUVja185eXF5RlFaOWVEcTl5dnI5eFNVNUNlVzFPdNIB2gFBVV95cUxOSS15MnZFQ1d0Y3RKay0tLXBsbnRxa0NOUVFWNnp5UVdDdlVqcXdWMjVSc3pMSERlWVJrMDhPSzBhRnlrWnJ2U3JRS2NKU0I3UjU4M3hJQ2dlcnJfcDZ0S0N2R0FCRVBNd0EycWtPaWl0MHlOUnR6NHU5WU1NMTJ1dTNBMmFQbTNDOXRqdzI1Wk56RkpDT2NhT01vbjJiVGc5ZS1vR2YtSEdFT2V4MEJXT2U0bHBmdXZCZld0dHBReWE1ejFYRkUwTGo0SWpJd3l2eHhDcjFqQXRvUQ?oc=5\" target=\"_blank\"&gt;Eminent vitreoretinal surgeon, Founder of Sankara Nethralaya Dr SS Badrinath no more&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Medical Dialogues&lt;/font&gt;",
+      "signal": "Eminent vitreoretinal surgeon, Founder of Sankara Nethralaya Dr SS Badrinath no more - Medical Dialogues",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Nationwide physician practice owners",
+        "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") \"United States\"",
+        "sourceType": "physician",
+        "priority": "nationwide",
+        "title": "Eminent vitreoretinal surgeon, Founder of Sankara Nethralaya Dr SS Badrinath no more - Medical Dialogues",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm1KSjJQNVlOaGFXRjc5LUdKcEExcEdIR3lMNmp6a01XMGt3b3FBOXd1bTNCX1R3RXNzU1BKVVVxYXFTMVBYR2xUSkhBTjRTQ1AyMG5aanNEQ1gwd3l2aXNSaFpKek5kZk5UWm9PcUZEUFVwWUlneHNxNXdQZ2tWdkVscVBCbmk1UEF6T0lMUWlaQk9VN3hsN2tqcG9Da2djR2djN2JGRjB5LWNaOGdNamdfTGNqdUVja185eXF5RlFaOWVEcTl5dnI5eFNVNUNlVzFPdNIB2gFBVV95cUxOSS15MnZFQ1d0Y3RKay0tLXBsbnRxa0NOUVFWNnp5UVdDdlVqcXdWMjVSc3pMSERlWVJrMDhPSzBhRnlrWnJ2U3JRS2NKU0I3UjU4M3hJQ2dlcnJfcDZ0S0N2R0FCRVBNd0EycWtPaWl0MHlOUnR6NHU5WU1NMTJ1dTNBMmFQbTNDOXRqdzI1Wk56RkpDT2NhT01vbjJiVGc5ZS1vR2YtSEdFT2V4MEJXT2U0bHBmdXZCZld0dHBReWE1ejFYRkUwTGo0SWpJd3l2eHhDcjFqQXRvUQ?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm1KSjJQNVlOaGFXRjc5LUdKcEExcEdIR3lMNmp6a01XMGt3b3FBOXd1bTNCX1R3RXNzU1BKVVVxYXFTMVBYR2xUSkhBTjRTQ1AyMG5aanNEQ1gwd3l2aXNSaFpKek5kZk5UWm9PcUZEUFVwWUlneHNxNXdQZ2tWdkVscVBCbmk1UEF6T0lMUWlaQk9VN3hsN2tqcG9Da2djR2djN2JGRjB5LWNaOGdNamdfTGNqdUVja185eXF5RlFaOWVEcTl5dnI5eFNVNUNlVzFPdNIB2gFBVV95cUxOSS15MnZFQ1d0Y3RKay0tLXBsbnRxa0NOUVFWNnp5UVdDdlVqcXdWMjVSc3pMSERlWVJrMDhPSzBhRnlrWnJ2U3JRS2NKU0I3UjU4M3hJQ2dlcnJfcDZ0S0N2R0FCRVBNd0EycWtPaWl0MHlOUnR6NHU5WU1NMTJ1dTNBMmFQbTNDOXRqdzI1Wk56RkpDT2NhT01vbjJiVGc5ZS1vR2YtSEdFT2V4MEJXT2U0bHBmdXZCZld0dHBReWE1ejFYRkUwTGo0SWpJd3l2eHhDcjFqQXRvUQ?oc=5\" target=\"_blank\"&gt;Eminent vitreoretinal surgeon, Founder of Sankara Nethralaya Dr SS Badrinath no more&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Medical Dialogues&lt;/font&gt;",
+        "sourceDate": "Tue, 21 Nov 2023 08:00:00 GMT",
+        "raw": {
+          "meta": {
+            "name": "Nationwide physician practice owners",
+            "query": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") \"United States\"",
+            "type": "physician",
+            "priority": "nationwide",
+            "url": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-18T17:28:55.479Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=SS%20Badrinath",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=SS%20Badrinath+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify SS Badrinath and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi SS, I came across a public signal related to Eminent vitreoretinal surgeon, Founder of Sankara Nethralaya Dr SS Badrinath no more - Medical Dialogues. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
       },
       "scoreSignals": [
         "named human contact found",
