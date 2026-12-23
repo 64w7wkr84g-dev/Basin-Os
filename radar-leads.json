@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:53:31.170Z",
+  "generatedAt": "2026-12-23T18:46:53.921Z",
   "engine": "Free Feed Radar + Groq Managed",
   "geoMode": "texas_first_nationwide",
   "tavilyUsed": false,
@@ -13,15 +13,15 @@
   },
   "stats": {
     "rawSignals": 250,
-    "candidates": 247,
+    "candidates": 246,
     "groqUsed": 12,
     "usableLeads": 31,
-    "rejected": 216,
+    "rejected": 215,
     "collectionErrors": 0
   },
   "leads": [
     {
-      "id": "rad-free-1797965608092-4f94fdf0d503e8",
+      "id": "rad-free-1798051610934-b32056c6ee0038",
       "name": "Amanda Roark",
       "title": "attorney",
       "company": "Amanda Roark Joins Pham Harrison Law Firm",
@@ -58,7 +58,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.092Z",
+      "foundAt": "2026-12-23T18:46:50.934Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -99,7 +99,84 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608086-7e69d682b84f4",
+      "id": "rad-free-1798051610930-427b9ef4006b78",
+      "name": "Arizona Practice Owner",
+      "title": "physician",
+      "company": "",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnZnNVp0ZndqVzVtX25zaVAyaWxzemRIYllpV091NGxPeldsOFhRUE84d0YwRWhxQXhYSFBKQzZBWE54RUozeWdpZUw0a3dSanR4b2J1X1hiU2hfREJuTktyRTkxaGVSSjB0UXVGcjViaXNmSkprWFFJMTZHaEh4TmhiQjRodlF2eTJmMzNR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnZnNVp0ZndqVzVtX25zaVAyaWxzemRIYllpV091NGxPeldsOFhRUE84d0YwRWhxQXhYSFBKQzZBWE54RUozeWdpZUw0a3dSanR4b2J1X1hiU2hfREJuTktyRTkxaGVSSjB0UXVGcjViaXNmSkprWFFJMTZHaEh4TmhiQjRodlF2eTJmMzNR?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas physician practice owners",
+      "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+      "sourceDate": "Thu, 08 Dec 2022 16:34:23 GMT",
+      "sourceType": "physician",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnZnNVp0ZndqVzVtX25zaVAyaWxzemRIYllpV091NGxPeldsOFhRUE84d0YwRWhxQXhYSFBKQzZBWE54RUozeWdpZUw0a3dSanR4b2J1X1hiU2hfREJuTktyRTkxaGVSSjB0UXVGcjViaXNmSkprWFFJMTZHaEh4TmhiQjRodlF2eTJmMzNR?oc=5\" target=\"_blank\"&gt;Arizona Practice Owner Joins AAEP Board of Directors&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;EquiManagement&lt;/font&gt;",
+      "signal": "Arizona Practice Owner Joins AAEP Board of Directors - EquiManagement",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas physician practice owners",
+        "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+        "sourceType": "physician",
+        "priority": "texas",
+        "title": "Arizona Practice Owner Joins AAEP Board of Directors - EquiManagement",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnZnNVp0ZndqVzVtX25zaVAyaWxzemRIYllpV091NGxPeldsOFhRUE84d0YwRWhxQXhYSFBKQzZBWE54RUozeWdpZUw0a3dSanR4b2J1X1hiU2hfREJuTktyRTkxaGVSSjB0UXVGcjViaXNmSkprWFFJMTZHaEh4TmhiQjRodlF2eTJmMzNR?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnZnNVp0ZndqVzVtX25zaVAyaWxzemRIYllpV091NGxPeldsOFhRUE84d0YwRWhxQXhYSFBKQzZBWE54RUozeWdpZUw0a3dSanR4b2J1X1hiU2hfREJuTktyRTkxaGVSSjB0UXVGcjViaXNmSkprWFFJMTZHaEh4TmhiQjRodlF2eTJmMzNR?oc=5\" target=\"_blank\"&gt;Arizona Practice Owner Joins AAEP Board of Directors&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;EquiManagement&lt;/font&gt;",
+        "sourceDate": "Thu, 08 Dec 2022 16:34:23 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas physician practice owners",
+            "query": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+            "type": "physician",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20Texas&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-23T18:46:50.930Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Arizona%20Practice%20Owner",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Arizona%20Practice%20Owner+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Arizona Practice Owner and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Arizona, I came across a public signal related to Arizona Practice Owner Joins AAEP Board of Directors - EquiManagement. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal"
+      ],
+      "aiError": "Groq HTTP 404",
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1798051610930-0185e7c2d6fab",
       "name": "Aspen Dental",
       "title": "physician",
       "company": "Aspen Dental",
@@ -136,7 +213,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.086Z",
+      "foundAt": "2026-12-23T18:46:50.930Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -176,7 +253,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608105-f54cde98351968",
+      "id": "rad-free-1798051610946-c4d14893e94408",
       "name": "Bob Frenzel",
       "title": "energy",
       "company": "",
@@ -213,7 +290,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.105Z",
+      "foundAt": "2026-12-23T18:46:50.946Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -253,7 +330,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608087-ffacb8e93127e",
+      "id": "rad-free-1798051610930-e0a748801c5d1",
       "name": "Charged With",
       "title": "physician",
       "company": "Colorado Dental",
@@ -290,7 +367,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.087Z",
+      "foundAt": "2026-12-23T18:46:50.930Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -330,7 +407,85 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608105-7ad11d7fbf30a8",
+      "id": "rad-free-1798051610943-98ad82eb7ee81",
+      "name": "Contact Center Co. Humach",
+      "title": "liquidity_event",
+      "company": "North Texas AI Contact Center",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaGhFb2dFeG5WNHpaZ0ktQ2p4ZmZLd25naUFtTzVoYUJYcmhOdDJjWEJiZEFMZnY5Y014QTlVRk0wbnRJdS1iV0JuMVJicTRnMnowYlc4MU5VdXpfcEtUdWFydGMxRVBVOUdTU0lfYWpUSHNQOWU5TVFBNWNERFZROEt6ckZ2Umw0SXB1M2lpTUFYUXBLSlJlUjZURnlXdDA?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaGhFb2dFeG5WNHpaZ0ktQ2p4ZmZLd25naUFtTzVoYUJYcmhOdDJjWEJiZEFMZnY5Y014QTlVRk0wbnRJdS1iV0JuMVJicTRnMnowYlc4MU5VdXpfcEtUdWFydGMxRVBVOUdTU0lfYWpUSHNQOWU5TVFBNWNERFZROEt6ckZ2Umw0SXB1M2lpTUFYUXBLSlJlUjZURnlXdDA?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas business owners liquidity events",
+      "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+      "sourceDate": "Wed, 09 Apr 2025 07:00:00 GMT",
+      "sourceType": "liquidity_event",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOaGhFb2dFeG5WNHpaZ0ktQ2p4ZmZLd25naUFtTzVoYUJYcmhOdDJjWEJiZEFMZnY5Y014QTlVRk0wbnRJdS1iV0JuMVJicTRnMnowYlc4MU5VdXpfcEtUdWFydGMxRVBVOUdTU0lfYWpUSHNQOWU5TVFBNWNERFZROEt6ckZ2Umw0SXB1M2lpTUFYUXBLSlJlUjZURnlXdDA?oc=5\" target=\"_blank\"&gt;North Texas AI Contact Center Co. Humach Acquires New York’s Markets EQ&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Dallas Innovates&lt;/font&gt;",
+      "signal": "North Texas AI Contact Center Co. Humach Acquires New York’s Markets EQ - Dallas Innovates",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas business owners liquidity events",
+        "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+        "sourceType": "liquidity_event",
+        "priority": "texas",
+        "title": "North Texas AI Contact Center Co. Humach Acquires New York’s Markets EQ - Dallas Innovates",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaGhFb2dFeG5WNHpaZ0ktQ2p4ZmZLd25naUFtTzVoYUJYcmhOdDJjWEJiZEFMZnY5Y014QTlVRk0wbnRJdS1iV0JuMVJicTRnMnowYlc4MU5VdXpfcEtUdWFydGMxRVBVOUdTU0lfYWpUSHNQOWU5TVFBNWNERFZROEt6ckZ2Umw0SXB1M2lpTUFYUXBLSlJlUjZURnlXdDA?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOaGhFb2dFeG5WNHpaZ0ktQ2p4ZmZLd25naUFtTzVoYUJYcmhOdDJjWEJiZEFMZnY5Y014QTlVRk0wbnRJdS1iV0JuMVJicTRnMnowYlc4MU5VdXpfcEtUdWFydGMxRVBVOUdTU0lfYWpUSHNQOWU5TVFBNWNERFZROEt6ckZ2Umw0SXB1M2lpTUFYUXBLSlJlUjZURnlXdDA?oc=5\" target=\"_blank\"&gt;North Texas AI Contact Center Co. Humach Acquires New York’s Markets EQ&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Dallas Innovates&lt;/font&gt;",
+        "sourceDate": "Wed, 09 Apr 2025 07:00:00 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas business owners liquidity events",
+            "query": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+            "type": "liquidity_event",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22acquired%22%20OR%20%22sold%20his%20company%22%20OR%20%22sold%20her%20company%22%20OR%20%22founder%20exits%22%20OR%20%22liquidity%20event%22)%20Texas%20founder%20owner%20CEO&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-23T18:46:50.943Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Contact%20Center%20Co.%20Humach%20North%20Texas%20AI%20Contact%20Center",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Contact%20Center%20Co.%20Humach%20North%20Texas%20AI%20Contact%20Center+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Contact Center Co. Humach and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Contact, I came across a public signal related to North Texas AI Contact Center Co. Humach Acquires New York’s Markets EQ - Dallas Innovates. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal",
+        "timely public trigger"
+      ],
+      "aiError": "Groq HTTP 404",
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1798051610947-ddb520990dae2",
       "name": "Crystal Heter",
       "title": "energy",
       "company": "Hart Energy",
@@ -367,7 +522,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.105Z",
+      "foundAt": "2026-12-23T18:46:50.947Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -407,7 +562,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608094-f52f1d17cebe88",
+      "id": "rad-free-1798051610937-b0f80015166ae8",
       "name": "Doeren Mayhew",
       "title": "cpa",
       "company": "TBK CPA",
@@ -444,7 +599,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.094Z",
+      "foundAt": "2026-12-23T18:46:50.937Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -475,7 +630,6 @@
         "Texas-first priority",
         "Basin ICP signal"
       ],
-      "aiError": "Groq HTTP 404",
       "contactable": true,
       "usaBased": true,
       "workflowEligible": true,
@@ -484,7 +638,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608093-2e7db805c3cce8",
+      "id": "rad-free-1798051610936-a31ff89f4a6278",
       "name": "Doeren Mayhew Acquires",
       "title": "cpa",
       "company": "Doeren Mayhew Acquires CPA",
@@ -521,7 +675,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.093Z",
+      "foundAt": "2026-12-23T18:46:50.936Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -560,7 +714,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608094-89835b8234a438",
+      "id": "rad-free-1798051610937-d0db45c1cec38",
       "name": "Energy Tax Expert",
       "title": "cpa",
       "company": "",
@@ -597,7 +751,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.094Z",
+      "foundAt": "2026-12-23T18:46:50.937Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -636,7 +790,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608094-8be0b8ecc4159",
+      "id": "rad-free-1798051610937-5e775c5a4743f",
       "name": "Firm Gummer Group Acquired",
       "title": "cpa",
       "company": "Dallas CPA Firm Gummer Group",
@@ -673,7 +827,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.094Z",
+      "foundAt": "2026-12-23T18:46:50.937Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -713,7 +867,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608097-dd283a424131c",
+      "id": "rad-free-1798051610940-0549de5901a2d8",
       "name": "Founders Table Restaurant Group",
       "title": "liquidity_event",
       "company": "Founders Table Restaurant Group",
@@ -750,7 +904,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.097Z",
+      "foundAt": "2026-12-23T18:46:50.940Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -790,7 +944,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608104-88dc022c80d14",
+      "id": "rad-free-1798051610945-7f1a6a6bd9209",
       "name": "Frontier Tubular Solutions",
       "title": "liquidity_event",
       "company": "Hart Energy",
@@ -827,7 +981,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.104Z",
+      "foundAt": "2026-12-23T18:46:50.945Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -867,7 +1021,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608086-28ea24d4b17f1",
+      "id": "rad-free-1798051610930-9736d0776780f8",
       "name": "Glenn Davis",
       "title": "physician",
       "company": "",
@@ -904,7 +1058,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.086Z",
+      "foundAt": "2026-12-23T18:46:50.930Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -943,7 +1097,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608102-812218048634b8",
+      "id": "rad-free-1798051610943-8be054b24bab28",
       "name": "HomeCentris Healthcare",
       "title": "liquidity_event",
       "company": "Scan Group",
@@ -980,7 +1134,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.102Z",
+      "foundAt": "2026-12-23T18:46:50.943Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1020,7 +1174,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608100-92ea904ff31748",
+      "id": "rad-free-1798051610942-e5ea4a1f7680e",
       "name": "Invitation Homes",
       "title": "liquidity_event",
       "company": "",
@@ -1057,7 +1211,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.100Z",
+      "foundAt": "2026-12-23T18:46:50.942Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1097,7 +1251,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608087-b1bf74540fb078",
+      "id": "rad-free-1798051610930-6be93831d2d198",
       "name": "J. Richard Steadman",
       "title": "physician",
       "company": "The Steadman Clinic",
@@ -1134,7 +1288,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.087Z",
+      "foundAt": "2026-12-23T18:46:50.930Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1173,7 +1327,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608084-731223391891f8",
+      "id": "rad-free-1798051610927-7a9d60ad000b08",
       "name": "Katie Larson Receives AAEP",
       "title": "physician",
       "company": "",
@@ -1210,7 +1364,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.084Z",
+      "foundAt": "2026-12-23T18:46:50.927Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1249,7 +1403,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608101-eb1daa948e8df",
+      "id": "rad-free-1798051610942-5484ec7547c9c8",
       "name": "Keith Conlon Brings Local",
       "title": "liquidity_event",
       "company": "",
@@ -1286,7 +1440,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.101Z",
+      "foundAt": "2026-12-23T18:46:50.942Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1326,7 +1480,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608092-ebea4883499348",
+      "id": "rad-free-1798051610935-d99b3f62aac7f",
       "name": "Law Graduate Debany Davila",
       "title": "attorney",
       "company": "Texas A&M Law",
@@ -1363,7 +1517,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.092Z",
+      "foundAt": "2026-12-23T18:46:50.935Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1403,7 +1557,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608092-f79c8f58ecf698",
+      "id": "rad-free-1798051610935-546448a92f7808",
       "name": "Law School Graduate",
       "title": "attorney",
       "company": "New Texas A&M Law",
@@ -1440,7 +1594,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.092Z",
+      "foundAt": "2026-12-23T18:46:50.935Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1480,7 +1634,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608087-880b46a4ca5f1",
+      "id": "rad-free-1798051610931-6b9db29a45483",
       "name": "Mehmet Oz Shows Houston",
       "title": "physician",
       "company": "",
@@ -1517,7 +1671,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.087Z",
+      "foundAt": "2026-12-23T18:46:50.931Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1556,7 +1710,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608099-48e7aa6fe6dc9",
+      "id": "rad-free-1798051610941-c77c510e41e618",
       "name": "New CEO",
       "title": "liquidity_event",
       "company": "",
@@ -1593,7 +1747,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.099Z",
+      "foundAt": "2026-12-23T18:46:50.941Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1633,7 +1787,160 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608094-5410098fd0bff8",
+      "id": "rad-free-1798051610946-39ea7621661d08",
+      "name": "Partners Portfolio Company ACIS",
+      "title": "liquidity_event",
+      "company": "Caltius Equity Partners",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNazVuc0ZEZy1nWWUtSjBTeFJBa0dZZzJwbWtHVWFNaVI4SG1IZ0lyTkYyeldoRUU0RFE0YXBacDQzSU5ueUZ0VmwzTDRqbU9EYm15SktJR19HSzh6RU9wVV91THJid0NMMFpEek1MOFE2VFNHZUw2cUxjdkZkRU1DZ2paVFdOVW1zLVBveVZqRG5oR3dtUXhKR2NVcW5RSTVyWS1sVUxrMWU4aDVHOGtXTlB0STZ4U240MHR1bTdQaFVsdFZm?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNazVuc0ZEZy1nWWUtSjBTeFJBa0dZZzJwbWtHVWFNaVI4SG1IZ0lyTkYyeldoRUU0RFE0YXBacDQzSU5ueUZ0VmwzTDRqbU9EYm15SktJR19HSzh6RU9wVV91THJid0NMMFpEek1MOFE2VFNHZUw2cUxjdkZkRU1DZ2paVFdOVW1zLVBveVZqRG5oR3dtUXhKR2NVcW5RSTVyWS1sVUxrMWU4aDVHOGtXTlB0STZ4U240MHR1bTdQaFVsdFZm?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas business owners liquidity events",
+      "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+      "sourceDate": "Tue, 15 Dec 2020 08:00:00 GMT",
+      "sourceType": "liquidity_event",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNazVuc0ZEZy1nWWUtSjBTeFJBa0dZZzJwbWtHVWFNaVI4SG1IZ0lyTkYyeldoRUU0RFE0YXBacDQzSU5ueUZ0VmwzTDRqbU9EYm15SktJR19HSzh6RU9wVV91THJid0NMMFpEek1MOFE2VFNHZUw2cUxjdkZkRU1DZ2paVFdOVW1zLVBveVZqRG5oR3dtUXhKR2NVcW5RSTVyWS1sVUxrMWU4aDVHOGtXTlB0STZ4U240MHR1bTdQaFVsdFZm?oc=5\" target=\"_blank\"&gt;Caltius Equity Partners Portfolio Company ACIS Acquires Team Services&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Business Wire&lt;/font&gt;",
+      "signal": "Caltius Equity Partners Portfolio Company ACIS Acquires Team Services - Business Wire",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas business owners liquidity events",
+        "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+        "sourceType": "liquidity_event",
+        "priority": "texas",
+        "title": "Caltius Equity Partners Portfolio Company ACIS Acquires Team Services - Business Wire",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNazVuc0ZEZy1nWWUtSjBTeFJBa0dZZzJwbWtHVWFNaVI4SG1IZ0lyTkYyeldoRUU0RFE0YXBacDQzSU5ueUZ0VmwzTDRqbU9EYm15SktJR19HSzh6RU9wVV91THJid0NMMFpEek1MOFE2VFNHZUw2cUxjdkZkRU1DZ2paVFdOVW1zLVBveVZqRG5oR3dtUXhKR2NVcW5RSTVyWS1sVUxrMWU4aDVHOGtXTlB0STZ4U240MHR1bTdQaFVsdFZm?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNazVuc0ZEZy1nWWUtSjBTeFJBa0dZZzJwbWtHVWFNaVI4SG1IZ0lyTkYyeldoRUU0RFE0YXBacDQzSU5ueUZ0VmwzTDRqbU9EYm15SktJR19HSzh6RU9wVV91THJid0NMMFpEek1MOFE2VFNHZUw2cUxjdkZkRU1DZ2paVFdOVW1zLVBveVZqRG5oR3dtUXhKR2NVcW5RSTVyWS1sVUxrMWU4aDVHOGtXTlB0STZ4U240MHR1bTdQaFVsdFZm?oc=5\" target=\"_blank\"&gt;Caltius Equity Partners Portfolio Company ACIS Acquires Team Services&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Business Wire&lt;/font&gt;",
+        "sourceDate": "Tue, 15 Dec 2020 08:00:00 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas business owners liquidity events",
+            "query": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+            "type": "liquidity_event",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22acquired%22%20OR%20%22sold%20his%20company%22%20OR%20%22sold%20her%20company%22%20OR%20%22founder%20exits%22%20OR%20%22liquidity%20event%22)%20Texas%20founder%20owner%20CEO&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-23T18:46:50.946Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Partners%20Portfolio%20Company%20ACIS%20Caltius%20Equity%20Partners",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Partners%20Portfolio%20Company%20ACIS%20Caltius%20Equity%20Partners+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Partners Portfolio Company ACIS and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Partners, I came across a public signal related to Caltius Equity Partners Portfolio Company ACIS Acquires Team Services - Business Wire. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal",
+        "timely public trigger"
+      ],
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1798051610931-24e7359654ca8",
+      "name": "posed as doctor",
+      "title": "physician",
+      "company": "",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdm1SQ1JZOGE5LXQ4d2w5Njc0RFJxWmVvU09xcklkQUVlRUpiVVVYZW9JVWM5S2g0YlJNQVVVMWpvQzl3cVdXOVcwWkR3aFI4d044U1M3b3dXNnFaN2ZTdlJsOU5IMkRVT1luQkhvM2xXeVlPYlF0XzdiNHVrTE4zR0FmU1ZiLUh0c2pUVWg2Sk5KUWdoWFZOYTVpazFFTVlkMlVLVElRbUsxcTJiT1d3LUhMcWhCUXl0Ri1jVFg0NmRuemMxbnc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdm1SQ1JZOGE5LXQ4d2w5Njc0RFJxWmVvU09xcklkQUVlRUpiVVVYZW9JVWM5S2g0YlJNQVVVMWpvQzl3cVdXOVcwWkR3aFI4d044U1M3b3dXNnFaN2ZTdlJsOU5IMkRVT1luQkhvM2xXeVlPYlF0XzdiNHVrTE4zR0FmU1ZiLUh0c2pUVWg2Sk5KUWdoWFZOYTVpazFFTVlkMlVLVElRbUsxcTJiT1d3LUhMcWhCUXl0Ri1jVFg0NmRuemMxbnc?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas physician practice owners",
+      "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+      "sourceDate": "Wed, 23 Dec 2026 11:06:10 GMT",
+      "sourceType": "physician",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPdm1SQ1JZOGE5LXQ4d2w5Njc0RFJxWmVvU09xcklkQUVlRUpiVVVYZW9JVWM5S2g0YlJNQVVVMWpvQzl3cVdXOVcwWkR3aFI4d044U1M3b3dXNnFaN2ZTdlJsOU5IMkRVT1luQkhvM2xXeVlPYlF0XzdiNHVrTE4zR0FmU1ZiLUh0c2pUVWg2Sk5KUWdoWFZOYTVpazFFTVlkMlVLVElRbUsxcTJiT1d3LUhMcWhCUXl0Ri1jVFg0NmRuemMxbnc?oc=5\" target=\"_blank\"&gt;Former employees say mental health practice owner posed as doctor, left them unpaid&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;NewsBreak: Local News & Alerts&lt;/font&gt;",
+      "signal": "Former employees say mental health practice owner posed as doctor, left them unpaid - NewsBreak: Local News & Alerts",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas physician practice owners",
+        "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+        "sourceType": "physician",
+        "priority": "texas",
+        "title": "Former employees say mental health practice owner posed as doctor, left them unpaid - NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdm1SQ1JZOGE5LXQ4d2w5Njc0RFJxWmVvU09xcklkQUVlRUpiVVVYZW9JVWM5S2g0YlJNQVVVMWpvQzl3cVdXOVcwWkR3aFI4d044U1M3b3dXNnFaN2ZTdlJsOU5IMkRVT1luQkhvM2xXeVlPYlF0XzdiNHVrTE4zR0FmU1ZiLUh0c2pUVWg2Sk5KUWdoWFZOYTVpazFFTVlkMlVLVElRbUsxcTJiT1d3LUhMcWhCUXl0Ri1jVFg0NmRuemMxbnc?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPdm1SQ1JZOGE5LXQ4d2w5Njc0RFJxWmVvU09xcklkQUVlRUpiVVVYZW9JVWM5S2g0YlJNQVVVMWpvQzl3cVdXOVcwWkR3aFI4d044U1M3b3dXNnFaN2ZTdlJsOU5IMkRVT1luQkhvM2xXeVlPYlF0XzdiNHVrTE4zR0FmU1ZiLUh0c2pUVWg2Sk5KUWdoWFZOYTVpazFFTVlkMlVLVElRbUsxcTJiT1d3LUhMcWhCUXl0Ri1jVFg0NmRuemMxbnc?oc=5\" target=\"_blank\"&gt;Former employees say mental health practice owner posed as doctor, left them unpaid&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;NewsBreak: Local News & Alerts&lt;/font&gt;",
+        "sourceDate": "Wed, 23 Dec 2026 11:06:10 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas physician practice owners",
+            "query": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
+            "type": "physician",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20Texas&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-23T18:46:50.931Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=posed%20as%20doctor",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=posed%20as%20doctor+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify posed as doctor and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi posed, I came across a public signal related to Former employees say mental health practice owner posed as doctor, left them unpaid - NewsBreak: Local News & Alerts. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal"
+      ],
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1798051610937-b791f5b89c732",
       "name": "Practice Advisor",
       "title": "cpa",
       "company": "",
@@ -1670,7 +1977,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.094Z",
+      "foundAt": "2026-12-23T18:46:50.937Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1709,7 +2016,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608094-dfa23e4cfcf608",
+      "id": "rad-free-1798051610937-268b7da35fd2a8",
       "name": "Recognizes Deen A. Cadi",
       "title": "cpa",
       "company": "",
@@ -1746,7 +2053,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.094Z",
+      "foundAt": "2026-12-23T18:46:50.937Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1785,7 +2092,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608104-104f28bfd9202",
+      "id": "rad-free-1798051610946-8645937a50413",
       "name": "Retires After",
       "title": "liquidity_event",
       "company": "",
@@ -1822,7 +2129,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.104Z",
+      "foundAt": "2026-12-23T18:46:50.946Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1862,7 +2169,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608088-1acf021da6421",
+      "id": "rad-free-1798051610931-586bc1f6dd25c",
       "name": "Stewart Law Group",
       "title": "attorney",
       "company": "Stewart Law Group",
@@ -1899,7 +2206,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.088Z",
+      "foundAt": "2026-12-23T18:46:50.931Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1939,7 +2246,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608108-7c6d0596446c9",
+      "id": "rad-free-1798051610950-2f97c3cb449c98",
       "name": "Timothy J. Cutt",
       "title": "energy",
       "company": "QEP Resources",
@@ -1976,7 +2283,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.108Z",
+      "foundAt": "2026-12-23T18:46:50.950Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2015,7 +2322,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1797965608107-84702dd7e9ab8",
+      "id": "rad-free-1798051610949-5d2c272eae0238",
       "name": "Trump Called CEO For",
       "title": "energy",
       "company": "",
@@ -2052,7 +2359,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-22T18:53:28.107Z",
+      "foundAt": "2026-12-23T18:46:50.949Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2081,308 +2388,6 @@
         "named human contact found",
         "manual contact path available",
         "Texas-first priority",
-        "Basin ICP signal"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1797965608110-58bbf8d76cb018",
-      "name": "Glen McGorty",
-      "title": "attorney",
-      "company": "New York Law",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWtGNXNHTDRHWEpfdWdmdG9yR3Q1SmIzUEtkUzZDS2twTUpQU0doT0FUQkY5bXdsUGF6NWRVVDA3X3FTNHg3blBnRjg2QnlBTDlWZTY4b2pWVGw1QV9MSmh5bVJiUDlnY0lPdFFvQmpsMXZOMnFnbEpiaWw4SlJFRXVza1dVTE5JZi1jS2F0YTJLX2g1UHFJNVB5MFRnV1ozNnhJWjZqX1ZGZ0hIbjdEekhhdXRZVVRlMUk0c29HZ0NPMVhwc0NXWjRNbFZCT2E5dlN3?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWtGNXNHTDRHWEpfdWdmdG9yR3Q1SmIzUEtkUzZDS2twTUpQU0doT0FUQkY5bXdsUGF6NWRVVDA3X3FTNHg3blBnRjg2QnlBTDlWZTY4b2pWVGw1QV9MSmh5bVJiUDlnY0lPdFFvQmpsMXZOMnFnbEpiaWw4SlJFRXVza1dVTE5JZi1jS2F0YTJLX2g1UHFJNVB5MFRnV1ozNnhJWjZqX1ZGZ0hIbjdEekhhdXRZVVRlMUk0c29HZ0NPMVhwc0NXWjRNbFZCT2E5dlN3?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Wed, 20 Aug 2025 07:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWtGNXNHTDRHWEpfdWdmdG9yR3Q1SmIzUEtkUzZDS2twTUpQU0doT0FUQkY5bXdsUGF6NWRVVDA3X3FTNHg3blBnRjg2QnlBTDlWZTY4b2pWVGw1QV9MSmh5bVJiUDlnY0lPdFFvQmpsMXZOMnFnbEpiaWw4SlJFRXVza1dVTE5JZi1jS2F0YTJLX2g1UHFJNVB5MFRnV1ozNnhJWjZqX1ZGZ0hIbjdEekhhdXRZVVRlMUk0c29HZ0NPMVhwc0NXWjRNbFZCT2E5dlN3?oc=5\" target=\"_blank\"&gt;Glen McGorty Named Finalist for Office Managing Partner of the Year by New York Law Journal&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Crowell & Moring LLP&lt;/font&gt;",
-      "signal": "Glen McGorty Named Finalist for Office Managing Partner of the Year by New York Law Journal - Crowell & Moring LLP",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "Glen McGorty Named Finalist for Office Managing Partner of the Year by New York Law Journal - Crowell & Moring LLP",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWtGNXNHTDRHWEpfdWdmdG9yR3Q1SmIzUEtkUzZDS2twTUpQU0doT0FUQkY5bXdsUGF6NWRVVDA3X3FTNHg3blBnRjg2QnlBTDlWZTY4b2pWVGw1QV9MSmh5bVJiUDlnY0lPdFFvQmpsMXZOMnFnbEpiaWw4SlJFRXVza1dVTE5JZi1jS2F0YTJLX2g1UHFJNVB5MFRnV1ozNnhJWjZqX1ZGZ0hIbjdEekhhdXRZVVRlMUk0c29HZ0NPMVhwc0NXWjRNbFZCT2E5dlN3?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWtGNXNHTDRHWEpfdWdmdG9yR3Q1SmIzUEtkUzZDS2twTUpQU0doT0FUQkY5bXdsUGF6NWRVVDA3X3FTNHg3blBnRjg2QnlBTDlWZTY4b2pWVGw1QV9MSmh5bVJiUDlnY0lPdFFvQmpsMXZOMnFnbEpiaWw4SlJFRXVza1dVTE5JZi1jS2F0YTJLX2g1UHFJNVB5MFRnV1ozNnhJWjZqX1ZGZ0hIbjdEekhhdXRZVVRlMUk0c29HZ0NPMVhwc0NXWjRNbFZCT2E5dlN3?oc=5\" target=\"_blank\"&gt;Glen McGorty Named Finalist for Office Managing Partner of the Year by New York Law Journal&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Crowell & Moring LLP&lt;/font&gt;",
-        "sourceDate": "Wed, 20 Aug 2025 07:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-22T18:53:28.110Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Glen%20McGorty%20New%20York%20Law",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Glen%20McGorty%20New%20York%20Law+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Glen McGorty and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Glen, I came across a public signal related to Glen McGorty Named Finalist for Office Managing Partner of the Year by New York Law Journal - Crowell & Moring LLP. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1797965608109-e5c7f62b79e7a8",
-      "name": "Lieu Balu Is Building",
-      "title": "physician",
-      "company": "",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTFB6RTk3WjJ0dVV0SDhoZGd5M0t4OUlXb0huOXdNSVl0bjREbDIyM01VMWtmRlVrcUx6STQtWHRYcE5UMS1kSDhJRndlX1BldF9FT2RQb093UE1tRjNZZWFDYjFCVXBqczRzMTV2S0h3VC1obEkybTUtbGFjTVJ3OXZ5N0xXYUVzdlA1blM1dUl3dmN5SkdWV055aFNZMHppMGhIam1Id3owenJkQUxBQWlDWE90Y2xmQ1NFUlNoNHM5TzRjQVBoWTVIcGJQWTIwTnh6S2tEa3dFbkwzSjJBWGlVSmJIbFktYVE?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTFB6RTk3WjJ0dVV0SDhoZGd5M0t4OUlXb0huOXdNSVl0bjREbDIyM01VMWtmRlVrcUx6STQtWHRYcE5UMS1kSDhJRndlX1BldF9FT2RQb093UE1tRjNZZWFDYjFCVXBqczRzMTV2S0h3VC1obEkybTUtbGFjTVJ3OXZ5N0xXYUVzdlA1blM1dUl3dmN5SkdWV055aFNZMHppMGhIam1Id3owenJkQUxBQWlDWE90Y2xmQ1NFUlNoNHM5TzRjQVBoWTVIcGJQWTIwTnh6S2tEa3dFbkwzSjJBWGlVSmJIbFktYVE?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide physician practice owners",
-      "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") \"United States\"",
-      "sourceDate": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "sourceType": "physician",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTFB6RTk3WjJ0dVV0SDhoZGd5M0t4OUlXb0huOXdNSVl0bjREbDIyM01VMWtmRlVrcUx6STQtWHRYcE5UMS1kSDhJRndlX1BldF9FT2RQb093UE1tRjNZZWFDYjFCVXBqczRzMTV2S0h3VC1obEkybTUtbGFjTVJ3OXZ5N0xXYUVzdlA1blM1dUl3dmN5SkdWV055aFNZMHppMGhIam1Id3owenJkQUxBQWlDWE90Y2xmQ1NFUlNoNHM5TzRjQVBoWTVIcGJQWTIwTnh6S2tEa3dFbkwzSjJBWGlVSmJIbFktYVE?oc=5\" target=\"_blank\"&gt;From Navy Veteran to Veterinary Practice Owner: Dr. Lieu Balu Is Building a Clinic Where Relationships Come First&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Vet Candy&lt;/font&gt;",
-      "signal": "From Navy Veteran to Veterinary Practice Owner: Dr. Lieu Balu Is Building a Clinic Where Relationships Come First - Vet Candy",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide physician practice owners",
-        "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") \"United States\"",
-        "sourceType": "physician",
-        "priority": "nationwide",
-        "title": "From Navy Veteran to Veterinary Practice Owner: Dr. Lieu Balu Is Building a Clinic Where Relationships Come First - Vet Candy",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTFB6RTk3WjJ0dVV0SDhoZGd5M0t4OUlXb0huOXdNSVl0bjREbDIyM01VMWtmRlVrcUx6STQtWHRYcE5UMS1kSDhJRndlX1BldF9FT2RQb093UE1tRjNZZWFDYjFCVXBqczRzMTV2S0h3VC1obEkybTUtbGFjTVJ3OXZ5N0xXYUVzdlA1blM1dUl3dmN5SkdWV055aFNZMHppMGhIam1Id3owenJkQUxBQWlDWE90Y2xmQ1NFUlNoNHM5TzRjQVBoWTVIcGJQWTIwTnh6S2tEa3dFbkwzSjJBWGlVSmJIbFktYVE?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTFB6RTk3WjJ0dVV0SDhoZGd5M0t4OUlXb0huOXdNSVl0bjREbDIyM01VMWtmRlVrcUx6STQtWHRYcE5UMS1kSDhJRndlX1BldF9FT2RQb093UE1tRjNZZWFDYjFCVXBqczRzMTV2S0h3VC1obEkybTUtbGFjTVJ3OXZ5N0xXYUVzdlA1blM1dUl3dmN5SkdWV055aFNZMHppMGhIam1Id3owenJkQUxBQWlDWE90Y2xmQ1NFUlNoNHM5TzRjQVBoWTVIcGJQWTIwTnh6S2tEa3dFbkwzSjJBWGlVSmJIbFktYVE?oc=5\" target=\"_blank\"&gt;From Navy Veteran to Veterinary Practice Owner: Dr. Lieu Balu Is Building a Clinic Where Relationships Come First&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Vet Candy&lt;/font&gt;",
-        "sourceDate": "Fri, 23 Oct 2026 07:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide physician practice owners",
-            "query": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") \"United States\"",
-            "type": "physician",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-22T18:53:28.109Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Lieu%20Balu%20Is%20Building",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Lieu%20Balu%20Is%20Building+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Lieu Balu Is Building and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Lieu, I came across a public signal related to From Navy Veteran to Veterinary Practice Owner: Dr. Lieu Balu Is Building a Clinic Where Relationships Come First - Vet . Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1797965608110-3dba786b4f1f1",
-      "name": "Michele Connell",
-      "title": "attorney",
-      "company": "Deliver Law",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTdwaXk1RExlS0RTS2lIRFF3WFpzTEFsbWt4WGthdVk1N0FlTkNtTkpiNDUzNmxYdE5IcVRZbFZqTUU3VkNZY2NCMGhWWjJnbGxzOEJjMUFOSEoxSkJoNFJKRXp4ZEhzMUZYdnY5clc1MXQxQ3hRU2RqRmJhbmxsdGg4NnMyTFBaZ3lNTzU0bDhwX3NhNWM0UVVrR09od3RKWVNyNENBQk8?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTdwaXk1RExlS0RTS2lIRFF3WFpzTEFsbWt4WGthdVk1N0FlTkNtTkpiNDUzNmxYdE5IcVRZbFZqTUU3VkNZY2NCMGhWWjJnbGxzOEJjMUFOSEoxSkJoNFJKRXp4ZEhzMUZYdnY5clc1MXQxQ3hRU2RqRmJhbmxsdGg4NnMyTFBaZ3lNTzU0bDhwX3NhNWM0UVVrR09od3RKWVNyNENBQk8?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide law firm managing partners",
-      "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-      "sourceDate": "Fri, 03 Mar 2023 08:00:00 GMT",
-      "sourceType": "attorney",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTdwaXk1RExlS0RTS2lIRFF3WFpzTEFsbWt4WGthdVk1N0FlTkNtTkpiNDUzNmxYdE5IcVRZbFZqTUU3VkNZY2NCMGhWWjJnbGxzOEJjMUFOSEoxSkJoNFJKRXp4ZEhzMUZYdnY5clc1MXQxQ3hRU2RqRmJhbmxsdGg4NnMyTFBaZ3lNTzU0bDhwX3NhNWM0UVVrR09od3RKWVNyNENBQk8?oc=5\" target=\"_blank\"&gt;SPB Global Managing Partner Michele Connell (LAW ‘03) to Deliver Law Commencement Address&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Case Western Reserve University&lt;/font&gt;",
-      "signal": "SPB Global Managing Partner Michele Connell (LAW ‘03) to Deliver Law Commencement Address - Case Western Reserve University",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide law firm managing partners",
-        "sourceQuery": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-        "sourceType": "attorney",
-        "priority": "nationwide",
-        "title": "SPB Global Managing Partner Michele Connell (LAW ‘03) to Deliver Law Commencement Address - Case Western Reserve University",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTdwaXk1RExlS0RTS2lIRFF3WFpzTEFsbWt4WGthdVk1N0FlTkNtTkpiNDUzNmxYdE5IcVRZbFZqTUU3VkNZY2NCMGhWWjJnbGxzOEJjMUFOSEoxSkJoNFJKRXp4ZEhzMUZYdnY5clc1MXQxQ3hRU2RqRmJhbmxsdGg4NnMyTFBaZ3lNTzU0bDhwX3NhNWM0UVVrR09od3RKWVNyNENBQk8?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTdwaXk1RExlS0RTS2lIRFF3WFpzTEFsbWt4WGthdVk1N0FlTkNtTkpiNDUzNmxYdE5IcVRZbFZqTUU3VkNZY2NCMGhWWjJnbGxzOEJjMUFOSEoxSkJoNFJKRXp4ZEhzMUZYdnY5clc1MXQxQ3hRU2RqRmJhbmxsdGg4NnMyTFBaZ3lNTzU0bDhwX3NhNWM0UVVrR09od3RKWVNyNENBQk8?oc=5\" target=\"_blank\"&gt;SPB Global Managing Partner Michele Connell (LAW ‘03) to Deliver Law Commencement Address&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Case Western Reserve University&lt;/font&gt;",
-        "sourceDate": "Fri, 03 Mar 2023 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide law firm managing partners",
-            "query": "(\"managing partner\" OR \"named partner\" OR \"promoted to partner\") \"law firm\" \"United States\"",
-            "type": "attorney",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22managing%20partner%22%20OR%20%22named%20partner%22%20OR%20%22promoted%20to%20partner%22)%20%22law%20firm%22%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-22T18:53:28.110Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Michele%20Connell%20Deliver%20Law",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Michele%20Connell%20Deliver%20Law+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Michele Connell and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Michele, I came across a public signal related to SPB Global Managing Partner Michele Connell (LAW ‘03) to Deliver Law Commencement Address - Case Western Reserve Univers. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1797965608110-ac768748bd099",
-      "name": "SS Badrinath",
-      "title": "physician",
-      "company": "",
-      "location": "Nationwide USA",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm1KSjJQNVlOaGFXRjc5LUdKcEExcEdIR3lMNmp6a01XMGt3b3FBOXd1bTNCX1R3RXNzU1BKVVVxYXFTMVBYR2xUSkhBTjRTQ1AyMG5aanNEQ1gwd3l2aXNSaFpKek5kZk5UWm9PcUZEUFVwWUlneHNxNXdQZ2tWdkVscVBCbmk1UEF6T0lMUWlaQk9VN3hsN2tqcG9Da2djR2djN2JGRjB5LWNaOGdNamdfTGNqdUVja185eXF5RlFaOWVEcTl5dnI5eFNVNUNlVzFPdNIB2gFBVV95cUxOSS15MnZFQ1d0Y3RKay0tLXBsbnRxa0NOUVFWNnp5UVdDdlVqcXdWMjVSc3pMSERlWVJrMDhPSzBhRnlrWnJ2U3JRS2NKU0I3UjU4M3hJQ2dlcnJfcDZ0S0N2R0FCRVBNd0EycWtPaWl0MHlOUnR6NHU5WU1NMTJ1dTNBMmFQbTNDOXRqdzI1Wk56RkpDT2NhT01vbjJiVGc5ZS1vR2YtSEdFT2V4MEJXT2U0bHBmdXZCZld0dHBReWE1ejFYRkUwTGo0SWpJd3l2eHhDcjFqQXRvUQ?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm1KSjJQNVlOaGFXRjc5LUdKcEExcEdIR3lMNmp6a01XMGt3b3FBOXd1bTNCX1R3RXNzU1BKVVVxYXFTMVBYR2xUSkhBTjRTQ1AyMG5aanNEQ1gwd3l2aXNSaFpKek5kZk5UWm9PcUZEUFVwWUlneHNxNXdQZ2tWdkVscVBCbmk1UEF6T0lMUWlaQk9VN3hsN2tqcG9Da2djR2djN2JGRjB5LWNaOGdNamdfTGNqdUVja185eXF5RlFaOWVEcTl5dnI5eFNVNUNlVzFPdNIB2gFBVV95cUxOSS15MnZFQ1d0Y3RKay0tLXBsbnRxa0NOUVFWNnp5UVdDdlVqcXdWMjVSc3pMSERlWVJrMDhPSzBhRnlrWnJ2U3JRS2NKU0I3UjU4M3hJQ2dlcnJfcDZ0S0N2R0FCRVBNd0EycWtPaWl0MHlOUnR6NHU5WU1NMTJ1dTNBMmFQbTNDOXRqdzI1Wk56RkpDT2NhT01vbjJiVGc5ZS1vR2YtSEdFT2V4MEJXT2U0bHBmdXZCZld0dHBReWE1ejFYRkUwTGo0SWpJd3l2eHhDcjFqQXRvUQ?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Nationwide physician practice owners",
-      "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") \"United States\"",
-      "sourceDate": "Tue, 21 Nov 2023 08:00:00 GMT",
-      "sourceType": "physician",
-      "priority": "nationwide",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm1KSjJQNVlOaGFXRjc5LUdKcEExcEdIR3lMNmp6a01XMGt3b3FBOXd1bTNCX1R3RXNzU1BKVVVxYXFTMVBYR2xUSkhBTjRTQ1AyMG5aanNEQ1gwd3l2aXNSaFpKek5kZk5UWm9PcUZEUFVwWUlneHNxNXdQZ2tWdkVscVBCbmk1UEF6T0lMUWlaQk9VN3hsN2tqcG9Da2djR2djN2JGRjB5LWNaOGdNamdfTGNqdUVja185eXF5RlFaOWVEcTl5dnI5eFNVNUNlVzFPdNIB2gFBVV95cUxOSS15MnZFQ1d0Y3RKay0tLXBsbnRxa0NOUVFWNnp5UVdDdlVqcXdWMjVSc3pMSERlWVJrMDhPSzBhRnlrWnJ2U3JRS2NKU0I3UjU4M3hJQ2dlcnJfcDZ0S0N2R0FCRVBNd0EycWtPaWl0MHlOUnR6NHU5WU1NMTJ1dTNBMmFQbTNDOXRqdzI1Wk56RkpDT2NhT01vbjJiVGc5ZS1vR2YtSEdFT2V4MEJXT2U0bHBmdXZCZld0dHBReWE1ejFYRkUwTGo0SWpJd3l2eHhDcjFqQXRvUQ?oc=5\" target=\"_blank\"&gt;Eminent vitreoretinal surgeon, Founder of Sankara Nethralaya Dr SS Badrinath no more&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Medical Dialogues&lt;/font&gt;",
-      "signal": "Eminent vitreoretinal surgeon, Founder of Sankara Nethralaya Dr SS Badrinath no more - Medical Dialogues",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Nationwide physician practice owners",
-        "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") \"United States\"",
-        "sourceType": "physician",
-        "priority": "nationwide",
-        "title": "Eminent vitreoretinal surgeon, Founder of Sankara Nethralaya Dr SS Badrinath no more - Medical Dialogues",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm1KSjJQNVlOaGFXRjc5LUdKcEExcEdIR3lMNmp6a01XMGt3b3FBOXd1bTNCX1R3RXNzU1BKVVVxYXFTMVBYR2xUSkhBTjRTQ1AyMG5aanNEQ1gwd3l2aXNSaFpKek5kZk5UWm9PcUZEUFVwWUlneHNxNXdQZ2tWdkVscVBCbmk1UEF6T0lMUWlaQk9VN3hsN2tqcG9Da2djR2djN2JGRjB5LWNaOGdNamdfTGNqdUVja185eXF5RlFaOWVEcTl5dnI5eFNVNUNlVzFPdNIB2gFBVV95cUxOSS15MnZFQ1d0Y3RKay0tLXBsbnRxa0NOUVFWNnp5UVdDdlVqcXdWMjVSc3pMSERlWVJrMDhPSzBhRnlrWnJ2U3JRS2NKU0I3UjU4M3hJQ2dlcnJfcDZ0S0N2R0FCRVBNd0EycWtPaWl0MHlOUnR6NHU5WU1NMTJ1dTNBMmFQbTNDOXRqdzI1Wk56RkpDT2NhT01vbjJiVGc5ZS1vR2YtSEdFT2V4MEJXT2U0bHBmdXZCZld0dHBReWE1ejFYRkUwTGo0SWpJd3l2eHhDcjFqQXRvUQ?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm1KSjJQNVlOaGFXRjc5LUdKcEExcEdIR3lMNmp6a01XMGt3b3FBOXd1bTNCX1R3RXNzU1BKVVVxYXFTMVBYR2xUSkhBTjRTQ1AyMG5aanNEQ1gwd3l2aXNSaFpKek5kZk5UWm9PcUZEUFVwWUlneHNxNXdQZ2tWdkVscVBCbmk1UEF6T0lMUWlaQk9VN3hsN2tqcG9Da2djR2djN2JGRjB5LWNaOGdNamdfTGNqdUVja185eXF5RlFaOWVEcTl5dnI5eFNVNUNlVzFPdNIB2gFBVV95cUxOSS15MnZFQ1d0Y3RKay0tLXBsbnRxa0NOUVFWNnp5UVdDdlVqcXdWMjVSc3pMSERlWVJrMDhPSzBhRnlrWnJ2U3JRS2NKU0I3UjU4M3hJQ2dlcnJfcDZ0S0N2R0FCRVBNd0EycWtPaWl0MHlOUnR6NHU5WU1NMTJ1dTNBMmFQbTNDOXRqdzI1Wk56RkpDT2NhT01vbjJiVGc5ZS1vR2YtSEdFT2V4MEJXT2U0bHBmdXZCZld0dHBReWE1ejFYRkUwTGo0SWpJd3l2eHhDcjFqQXRvUQ?oc=5\" target=\"_blank\"&gt;Eminent vitreoretinal surgeon, Founder of Sankara Nethralaya Dr SS Badrinath no more&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Medical Dialogues&lt;/font&gt;",
-        "sourceDate": "Tue, 21 Nov 2023 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Nationwide physician practice owners",
-            "query": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") \"United States\"",
-            "type": "physician",
-            "priority": "nationwide",
-            "url": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-22T18:53:28.110Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=SS%20Badrinath",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=SS%20Badrinath+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify SS Badrinath and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi SS, I came across a public signal related to Eminent vitreoretinal surgeon, Founder of Sankara Nethralaya Dr SS Badrinath no more - Medical Dialogues. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
         "Basin ICP signal"
       ],
       "contactable": true,
