@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:46:53.921Z",
+  "generatedAt": "2026-12-24T18:25:29.144Z",
   "engine": "Free Feed Radar + Groq Managed",
   "geoMode": "texas_first_nationwide",
   "tavilyUsed": false,
@@ -15,13 +15,13 @@
     "rawSignals": 250,
     "candidates": 246,
     "groqUsed": 12,
-    "usableLeads": 31,
-    "rejected": 215,
+    "usableLeads": 30,
+    "rejected": 216,
     "collectionErrors": 0
   },
   "leads": [
     {
-      "id": "rad-free-1798051610934-b32056c6ee0038",
+      "id": "rad-free-1798136726099-671ffced3ffac",
       "name": "Amanda Roark",
       "title": "attorney",
       "company": "Amanda Roark Joins Pham Harrison Law Firm",
@@ -58,7 +58,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.934Z",
+      "foundAt": "2026-12-24T18:25:26.099Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -99,7 +99,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610930-427b9ef4006b78",
+      "id": "rad-free-1798136726095-c23052b5277128",
       "name": "Arizona Practice Owner",
       "title": "physician",
       "company": "",
@@ -136,7 +136,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.930Z",
+      "foundAt": "2026-12-24T18:25:26.095Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -176,7 +176,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610930-0185e7c2d6fab",
+      "id": "rad-free-1798136726095-4e2ccfc524236",
       "name": "Aspen Dental",
       "title": "physician",
       "company": "Aspen Dental",
@@ -213,7 +213,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.930Z",
+      "foundAt": "2026-12-24T18:25:26.095Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -253,7 +253,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610946-c4d14893e94408",
+      "id": "rad-free-1798136726113-d601daeaf7bb58",
       "name": "Bob Frenzel",
       "title": "energy",
       "company": "",
@@ -290,7 +290,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.946Z",
+      "foundAt": "2026-12-24T18:25:26.113Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -330,56 +330,56 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610930-e0a748801c5d1",
-      "name": "Charged With",
-      "title": "physician",
-      "company": "Colorado Dental",
+      "id": "rad-free-1798136726107-b078d96f7b804",
+      "name": "Century Communities",
+      "title": "liquidity_event",
+      "company": "",
       "location": "Texas-first",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dPVXVXYlVheXZkMjRZMDV1UjBvYmloX2s2SEpLa2g2UzM3dXZjOVhZS0MwQUJpdzFicVhSZlJhb2VILWhKVG1xbkVqWFhtb1p1Y2xWZ25ieG04YXhFd2ZSTkZaVHk1UFlBZzNpXzc2LXY5M3BpSE10MGNMVm92NnFUY25jR0tTc1cyVUFDTkxTVEI0YTdqQy0yVDBrOXc4WHU0?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dPVXVXYlVheXZkMjRZMDV1UjBvYmloX2s2SEpLa2g2UzM3dXZjOVhZS0MwQUJpdzFicVhSZlJhb2VILWhKVG1xbkVqWFhtb1p1Y2xWZ25ieG04YXhFd2ZSTkZaVHk1UFlBZzNpXzc2LXY5M3BpSE10MGNMVm92NnFUY25jR0tTc1cyVUFDTkxTVEI0YTdqQy0yVDBrOXc4WHU0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5",
       "source": "Free Feed Radar",
-      "sourceFeed": "Texas physician practice owners",
-      "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
-      "sourceDate": "Fri, 05 Apr 2019 07:00:00 GMT",
-      "sourceType": "physician",
+      "sourceFeed": "Texas business owners liquidity events",
+      "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+      "sourceDate": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "sourceType": "liquidity_event",
       "priority": "texas",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dPVXVXYlVheXZkMjRZMDV1UjBvYmloX2s2SEpLa2g2UzM3dXZjOVhZS0MwQUJpdzFicVhSZlJhb2VILWhKVG1xbkVqWFhtb1p1Y2xWZ25ieG04YXhFd2ZSTkZaVHk1UFlBZzNpXzc2LXY5M3BpSE10MGNMVm92NnFUY25jR0tTc1cyVUFDTkxTVEI0YTdqQy0yVDBrOXc4WHU0?oc=5\" target=\"_blank\"&gt;Colorado Dental Practice Owner Charged With $400,000 in Medicaid Fraud&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Dentistry Today&lt;/font&gt;",
-      "signal": "Colorado Dental Practice Owner Charged With $400,000 in Medicaid Fraud - Dentistry Today",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5\" target=\"_blank\"&gt;Century Communities Acquires HistoryMaker Homes&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Builder Magazine&lt;/font&gt;",
+      "signal": "Century Communities Acquires HistoryMaker Homes - Builder Magazine",
       "raw": {
         "sourceKind": "rss",
-        "sourceFeed": "Texas physician practice owners",
-        "sourceQuery": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
-        "sourceType": "physician",
+        "sourceFeed": "Texas business owners liquidity events",
+        "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+        "sourceType": "liquidity_event",
         "priority": "texas",
-        "title": "Colorado Dental Practice Owner Charged With $400,000 in Medicaid Fraud - Dentistry Today",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dPVXVXYlVheXZkMjRZMDV1UjBvYmloX2s2SEpLa2g2UzM3dXZjOVhZS0MwQUJpdzFicVhSZlJhb2VILWhKVG1xbkVqWFhtb1p1Y2xWZ25ieG04YXhFd2ZSTkZaVHk1UFlBZzNpXzc2LXY5M3BpSE10MGNMVm92NnFUY25jR0tTc1cyVUFDTkxTVEI0YTdqQy0yVDBrOXc4WHU0?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNc3dPVXVXYlVheXZkMjRZMDV1UjBvYmloX2s2SEpLa2g2UzM3dXZjOVhZS0MwQUJpdzFicVhSZlJhb2VILWhKVG1xbkVqWFhtb1p1Y2xWZ25ieG04YXhFd2ZSTkZaVHk1UFlBZzNpXzc2LXY5M3BpSE10MGNMVm92NnFUY25jR0tTc1cyVUFDTkxTVEI0YTdqQy0yVDBrOXc4WHU0?oc=5\" target=\"_blank\"&gt;Colorado Dental Practice Owner Charged With $400,000 in Medicaid Fraud&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Dentistry Today&lt;/font&gt;",
-        "sourceDate": "Fri, 05 Apr 2019 07:00:00 GMT",
+        "title": "Century Communities Acquires HistoryMaker Homes - Builder Magazine",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5\" target=\"_blank\"&gt;Century Communities Acquires HistoryMaker Homes&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Builder Magazine&lt;/font&gt;",
+        "sourceDate": "Thu, 08 Oct 2026 07:00:00 GMT",
         "raw": {
           "meta": {
-            "name": "Texas physician practice owners",
-            "query": "(\"physician founder\" OR \"practice owner\" OR \"medical practice owner\" OR \"surgeon founder\") Texas",
-            "type": "physician",
+            "name": "Texas business owners liquidity events",
+            "query": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+            "type": "liquidity_event",
             "priority": "texas",
-            "url": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20Texas&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/search?q=(%22acquired%22%20OR%20%22sold%20his%20company%22%20OR%20%22sold%20her%20company%22%20OR%20%22founder%20exits%22%20OR%20%22liquidity%20event%22)%20Texas%20founder%20owner%20CEO&hl=en-US&gl=US&ceid=US:en",
             "sourceKind": "google_news_rss"
           }
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.930Z",
+      "foundAt": "2026-12-24T18:25:26.107Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
         {
           "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Charged%20With%20Colorado%20Dental",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Century%20Communities",
           "confidence": "Medium",
           "source": "free search path"
         },
         {
           "type": "Google Search",
-          "value": "https://www.google.com/search?q=Charged%20With%20Colorado%20Dental+contact+LinkedIn+email",
+          "value": "https://www.google.com/search?q=Century%20Communities+contact+LinkedIn+email",
           "confidence": "Medium",
           "source": "free search path"
         }
@@ -387,16 +387,17 @@
       "score": 98,
       "grade": "A",
       "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Charged With and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nextAction": "Day 1: verify Century Communities and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
       "nurture": {
         "subject": "Reason for reaching out",
-        "body": "Hi Charged, I came across a public signal related to Colorado Dental Practice Owner Charged With $400,000 in Medicaid Fraud - Dentistry Today. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+        "body": "Hi Century, I came across a public signal related to Century Communities Acquires HistoryMaker Homes - Builder Magazine. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
       },
       "scoreSignals": [
         "named human contact found",
         "manual contact path available",
         "Texas-first priority",
-        "Basin ICP signal"
+        "Basin ICP signal",
+        "timely public trigger"
       ],
       "aiError": "Groq HTTP 404",
       "contactable": true,
@@ -407,7 +408,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610943-98ad82eb7ee81",
+      "id": "rad-free-1798136726110-10ec107a2e0e1",
       "name": "Contact Center Co. Humach",
       "title": "liquidity_event",
       "company": "North Texas AI Contact Center",
@@ -444,7 +445,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.943Z",
+      "foundAt": "2026-12-24T18:25:26.110Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -485,7 +486,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610947-ddb520990dae2",
+      "id": "rad-free-1798136726113-6c05a74e9e0af8",
       "name": "Crystal Heter",
       "title": "energy",
       "company": "Hart Energy",
@@ -522,7 +523,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.947Z",
+      "foundAt": "2026-12-24T18:25:26.113Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -562,7 +563,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610937-b0f80015166ae8",
+      "id": "rad-free-1798136726102-f5f7de6b52c088",
       "name": "Doeren Mayhew",
       "title": "cpa",
       "company": "TBK CPA",
@@ -599,7 +600,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.937Z",
+      "foundAt": "2026-12-24T18:25:26.102Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -630,6 +631,7 @@
         "Texas-first priority",
         "Basin ICP signal"
       ],
+      "aiError": "Groq HTTP 404",
       "contactable": true,
       "usaBased": true,
       "workflowEligible": true,
@@ -638,7 +640,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610936-a31ff89f4a6278",
+      "id": "rad-free-1798136726102-44fe3c41e33188",
       "name": "Doeren Mayhew Acquires",
       "title": "cpa",
       "company": "Doeren Mayhew Acquires CPA",
@@ -675,7 +677,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.936Z",
+      "foundAt": "2026-12-24T18:25:26.102Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -714,7 +716,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610937-d0db45c1cec38",
+      "id": "rad-free-1798136726102-dfacb4944a222",
       "name": "Energy Tax Expert",
       "title": "cpa",
       "company": "",
@@ -751,7 +753,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.937Z",
+      "foundAt": "2026-12-24T18:25:26.102Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -790,7 +792,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610937-5e775c5a4743f",
+      "id": "rad-free-1798136726103-7c687fe478b32",
       "name": "Firm Gummer Group Acquired",
       "title": "cpa",
       "company": "Dallas CPA Firm Gummer Group",
@@ -827,7 +829,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.937Z",
+      "foundAt": "2026-12-24T18:25:26.103Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -867,7 +869,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610940-0549de5901a2d8",
+      "id": "rad-free-1798136726105-1c51190263e8d",
       "name": "Founders Table Restaurant Group",
       "title": "liquidity_event",
       "company": "Founders Table Restaurant Group",
@@ -904,7 +906,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.940Z",
+      "foundAt": "2026-12-24T18:25:26.105Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -944,7 +946,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610945-7f1a6a6bd9209",
+      "id": "rad-free-1798136726112-57c03994f280d8",
       "name": "Frontier Tubular Solutions",
       "title": "liquidity_event",
       "company": "Hart Energy",
@@ -981,7 +983,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.945Z",
+      "foundAt": "2026-12-24T18:25:26.112Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1021,7 +1023,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610930-9736d0776780f8",
+      "id": "rad-free-1798136726095-8e821cc8ac80a8",
       "name": "Glenn Davis",
       "title": "physician",
       "company": "",
@@ -1058,7 +1060,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.930Z",
+      "foundAt": "2026-12-24T18:25:26.095Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1097,7 +1099,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610943-8be054b24bab28",
+      "id": "rad-free-1798136726110-6756489363c77",
       "name": "HomeCentris Healthcare",
       "title": "liquidity_event",
       "company": "Scan Group",
@@ -1134,7 +1136,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.943Z",
+      "foundAt": "2026-12-24T18:25:26.110Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1174,7 +1176,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610942-e5ea4a1f7680e",
+      "id": "rad-free-1798136726107-b187788bee9618",
       "name": "Invitation Homes",
       "title": "liquidity_event",
       "company": "",
@@ -1211,7 +1213,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.942Z",
+      "foundAt": "2026-12-24T18:25:26.107Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1251,7 +1253,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610930-6be93831d2d198",
+      "id": "rad-free-1798136726096-ed837e77591ce8",
       "name": "J. Richard Steadman",
       "title": "physician",
       "company": "The Steadman Clinic",
@@ -1288,7 +1290,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.930Z",
+      "foundAt": "2026-12-24T18:25:26.096Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1327,7 +1329,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610927-7a9d60ad000b08",
+      "id": "rad-free-1798136726092-a596a0b34900d8",
       "name": "Katie Larson Receives AAEP",
       "title": "physician",
       "company": "",
@@ -1364,7 +1366,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.927Z",
+      "foundAt": "2026-12-24T18:25:26.092Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1403,7 +1405,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610942-5484ec7547c9c8",
+      "id": "rad-free-1798136726108-e22e97723b8af8",
       "name": "Keith Conlon Brings Local",
       "title": "liquidity_event",
       "company": "",
@@ -1440,7 +1442,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.942Z",
+      "foundAt": "2026-12-24T18:25:26.108Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1480,7 +1482,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610935-d99b3f62aac7f",
+      "id": "rad-free-1798136726101-bedd614d54a898",
       "name": "Law Graduate Debany Davila",
       "title": "attorney",
       "company": "Texas A&M Law",
@@ -1517,7 +1519,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.935Z",
+      "foundAt": "2026-12-24T18:25:26.101Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1557,7 +1559,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610935-546448a92f7808",
+      "id": "rad-free-1798136726100-f38c883d023898",
       "name": "Law School Graduate",
       "title": "attorney",
       "company": "New Texas A&M Law",
@@ -1594,7 +1596,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.935Z",
+      "foundAt": "2026-12-24T18:25:26.100Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1634,7 +1636,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610931-6b9db29a45483",
+      "id": "rad-free-1798136726096-733716c12d2928",
       "name": "Mehmet Oz Shows Houston",
       "title": "physician",
       "company": "",
@@ -1671,7 +1673,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.931Z",
+      "foundAt": "2026-12-24T18:25:26.096Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1710,7 +1712,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610941-c77c510e41e618",
+      "id": "rad-free-1798136726107-1adb3dcdbd585",
       "name": "New CEO",
       "title": "liquidity_event",
       "company": "",
@@ -1747,7 +1749,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.941Z",
+      "foundAt": "2026-12-24T18:25:26.107Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1787,84 +1789,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610946-39ea7621661d08",
-      "name": "Partners Portfolio Company ACIS",
-      "title": "liquidity_event",
-      "company": "Caltius Equity Partners",
-      "location": "Texas-first",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNazVuc0ZEZy1nWWUtSjBTeFJBa0dZZzJwbWtHVWFNaVI4SG1IZ0lyTkYyeldoRUU0RFE0YXBacDQzSU5ueUZ0VmwzTDRqbU9EYm15SktJR19HSzh6RU9wVV91THJid0NMMFpEek1MOFE2VFNHZUw2cUxjdkZkRU1DZ2paVFdOVW1zLVBveVZqRG5oR3dtUXhKR2NVcW5RSTVyWS1sVUxrMWU4aDVHOGtXTlB0STZ4U240MHR1bTdQaFVsdFZm?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNazVuc0ZEZy1nWWUtSjBTeFJBa0dZZzJwbWtHVWFNaVI4SG1IZ0lyTkYyeldoRUU0RFE0YXBacDQzSU5ueUZ0VmwzTDRqbU9EYm15SktJR19HSzh6RU9wVV91THJid0NMMFpEek1MOFE2VFNHZUw2cUxjdkZkRU1DZ2paVFdOVW1zLVBveVZqRG5oR3dtUXhKR2NVcW5RSTVyWS1sVUxrMWU4aDVHOGtXTlB0STZ4U240MHR1bTdQaFVsdFZm?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Texas business owners liquidity events",
-      "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
-      "sourceDate": "Tue, 15 Dec 2020 08:00:00 GMT",
-      "sourceType": "liquidity_event",
-      "priority": "texas",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNazVuc0ZEZy1nWWUtSjBTeFJBa0dZZzJwbWtHVWFNaVI4SG1IZ0lyTkYyeldoRUU0RFE0YXBacDQzSU5ueUZ0VmwzTDRqbU9EYm15SktJR19HSzh6RU9wVV91THJid0NMMFpEek1MOFE2VFNHZUw2cUxjdkZkRU1DZ2paVFdOVW1zLVBveVZqRG5oR3dtUXhKR2NVcW5RSTVyWS1sVUxrMWU4aDVHOGtXTlB0STZ4U240MHR1bTdQaFVsdFZm?oc=5\" target=\"_blank\"&gt;Caltius Equity Partners Portfolio Company ACIS Acquires Team Services&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Business Wire&lt;/font&gt;",
-      "signal": "Caltius Equity Partners Portfolio Company ACIS Acquires Team Services - Business Wire",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Texas business owners liquidity events",
-        "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
-        "sourceType": "liquidity_event",
-        "priority": "texas",
-        "title": "Caltius Equity Partners Portfolio Company ACIS Acquires Team Services - Business Wire",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNazVuc0ZEZy1nWWUtSjBTeFJBa0dZZzJwbWtHVWFNaVI4SG1IZ0lyTkYyeldoRUU0RFE0YXBacDQzSU5ueUZ0VmwzTDRqbU9EYm15SktJR19HSzh6RU9wVV91THJid0NMMFpEek1MOFE2VFNHZUw2cUxjdkZkRU1DZ2paVFdOVW1zLVBveVZqRG5oR3dtUXhKR2NVcW5RSTVyWS1sVUxrMWU4aDVHOGtXTlB0STZ4U240MHR1bTdQaFVsdFZm?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNazVuc0ZEZy1nWWUtSjBTeFJBa0dZZzJwbWtHVWFNaVI4SG1IZ0lyTkYyeldoRUU0RFE0YXBacDQzSU5ueUZ0VmwzTDRqbU9EYm15SktJR19HSzh6RU9wVV91THJid0NMMFpEek1MOFE2VFNHZUw2cUxjdkZkRU1DZ2paVFdOVW1zLVBveVZqRG5oR3dtUXhKR2NVcW5RSTVyWS1sVUxrMWU4aDVHOGtXTlB0STZ4U240MHR1bTdQaFVsdFZm?oc=5\" target=\"_blank\"&gt;Caltius Equity Partners Portfolio Company ACIS Acquires Team Services&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Business Wire&lt;/font&gt;",
-        "sourceDate": "Tue, 15 Dec 2020 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Texas business owners liquidity events",
-            "query": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
-            "type": "liquidity_event",
-            "priority": "texas",
-            "url": "https://news.google.com/rss/search?q=(%22acquired%22%20OR%20%22sold%20his%20company%22%20OR%20%22sold%20her%20company%22%20OR%20%22founder%20exits%22%20OR%20%22liquidity%20event%22)%20Texas%20founder%20owner%20CEO&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-23T18:46:50.946Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Partners%20Portfolio%20Company%20ACIS%20Caltius%20Equity%20Partners",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Partners%20Portfolio%20Company%20ACIS%20Caltius%20Equity%20Partners+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Partners Portfolio Company ACIS and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Partners, I came across a public signal related to Caltius Equity Partners Portfolio Company ACIS Acquires Team Services - Business Wire. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Texas-first priority",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1798051610931-24e7359654ca8",
+      "id": "rad-free-1798136726096-f79a6c6c397eb8",
       "name": "posed as doctor",
       "title": "physician",
       "company": "",
@@ -1901,7 +1826,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.931Z",
+      "foundAt": "2026-12-24T18:25:26.096Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1940,7 +1865,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610937-b791f5b89c732",
+      "id": "rad-free-1798136726103-80234d946f0548",
       "name": "Practice Advisor",
       "title": "cpa",
       "company": "",
@@ -1977,7 +1902,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.937Z",
+      "foundAt": "2026-12-24T18:25:26.103Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2016,7 +1941,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610937-268b7da35fd2a8",
+      "id": "rad-free-1798136726102-0d41062bed07b8",
       "name": "Recognizes Deen A. Cadi",
       "title": "cpa",
       "company": "",
@@ -2053,7 +1978,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.937Z",
+      "foundAt": "2026-12-24T18:25:26.102Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2092,7 +2017,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610946-8645937a50413",
+      "id": "rad-free-1798136726112-b07b7058714ab8",
       "name": "Retires After",
       "title": "liquidity_event",
       "company": "",
@@ -2129,7 +2054,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.946Z",
+      "foundAt": "2026-12-24T18:25:26.112Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2169,7 +2094,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610931-586bc1f6dd25c",
+      "id": "rad-free-1798136726096-08ae28446e8628",
       "name": "Stewart Law Group",
       "title": "attorney",
       "company": "Stewart Law Group",
@@ -2206,7 +2131,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.931Z",
+      "foundAt": "2026-12-24T18:25:26.096Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2246,7 +2171,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610950-2f97c3cb449c98",
+      "id": "rad-free-1798136726117-6956ad10b5e98",
       "name": "Timothy J. Cutt",
       "title": "energy",
       "company": "QEP Resources",
@@ -2283,7 +2208,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.950Z",
+      "foundAt": "2026-12-24T18:25:26.117Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2322,7 +2247,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798051610949-5d2c272eae0238",
+      "id": "rad-free-1798136726116-c43fbba5bfa5a",
       "name": "Trump Called CEO For",
       "title": "energy",
       "company": "",
@@ -2359,7 +2284,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-23T18:46:50.949Z",
+      "foundAt": "2026-12-24T18:25:26.116Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
