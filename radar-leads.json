@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:05:26.167Z",
+  "generatedAt": "2026-12-29T19:42:30.776Z",
   "engine": "Free Feed Radar + Groq Managed",
   "geoMode": "texas_first_nationwide",
   "tavilyUsed": false,
@@ -15,13 +15,13 @@
     "rawSignals": 250,
     "candidates": 248,
     "groqUsed": 12,
-    "usableLeads": 31,
-    "rejected": 217,
+    "usableLeads": 30,
+    "rejected": 218,
     "collectionErrors": 0
   },
   "leads": [
     {
-      "id": "rad-free-1798495523162-545637e80cbd08",
+      "id": "rad-free-1798573347442-0ddba31bf32fe8",
       "name": "Amanda Roark",
       "title": "attorney",
       "company": "Amanda Roark Joins Pham Harrison Law Firm",
@@ -58,7 +58,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.162Z",
+      "foundAt": "2026-12-29T19:42:27.442Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -99,7 +99,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523159-87e16d90c4e4e8",
+      "id": "rad-free-1798573347436-981d27ed0bb5a8",
       "name": "Arizona Practice Owner",
       "title": "physician",
       "company": "",
@@ -136,7 +136,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.159Z",
+      "foundAt": "2026-12-29T19:42:27.436Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -176,7 +176,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523158-d7e089c6f4ad28",
+      "id": "rad-free-1798573347435-eee9a2cbb3dc4",
       "name": "Aspen Dental",
       "title": "physician",
       "company": "Aspen Dental",
@@ -213,7 +213,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.158Z",
+      "foundAt": "2026-12-29T19:42:27.435Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -253,85 +253,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523174-132009cd4b58e8",
-      "name": "Atlantis Fire Protection",
-      "title": "liquidity_event",
-      "company": "",
-      "location": "Texas-first",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEFaZTFLUHdpUzhlNkdzRHhfRzBKWm5wc0tESlJGYjI3TnF5RlQyUVFlTC1QLUVubzVkSW5YTmE1Uk4zVzk1X2h5VGtIdHlybVpiN09TU0U4ZXN0SEdIUjQxRmFubWNINVFGN1FfWXJfMjdibXQyTDRsRGNEMVhVRXJpX2VNeGxaYVFhOWg0N1ZqUmZ3MUhBVncxa0F1OTZTNldhUmR2VFl2ajk3RGc?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEFaZTFLUHdpUzhlNkdzRHhfRzBKWm5wc0tESlJGYjI3TnF5RlQyUVFlTC1QLUVubzVkSW5YTmE1Uk4zVzk1X2h5VGtIdHlybVpiN09TU0U4ZXN0SEdIUjQxRmFubWNINVFGN1FfWXJfMjdibXQyTDRsRGNEMVhVRXJpX2VNeGxaYVFhOWg0N1ZqUmZ3MUhBVncxa0F1OTZTNldhUmR2VFl2ajk3RGc?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Texas business owners liquidity events",
-      "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
-      "sourceDate": "Tue, 19 Nov 2024 08:00:00 GMT",
-      "sourceType": "liquidity_event",
-      "priority": "texas",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEFaZTFLUHdpUzhlNkdzRHhfRzBKWm5wc0tESlJGYjI3TnF5RlQyUVFlTC1QLUVubzVkSW5YTmE1Uk4zVzk1X2h5VGtIdHlybVpiN09TU0U4ZXN0SEdIUjQxRmFubWNINVFGN1FfWXJfMjdibXQyTDRsRGNEMVhVRXJpX2VNeGxaYVFhOWg0N1ZqUmZ3MUhBVncxa0F1OTZTNldhUmR2VFl2ajk3RGc?oc=5\" target=\"_blank\"&gt;Atlantis Fire Protection acquires Allied Fire Protection in Alabama&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Fire & Safety Journal Americas&lt;/font&gt;",
-      "signal": "Atlantis Fire Protection acquires Allied Fire Protection in Alabama - Fire & Safety Journal Americas",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Texas business owners liquidity events",
-        "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
-        "sourceType": "liquidity_event",
-        "priority": "texas",
-        "title": "Atlantis Fire Protection acquires Allied Fire Protection in Alabama - Fire & Safety Journal Americas",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEFaZTFLUHdpUzhlNkdzRHhfRzBKWm5wc0tESlJGYjI3TnF5RlQyUVFlTC1QLUVubzVkSW5YTmE1Uk4zVzk1X2h5VGtIdHlybVpiN09TU0U4ZXN0SEdIUjQxRmFubWNINVFGN1FfWXJfMjdibXQyTDRsRGNEMVhVRXJpX2VNeGxaYVFhOWg0N1ZqUmZ3MUhBVncxa0F1OTZTNldhUmR2VFl2ajk3RGc?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEFaZTFLUHdpUzhlNkdzRHhfRzBKWm5wc0tESlJGYjI3TnF5RlQyUVFlTC1QLUVubzVkSW5YTmE1Uk4zVzk1X2h5VGtIdHlybVpiN09TU0U4ZXN0SEdIUjQxRmFubWNINVFGN1FfWXJfMjdibXQyTDRsRGNEMVhVRXJpX2VNeGxaYVFhOWg0N1ZqUmZ3MUhBVncxa0F1OTZTNldhUmR2VFl2ajk3RGc?oc=5\" target=\"_blank\"&gt;Atlantis Fire Protection acquires Allied Fire Protection in Alabama&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Fire & Safety Journal Americas&lt;/font&gt;",
-        "sourceDate": "Tue, 19 Nov 2024 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Texas business owners liquidity events",
-            "query": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
-            "type": "liquidity_event",
-            "priority": "texas",
-            "url": "https://news.google.com/rss/search?q=(%22acquired%22%20OR%20%22sold%20his%20company%22%20OR%20%22sold%20her%20company%22%20OR%20%22founder%20exits%22%20OR%20%22liquidity%20event%22)%20Texas%20founder%20owner%20CEO&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-28T22:05:23.174Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=Atlantis%20Fire%20Protection",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=Atlantis%20Fire%20Protection+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify Atlantis Fire Protection and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi Atlantis, I came across a public signal related to Atlantis Fire Protection acquires Allied Fire Protection in Alabama - Fire & Safety Journal Americas. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Texas-first priority",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "aiError": "Groq HTTP 404",
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1798495523175-aeb8a4f4abfe78",
+      "id": "rad-free-1798573347464-b81896a30d3888",
       "name": "Bob Frenzel",
       "title": "energy",
       "company": "",
@@ -368,7 +290,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.175Z",
+      "foundAt": "2026-12-29T19:42:27.464Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -408,7 +330,85 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523175-4f57ad0f8d67b8",
+      "id": "rad-free-1798573347457-8bc5035f6a514",
+      "name": "Century Communities",
+      "title": "liquidity_event",
+      "company": "",
+      "location": "Texas-first",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5",
+      "source": "Free Feed Radar",
+      "sourceFeed": "Texas business owners liquidity events",
+      "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+      "sourceDate": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "sourceType": "liquidity_event",
+      "priority": "texas",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5\" target=\"_blank\"&gt;Century Communities Acquires HistoryMaker Homes&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Builder Magazine&lt;/font&gt;",
+      "signal": "Century Communities Acquires HistoryMaker Homes - Builder Magazine",
+      "raw": {
+        "sourceKind": "rss",
+        "sourceFeed": "Texas business owners liquidity events",
+        "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+        "sourceType": "liquidity_event",
+        "priority": "texas",
+        "title": "Century Communities Acquires HistoryMaker Homes - Builder Magazine",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5",
+        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPdUJnMTNNb01qdXR0U3VlOTNoZnlvZnVzR2xmV0oybFhXTm9Wekp1Nk5ZdFYyczFSenkzcTRyTGE4OTBDbkU3VlZjY09UUThUX3plWlVGMWVabjdvb01sanc0NklSWjJncGI0dFdlcC11M3ZFeFQwcTIwVzljdWwtLUtWelpILW1GSzMzMHFGSHI?oc=5\" target=\"_blank\"&gt;Century Communities Acquires HistoryMaker Homes&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Builder Magazine&lt;/font&gt;",
+        "sourceDate": "Thu, 08 Oct 2026 07:00:00 GMT",
+        "raw": {
+          "meta": {
+            "name": "Texas business owners liquidity events",
+            "query": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
+            "type": "liquidity_event",
+            "priority": "texas",
+            "url": "https://news.google.com/rss/search?q=(%22acquired%22%20OR%20%22sold%20his%20company%22%20OR%20%22sold%20her%20company%22%20OR%20%22founder%20exits%22%20OR%20%22liquidity%20event%22)%20Texas%20founder%20owner%20CEO&hl=en-US&gl=US&ceid=US:en",
+            "sourceKind": "google_news_rss"
+          }
+        },
+        "sourceCollection": "googleNewsQueries"
+      },
+      "foundAt": "2026-12-29T19:42:27.457Z",
+      "status": "New",
+      "leadType": "basinos",
+      "contactMethods": [
+        {
+          "type": "LinkedIn Search",
+          "value": "https://www.linkedin.com/search/results/people/?keywords=Century%20Communities",
+          "confidence": "Medium",
+          "source": "free search path"
+        },
+        {
+          "type": "Google Search",
+          "value": "https://www.google.com/search?q=Century%20Communities+contact+LinkedIn+email",
+          "confidence": "Medium",
+          "source": "free search path"
+        }
+      ],
+      "score": 98,
+      "grade": "A",
+      "qualificationStatus": "Qualified",
+      "nextAction": "Day 1: verify Century Communities and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
+      "nurture": {
+        "subject": "Reason for reaching out",
+        "body": "Hi Century, I came across a public signal related to Century Communities Acquires HistoryMaker Homes - Builder Magazine. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
+      },
+      "scoreSignals": [
+        "named human contact found",
+        "manual contact path available",
+        "Texas-first priority",
+        "Basin ICP signal",
+        "timely public trigger"
+      ],
+      "aiError": "Groq HTTP 404",
+      "contactable": true,
+      "usaBased": true,
+      "workflowEligible": true,
+      "missingQualificationFields": [],
+      "pipelineBlockReason": "",
+      "contactSummary": "LinkedIn Search + Google Search"
+    },
+    {
+      "id": "rad-free-1798573347464-c5b07f2328e698",
       "name": "Crystal Heter",
       "title": "energy",
       "company": "Hart Energy",
@@ -445,7 +445,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.175Z",
+      "foundAt": "2026-12-29T19:42:27.464Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -476,7 +476,6 @@
         "Texas-first priority",
         "Basin ICP signal"
       ],
-      "aiError": "Groq HTTP 404",
       "contactable": true,
       "usaBased": true,
       "workflowEligible": true,
@@ -485,7 +484,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523165-c47ee026142088",
+      "id": "rad-free-1798573347449-b734cb1e3f38e",
       "name": "Doeren Mayhew",
       "title": "cpa",
       "company": "TBK CPA",
@@ -522,7 +521,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.165Z",
+      "foundAt": "2026-12-29T19:42:27.449Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -561,7 +560,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523164-2e25ee538c9d28",
+      "id": "rad-free-1798573347448-4377f1a4bc4888",
       "name": "Doeren Mayhew Acquires",
       "title": "cpa",
       "company": "Doeren Mayhew Acquires CPA",
@@ -598,7 +597,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.164Z",
+      "foundAt": "2026-12-29T19:42:27.448Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -637,7 +636,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523165-84d9fc5d91d87",
+      "id": "rad-free-1798573347450-0f7326cbbea908",
       "name": "Energy Tax Expert",
       "title": "cpa",
       "company": "",
@@ -674,7 +673,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.165Z",
+      "foundAt": "2026-12-29T19:42:27.450Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -713,7 +712,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523165-4eda28256b0ed8",
+      "id": "rad-free-1798573347450-d2457d0579dc7",
       "name": "Firm Gummer Group Acquired",
       "title": "cpa",
       "company": "Dallas CPA Firm Gummer Group",
@@ -750,7 +749,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.165Z",
+      "foundAt": "2026-12-29T19:42:27.450Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -790,7 +789,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523168-93cc0ac29c21e",
+      "id": "rad-free-1798573347454-57cb034f7e3538",
       "name": "Founders Table Restaurant Group",
       "title": "liquidity_event",
       "company": "Founders Table Restaurant Group",
@@ -827,7 +826,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.168Z",
+      "foundAt": "2026-12-29T19:42:27.454Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -867,7 +866,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523173-b983cefd6f1dd8",
+      "id": "rad-free-1798573347462-2d79e4eb042c5",
       "name": "Frontier Tubular Solutions",
       "title": "liquidity_event",
       "company": "Hart Energy",
@@ -904,7 +903,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.173Z",
+      "foundAt": "2026-12-29T19:42:27.462Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -944,7 +943,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523172-450de1c0c9e2a",
+      "id": "rad-free-1798573347460-f6d4d3b1b84fb8",
       "name": "HomeCentris Healthcare",
       "title": "liquidity_event",
       "company": "Scan Group",
@@ -981,7 +980,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.172Z",
+      "foundAt": "2026-12-29T19:42:27.460Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1021,7 +1020,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523168-464915f643895",
+      "id": "rad-free-1798573347456-dfa9fbc782bdc8",
       "name": "Invitation Homes",
       "title": "liquidity_event",
       "company": "",
@@ -1058,7 +1057,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.168Z",
+      "foundAt": "2026-12-29T19:42:27.456Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1098,7 +1097,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523159-a792de582602f",
+      "id": "rad-free-1798573347437-c32e64afcaaf48",
       "name": "J. Richard Steadman",
       "title": "physician",
       "company": "The Steadman Clinic",
@@ -1135,7 +1134,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.159Z",
+      "foundAt": "2026-12-29T19:42:27.437Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1174,7 +1173,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523155-0dac0bf34b61b8",
+      "id": "rad-free-1798573347432-69268b0dc3a6a",
       "name": "Katie Larson Receives AAEP",
       "title": "physician",
       "company": "",
@@ -1211,7 +1210,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.156Z",
+      "foundAt": "2026-12-29T19:42:27.432Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1250,7 +1249,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523170-e0701815dfce48",
+      "id": "rad-free-1798573347458-96071e473163f",
       "name": "Keith Conlon Brings Local",
       "title": "liquidity_event",
       "company": "",
@@ -1287,7 +1286,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.170Z",
+      "foundAt": "2026-12-29T19:42:27.458Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1327,7 +1326,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523164-dc9ce212b81338",
+      "id": "rad-free-1798573347447-8d51773bbe3cd8",
       "name": "Law Graduate Debany Davila",
       "title": "attorney",
       "company": "Texas A&M Law",
@@ -1364,7 +1363,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.164Z",
+      "foundAt": "2026-12-29T19:42:27.447Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1404,7 +1403,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523163-ff651ff9bac3a8",
+      "id": "rad-free-1798573347447-6cb2e789424668",
       "name": "Law School Graduate",
       "title": "attorney",
       "company": "New Texas A&M Law",
@@ -1441,7 +1440,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.163Z",
+      "foundAt": "2026-12-29T19:42:27.447Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1481,84 +1480,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523171-032d96fe2b6ba",
-      "name": "LD Systems",
-      "title": "liquidity_event",
-      "company": "",
-      "location": "Texas-first",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zNVJCVUhSaDZTTjFKUU90dnl1c2xfQjdPcVlVWXFOekc5YXZmc3pzRjExZnNVZ3MtbV90TDBUM0F1djI2RHVTV2s1V2t0WDZUYlYxQkJ5N0syUnRRY3Zlb2FZRWU0SVNfS25VUlQxWDJiUVd3eUU0NkZrcks?oc=5",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zNVJCVUhSaDZTTjFKUU90dnl1c2xfQjdPcVlVWXFOekc5YXZmc3pzRjExZnNVZ3MtbV90TDBUM0F1djI2RHVTV2s1V2t0WDZUYlYxQkJ5N0syUnRRY3Zlb2FZRWU0SVNfS25VUlQxWDJiUVd3eUU0NkZrcks?oc=5",
-      "source": "Free Feed Radar",
-      "sourceFeed": "Texas business owners liquidity events",
-      "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
-      "sourceDate": "Tue, 13 Jan 2026 08:00:00 GMT",
-      "sourceType": "liquidity_event",
-      "priority": "texas",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1zNVJCVUhSaDZTTjFKUU90dnl1c2xfQjdPcVlVWXFOekc5YXZmc3pzRjExZnNVZ3MtbV90TDBUM0F1djI2RHVTV2s1V2t0WDZUYlYxQkJ5N0syUnRRY3Zlb2FZRWU0SVNfS25VUlQxWDJiUVd3eUU0NkZrcks?oc=5\" target=\"_blank\"&gt;LD Systems Acquires ILIOS Productions&lt;/a&gt; &lt;font color=\"#6f6f6f\"&gt;Mixonline&lt;/font&gt;",
-      "signal": "LD Systems Acquires ILIOS Productions - Mixonline",
-      "raw": {
-        "sourceKind": "rss",
-        "sourceFeed": "Texas business owners liquidity events",
-        "sourceQuery": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
-        "sourceType": "liquidity_event",
-        "priority": "texas",
-        "title": "LD Systems Acquires ILIOS Productions - Mixonline",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zNVJCVUhSaDZTTjFKUU90dnl1c2xfQjdPcVlVWXFOekc5YXZmc3pzRjExZnNVZ3MtbV90TDBUM0F1djI2RHVTV2s1V2t0WDZUYlYxQkJ5N0syUnRRY3Zlb2FZRWU0SVNfS25VUlQxWDJiUVd3eUU0NkZrcks?oc=5",
-        "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1zNVJCVUhSaDZTTjFKUU90dnl1c2xfQjdPcVlVWXFOekc5YXZmc3pzRjExZnNVZ3MtbV90TDBUM0F1djI2RHVTV2s1V2t0WDZUYlYxQkJ5N0syUnRRY3Zlb2FZRWU0SVNfS25VUlQxWDJiUVd3eUU0NkZrcks?oc=5\" target=\"_blank\"&gt;LD Systems Acquires ILIOS Productions&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Mixonline&lt;/font&gt;",
-        "sourceDate": "Tue, 13 Jan 2026 08:00:00 GMT",
-        "raw": {
-          "meta": {
-            "name": "Texas business owners liquidity events",
-            "query": "(\"acquired\" OR \"sold his company\" OR \"sold her company\" OR \"founder exits\" OR \"liquidity event\") Texas founder owner CEO",
-            "type": "liquidity_event",
-            "priority": "texas",
-            "url": "https://news.google.com/rss/search?q=(%22acquired%22%20OR%20%22sold%20his%20company%22%20OR%20%22sold%20her%20company%22%20OR%20%22founder%20exits%22%20OR%20%22liquidity%20event%22)%20Texas%20founder%20owner%20CEO&hl=en-US&gl=US&ceid=US:en",
-            "sourceKind": "google_news_rss"
-          }
-        },
-        "sourceCollection": "googleNewsQueries"
-      },
-      "foundAt": "2026-12-28T22:05:23.171Z",
-      "status": "New",
-      "leadType": "basinos",
-      "contactMethods": [
-        {
-          "type": "LinkedIn Search",
-          "value": "https://www.linkedin.com/search/results/people/?keywords=LD%20Systems",
-          "confidence": "Medium",
-          "source": "free search path"
-        },
-        {
-          "type": "Google Search",
-          "value": "https://www.google.com/search?q=LD%20Systems+contact+LinkedIn+email",
-          "confidence": "Medium",
-          "source": "free search path"
-        }
-      ],
-      "score": 98,
-      "grade": "A",
-      "qualificationStatus": "Qualified",
-      "nextAction": "Day 1: verify LD Systems and use the source signal for first email + LinkedIn/manual research touch. Do not call until contact route is confirmed.",
-      "nurture": {
-        "subject": "Reason for reaching out",
-        "body": "Hi LD, I came across a public signal related to LD Systems Acquires ILIOS Productions - Mixonline. Basin Ventures may be relevant if alternative investment planning is on your radar. Worth a short director call to see if there is a fit?"
-      },
-      "scoreSignals": [
-        "named human contact found",
-        "manual contact path available",
-        "Texas-first priority",
-        "Basin ICP signal",
-        "timely public trigger"
-      ],
-      "contactable": true,
-      "usaBased": true,
-      "workflowEligible": true,
-      "missingQualificationFields": [],
-      "pipelineBlockReason": "",
-      "contactSummary": "LinkedIn Search + Google Search"
-    },
-    {
-      "id": "rad-free-1798495523178-e4900492b0a9c8",
+      "id": "rad-free-1798573347468-db8ab76bc86688",
       "name": "Matthew DeNezza",
       "title": "energy",
       "company": "Matthew DeNezza Joins Crusoe Energy",
@@ -1595,7 +1517,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.178Z",
+      "foundAt": "2026-12-29T19:42:27.469Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1634,7 +1556,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523158-5f811ec07b558",
+      "id": "rad-free-1798573347436-cfacfa6d96b218",
       "name": "Mehmet Oz Shows Houston",
       "title": "physician",
       "company": "",
@@ -1671,7 +1593,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.158Z",
+      "foundAt": "2026-12-29T19:42:27.436Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1710,7 +1632,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523169-ea522431bbf98",
+      "id": "rad-free-1798573347456-d53b1be6961b6",
       "name": "New CEO",
       "title": "liquidity_event",
       "company": "",
@@ -1747,7 +1669,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.169Z",
+      "foundAt": "2026-12-29T19:42:27.456Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1787,7 +1709,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523165-07569ee0db1548",
+      "id": "rad-free-1798573347450-e14c1940dd1f38",
       "name": "Practice Advisor",
       "title": "cpa",
       "company": "",
@@ -1824,7 +1746,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.165Z",
+      "foundAt": "2026-12-29T19:42:27.450Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1863,7 +1785,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523164-994777d2dc28d8",
+      "id": "rad-free-1798573347449-bd4ce6f56a3e38",
       "name": "Recognizes Deen A. Cadi",
       "title": "cpa",
       "company": "",
@@ -1900,7 +1822,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.164Z",
+      "foundAt": "2026-12-29T19:42:27.449Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -1939,7 +1861,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523174-321167b2735788",
+      "id": "rad-free-1798573347463-0d95746c09872",
       "name": "Retires After",
       "title": "liquidity_event",
       "company": "",
@@ -1976,7 +1898,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.174Z",
+      "foundAt": "2026-12-29T19:42:27.463Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2016,7 +1938,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523159-8eb9e7effad95",
+      "id": "rad-free-1798573347438-21b5a6e1360e3",
       "name": "Stewart Law Group",
       "title": "attorney",
       "company": "Stewart Law Group",
@@ -2053,7 +1975,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.159Z",
+      "foundAt": "2026-12-29T19:42:27.438Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2093,7 +2015,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523161-def1a559d981f8",
+      "id": "rad-free-1798573347441-2bcce379eba39",
       "name": "Three Cantey Hanger Attorneys",
       "title": "attorney",
       "company": "",
@@ -2130,7 +2052,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.161Z",
+      "foundAt": "2026-12-29T19:42:27.441Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2170,7 +2092,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523178-89b3068a3aee",
+      "id": "rad-free-1798573347469-1b8faf3b23c8e8",
       "name": "Timothy J. Cutt",
       "title": "energy",
       "company": "QEP Resources",
@@ -2207,7 +2129,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.178Z",
+      "foundAt": "2026-12-29T19:42:27.469Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2246,7 +2168,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523177-6cba0e106385a8",
+      "id": "rad-free-1798573347468-9b665b0ecb7e7",
       "name": "Trump Called CEO For",
       "title": "energy",
       "company": "",
@@ -2283,7 +2205,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.177Z",
+      "foundAt": "2026-12-29T19:42:27.468Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
@@ -2322,7 +2244,7 @@
       "contactSummary": "LinkedIn Search + Google Search"
     },
     {
-      "id": "rad-free-1798495523165-330d4073c20528",
+      "id": "rad-free-1798573347450-7799a526cf7248",
       "name": "Who Honors Kaleen Reyna",
       "title": "cpa",
       "company": "",
@@ -2359,7 +2281,7 @@
         },
         "sourceCollection": "googleNewsQueries"
       },
-      "foundAt": "2026-12-28T22:05:23.165Z",
+      "foundAt": "2026-12-29T19:42:27.450Z",
       "status": "New",
       "leadType": "basinos",
       "contactMethods": [
