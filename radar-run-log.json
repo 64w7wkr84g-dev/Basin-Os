@@ -1,14 +1,25 @@
 {
-  "generatedAt": "2026-12-29T19:42:30.776Z",
-  "startedAt": "2026-12-29T19:42:24.032Z",
+  "generatedAt": "2026-12-30T23:11:11.794Z",
+  "startedAt": "2026-12-30T23:11:04.042Z",
   "engine": "Free Feed Radar + Groq Managed",
   "stats": {
     "rawSignals": 250,
-    "candidates": 248,
+    "candidates": 249,
     "groqUsed": 12,
-    "usableLeads": 30,
-    "rejected": 218,
-    "collectionErrors": 0
+    "usableLeads": 44,
+    "rejected": 205,
+    "collectionErrors": 2
   },
-  "errors": []
+  "errors": [
+    {
+      "kind": "googleNewsQueries",
+      "name": "Energy-state oil and gas executives",
+      "error": "https://news.google.com/rss/search?q=(%22oil%20and%20gas%22%20OR%20%22mineral%20rights%22%20OR%20%22royalty%20owner%22%20OR%20%22energy%20operator%22)%20(Texas%20OR%20Oklahoma%20OR%20Louisiana%20OR%20New%20Mexico%20OR%20Colorado%20OR%20Wyoming%20OR%20North%20Dakota)%20founder%20CEO%20owner%20president&hl=en-US&gl=US&ceid=US:en HTTP 429"
+    },
+    {
+      "kind": "googleNewsQueries",
+      "name": "Nationwide physician practice owners",
+      "error": "https://news.google.com/rss/search?q=(%22physician%20founder%22%20OR%20%22practice%20owner%22%20OR%20%22medical%20practice%20owner%22%20OR%20%22surgeon%20founder%22)%20%22United%20States%22&hl=en-US&gl=US&ceid=US:en HTTP 429"
+    }
+  ]
 }
